@@ -1,0 +1,25 @@
+.my_slides{
+    max-width: 1000px;
+    display: block;
+}
+
+.my-slide-photo{
+    height: 500px;
+}
+
+.carousel-caption {
+    left:0 !important;
+    background-color: rgba(0,0,0,.5);
+    width: 100%;
+    color: white;
+    text-shadow: 2px 2px 4px #000000;
+    font-size: 40px;
+    /* text-align: center; */
+    align-items: center;
+  
+}
+
+/* .carousel-caption p {
+  margin-top:40%;
+} */
+

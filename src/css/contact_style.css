@@ -1,0 +1,48 @@
+.img:hover {
+  /* -webkit-filter: brightness(70%); */
+  filter: contrast(200%);
+  /* -webkit-transition: all 1s ease;
+  -moz-transition: all 1s ease;
+  -o-transition: all 1s ease;
+  -ms-transition: all 1s ease;
+  transition: all 1s ease; */
+}
+
+
+.contact-info{
+    font-size: 20px;
+}
+
+  
+  /* a.subnav_link:link {
+    text-decoration: none; }
+  
+  a.subnav_link:hover {
+    cursor: pointer;
+    color: #0275d8; } */
+
+
+      
+    a.subnav_link:link {
+        color:  #0275d8;
+        text-decoration: none; }
+      
+      a.subnav_link:visited {
+        color: black; }
+      
+      a.subnav_link:hover {                  /* MUST OCCUR AFTER VISITED */
+        cursor: pointer;
+        color: #0275d8; }
+      
+      a.subnav_link:active {
+        color: #0275d8; }
+
+        .my-class {
+            border-radius: 15%;
+            transition: 400ms;
+        } 
+
+        .my-class:hover {
+            border-radius: 0%;
+            transition: 400ms;
+        } 

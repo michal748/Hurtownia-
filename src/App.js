@@ -1,24 +1,47 @@
-import logo from './logo.svg';
 import './App.css';
+import Navigation from './components/Navigation.js';
+import Start from './components/Start.js';
+import Contact from './components/Contact.js';
+import WorkInProgress from './components/WorkInProgress';
+import TorbyPapieroweUcho from './components/TorbyPapieroweUcho.js';
+import TorebkiPapierowe from './components/TorebkiPapierowe';
+import TorebkiKrzyzowe from './components/TorebkiKrzyzowe';
+import Products from './components/Products.js'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { Helmet } from 'react-helmet';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="App">
+        <Helmet>
+          <title>Hurtownia Opakowań Henryk Klimowicz</title>
+          <meta name="description" content="Hurtowania Opakowań Henryk Klimowicz" />
+          <link rel="canonical" href="http://opakowania1.pl/start" />
+        </Helmet>
+        <Navigation />
+        <div className="p-4">
+          <Routes>
+            <Route path="/start" element={<Start />} />
+            <Route path="/kontakt" element={<Contact />} />
+            <Route path="/produkty" element={<Products />} />
+            <Route path="/torby_papierowe_z_uchem" element={<TorbyPapieroweUcho />} />
+            <Route path="/torebki_papierowe" element={<TorebkiPapierowe />} />
+            <Route path="/torebki_krzyzowe" element={<TorebkiKrzyzowe />} />
+            <Route path="" element={<Contact />} />
+            <Route
+              path="*"
+              element={
+                <div>
+                  <h2>Nie znaleziono strony</h2>
+                </div>
+              }
+            />
+          </Routes>
+        </div>
+      </div>
+    </Router>
   );
 }
 
