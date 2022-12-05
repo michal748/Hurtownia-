@@ -3,17 +3,7 @@ import Container from 'react-bootstrap/Container';
 import { Button } from 'react-bootstrap'
 import Alert from 'react-bootstrap/Alert';
 import { Link } from "react-router-dom";
-import wzor_torba from "../images/torby_papierowe/uchwyt_plaski_320_170_290.png";
-import wzor_serwetki from "../images/wzory/wzor_serwetki.jpeg";
-import wzor_zgrzew from "../images/wzory/wzor_zgrzew.jpeg";
-import wzor_kubeczki from "../images/wzory/wzor_kubeczki.jpeg";
-import wzor_plyn from "../images/wzory/wzor_plyn.jpeg";
-import wzor_kraft from "../images/wzory/wzor_kraft.jpeg";
 import { Helmet } from "react-helmet";
-import slides_style from '../css/slides_style.css'
-import Products from './Products.js'
-import torba_papierowa_z_uchem from "../images/torby_papierowe/uchwyt_plaski_320_170_290.png";
-import bagietka from "../images/torebki_papierowe/bagietka_270_120_50.jpg"
 
 export default function Start() {
     return (
@@ -48,44 +38,16 @@ export default function Start() {
                         <p>
                             Nasz asortyment skałada się głównie z opakowań jednorazowych takich jak sztuśce plastikowe, serwetki, kubeczki papierowe, czy opakowania obiadowe.
                             Ponadto w ofercie posiadamy torby papierowe, pojemniki na sos, kartony do pizzy, opakowania na torty a także folie bąbelkową, tekturę falistą oraz wiele innych.
-                            Sprawdź naszą pełną ofertę klikając w przycisk obok.
+                            Sprawdź naszą pełną ofertę klikając w przycisk poniżej.
                         </p>
                     </Alert>
                 </div>
 
+            </div>
+
+            <div className="row p-4">
+
                 <div className="col justify-content-center text-center">
-                    <div className="row justify-content-center p-4">
-
-                        <div className="col-md-auto">
-                            <Link to={"/torby_papierowe_z_uchem"}>
-                                <div className="row">
-                                    <img src={torba_papierowa_z_uchem} width="150" height="150" className="my-class img" alt="torba papierowa z uchem" />
-                                </div>
-                            </Link>
-
-                            <Link to={"/torby_papierowe_z_uchem"} className="subnav_link">
-                                <div className="row justify-content-center text-center contact-info">
-                                    Torby papierowe <br /> z uchem
-                                </div>
-                            </Link>
-                        </div>
-
-                        <div className="col-md-auto">
-                            <Link to={"/torebki_papierowe"}>
-                                <div className="row">
-                                    <img src={bagietka} width="150" height="150" className="my-class img" alt="torebka papierowa" />
-                                </div>
-                            </Link>
-
-                            <Link to={"/torebki_papierowe"} className="subnav_link">
-                                <div className="row justify-content-center text-center contact-info">
-                                    Torebki papierowe
-                                </div>
-                            </Link>
-                        </div>
-
-                    </div >
-
                     <Link to={"/produkty"} className="subnav_link">
                         <Button variant="warning" size="lg">Zobacz pełną ofertę</Button>
                     </Link>

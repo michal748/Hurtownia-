@@ -19,7 +19,6 @@ import torba_7 from "../images/torebki_papierowe/bagietka_580_100_60.jpg";
 import torba_8 from "../images/torebki_papierowe/okno_330_150_70.jpg";
 import torba_9 from "../images/torebki_papierowe/okno_280_150_70.jpg";
 import torba_10 from "../images/torebki_papierowe/torba_klockowa_brazowa_320_170_450.jpg";
-import torba_11 from "../images/torebki_krzyzowe/torebka_krzyzowa.jpg";
 
 export default function TorebkiPapierowe() {
 
@@ -141,17 +140,6 @@ export default function TorebkiPapierowe() {
             "amount": 250,
             "window": "N",
             "image": torba_10
-        },
-        {
-            "id": 11,
-            "name": "Torba krzyżowa nr 2",
-            "width": 110,
-            "length": 250,
-            "height": 320,
-            "color": "Brązowy",
-            "amount": 250,
-            "window": "N",
-            "image": torba_11
         }
     ]
 

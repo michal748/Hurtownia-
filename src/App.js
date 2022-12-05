@@ -1,4 +1,5 @@
 import './App.css';
+import './css/slides_style.css'
 import Navigation from './components/Navigation.js';
 import Start from './components/Start.js';
 import Contact from './components/Contact.js';
@@ -9,6 +10,8 @@ import TorebkiKrzyzowe from './components/TorebkiKrzyzowe';
 import Products from './components/Products.js'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import KartonyTransportowe from './components/KartonyTransportowe';
+import TaceKateringowe from './components/TaceKateringowe';
 
 
 function App() {
@@ -18,7 +21,7 @@ function App() {
         <Helmet>
           <title>Hurtownia Opakowań Henryk Klimowicz</title>
           <meta name="description" content="Hurtowania Opakowań Henryk Klimowicz" />
-          <link rel="canonical" href="http://opakowania1.pl/start" />
+          <link rel="canonical" href="/" />
         </Helmet>
         <Navigation />
         <div className="p-4">
@@ -29,6 +32,8 @@ function App() {
             <Route path="/torby_papierowe_z_uchem" element={<TorbyPapieroweUcho />} />
             <Route path="/torebki_papierowe" element={<TorebkiPapierowe />} />
             <Route path="/torebki_krzyzowe" element={<TorebkiKrzyzowe />} />
+            <Route path="/kartony_transportowe" element={<KartonyTransportowe />} />
+            <Route path="/tace_kateringowe" element={<TaceKateringowe />} />
             <Route path="" element={<Contact />} />
             <Route
               path="*"

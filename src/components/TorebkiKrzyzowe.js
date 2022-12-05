@@ -32,7 +32,7 @@ export default function TorebkiKrzyzowe() {
             "height": 16,
             "capacity": 0.25,
             "color": "Brązowy",
-            "amount": 5,
+            "amount": 10,
             "image": torba_1
         },
         {
