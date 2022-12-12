@@ -7,6 +7,9 @@ import bagietka from "../images/torebki_papierowe/bagietka_270_120_50.jpg"
 import torebka_krzyzowa from "../images/torebki_krzyzowe/torebka_krzyzowa.jpg"
 import karton_transportowy from "../images/kartony_transportowe/karton_transportowy_25_15_8.jpeg";
 import patera_aluminiowa from "../images/tace_kateringowe/patera_aluminiowa.jpg";
+import pojemnik_nd from "../images/pojemniki_do_zgrzewu/pojemnik_nd.jpg"
+import folia_pod_zgrzew from "../images/pojemniki_do_zgrzewu/folia_pod_zgrzew.jpeg"
+import menubox_nd from "../images/pojemniki_styropianowe/menubox_nd.png"
 
 import { Helmet } from 'react-helmet';
 
@@ -99,6 +102,49 @@ export default function Products() {
                         </div>
                     </Link>
                 </div>
+
+                <div className="col-md-auto img">
+                    <Link to={"/pojemniki_pod_zgrzew"}>
+                        <div className="row">
+                            <img src={pojemnik_nd} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                        </div>
+                    </Link>
+
+                    <Link to={"/pojemniki_pod_zgrzew"} className="subnav_link">
+                        <div className="row justify-content-center text-center contact-info">
+                            Pojemniki pod zgrzew
+                        </div>
+                    </Link>
+                </div>
+
+                <div className="col-md-auto img">
+                    <Link to={"/przykrycia_do_pojemnikow_pod_zgrzew"}>
+                        <div className="row">
+                            <img src={folia_pod_zgrzew} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                        </div>
+                    </Link>
+
+                    <Link to={"/przykrycia_do_pojemnikow_pod_zgrzew"} className="subnav_link">
+                        <div className="row justify-content-center text-center contact-info">
+                            Przykrycia do pojemników <br /> pod zgrzew
+                        </div>
+                    </Link>
+                </div>
+
+                <div className="col-md-auto img">
+                    <Link to={"/pojemniki_styropianowe"}>
+                        <div className="row">
+                            <img src={menubox_nd} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                        </div>
+                    </Link>
+
+                    <Link to={"/pojemniki_styropianowe"} className="subnav_link">
+                        <div className="row justify-content-center text-center contact-info">
+                            Pojemniki styropianowe
+                        </div>
+                    </Link>
+                </div>
+
 
             </div >
 

@@ -12,6 +12,10 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
 import KartonyTransportowe from './components/KartonyTransportowe';
 import TaceKateringowe from './components/TaceKateringowe';
+import PojemnikiPodZgrzew from './components/PojemnikiPodZgrzew';
+import PrzykryciaDoZgrzewu from './components/PrzykryciaDoZgrzewu';
+import PojemnikiStyropianowe from './components/PojemnikiStyropianowe';
+
 
 
 function App() {
@@ -34,6 +38,9 @@ function App() {
             <Route path="/torebki_krzyzowe" element={<TorebkiKrzyzowe />} />
             <Route path="/kartony_transportowe" element={<KartonyTransportowe />} />
             <Route path="/tace_kateringowe" element={<TaceKateringowe />} />
+            <Route path="/pojemniki_pod_zgrzew" element={<PojemnikiPodZgrzew />} />
+            <Route path="/przykrycia_do_pojemnikow_pod_zgrzew" element={<PrzykryciaDoZgrzewu />} />
+            <Route path="/pojemniki_styropianowe" element={<PojemnikiStyropianowe />} />
             <Route path="" element={<Contact />} />
             <Route
               path="*"

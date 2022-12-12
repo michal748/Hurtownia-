@@ -36,7 +36,7 @@ export default function Start() {
                         <Alert.Heading>Nasza oferta</Alert.Heading>
                         <hr />
                         <p>
-                            Nasz asortyment skałada się głównie z opakowań jednorazowych takich jak sztuśce plastikowe, serwetki, kubeczki papierowe, czy opakowania obiadowe.
+                            Nasz asortyment skałada się głównie z opakowań jednorazowych takich jak sztućce plastikowe, serwetki, kubeczki papierowe, czy opakowania obiadowe.
                             Ponadto w ofercie posiadamy torby papierowe, pojemniki na sos, kartony do pizzy, opakowania na torty a także folie bąbelkową, tekturę falistą oraz wiele innych.
                             Sprawdź naszą pełną ofertę klikając w przycisk poniżej.
                         </p>
