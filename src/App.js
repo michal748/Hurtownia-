@@ -15,6 +15,7 @@ import TaceKateringowe from './components/TaceKateringowe';
 import PojemnikiPodZgrzew from './components/PojemnikiPodZgrzew';
 import PrzykryciaDoZgrzewu from './components/PrzykryciaDoZgrzewu';
 import PojemnikiStyropianowe from './components/PojemnikiStyropianowe';
+import PojemnikiOkraglePodZgrzew from './components/PojemnikiOkraglePodZgrzew';
 
 
 
@@ -41,6 +42,7 @@ function App() {
             <Route path="/pojemniki_pod_zgrzew" element={<PojemnikiPodZgrzew />} />
             <Route path="/przykrycia_do_pojemnikow_pod_zgrzew" element={<PrzykryciaDoZgrzewu />} />
             <Route path="/pojemniki_styropianowe" element={<PojemnikiStyropianowe />} />
+            <Route path="/pojemniki_okragle_pod_zgrzew" element={<PojemnikiOkraglePodZgrzew />} />
             <Route path="" element={<Contact />} />
             <Route
               path="*"

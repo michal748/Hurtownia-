@@ -67,6 +67,17 @@ export default function TaceKateringowe() {
             "color": "Bezbarwny",
             "amount": 1,
             "image": folia_pod_zgrzew
+        },
+        {
+            "id": 5,
+            "name": "Przykrywka W2/601 do pojemnika pod zgrzew",
+            "length": 190,
+            "width": 148,
+            "height": 10,
+            "type": "Przykrywka",
+            "color": "Bezbarwny",
+            "amount": 640,
+            "image": przykrywka_pod_zgrzew
         }
     ]
 
@@ -130,7 +141,7 @@ export default function TaceKateringowe() {
             sorted_products = filtered_products.sort((p1, p2) => p1.height >= p2.height ? 1 : -1);
         } else if (option === "7") {
             sorted_products = filtered_products.sort((p1, p2) => p1.height >= p2.height ? -1 : 1);
-        }if (option === "1") {
+        } if (option === "1") {
             sorted_products = filtered_products.sort((p1, p2) => p1.id >= p2.id ? 1 : -1);
         }
 

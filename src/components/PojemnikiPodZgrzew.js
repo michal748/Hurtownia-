@@ -13,6 +13,12 @@ import pojemnik_nd from "../images/pojemniki_do_zgrzewu/pojemnik_nd.jpg"
 import pojemnik_2d from "../images/pojemniki_do_zgrzewu/pojemnik_2d.jpg"
 import pojemnik_3d from "../images/pojemniki_do_zgrzewu/pojemnik_3d.jpg"
 import pojemnik_colt from "../images/pojemniki_do_zgrzewu/pojemnik_colt.jpg"
+import W1_601D from "../images/pojemniki_do_zgrzewu/W1_601D.jpg"
+import W1_602D from "../images/pojemniki_do_zgrzewu/W1_602D.jpg"
+import W1_603D from "../images/pojemniki_do_zgrzewu/W1_603D.jpg"
+import map_nd from "../images/pojemniki_do_zgrzewu/map_nd.jpg"
+import W1_623 from "../images/pojemniki_do_zgrzewu/W1_623.jpg"
+
 
 export default function PojemnikiPodZgrzew() {
 
@@ -31,10 +37,11 @@ export default function PojemnikiPodZgrzew() {
             "length": 227,
             "width": 178,
             "height": 50,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 1,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_nd
         },
         {
@@ -43,10 +50,11 @@ export default function PojemnikiPodZgrzew() {
             "length": 227,
             "width": 178,
             "height": 50,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 2,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_2d
         },
         {
@@ -55,22 +63,24 @@ export default function PojemnikiPodZgrzew() {
             "length": 227,
             "width": 178,
             "height": 50,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 3,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_3d
         },
         {
             "id": 4,
-            "name": "Pojemnik 227/178/50 pod zgrzew czarny colt",
+            "name": "Pojemnik 227/178/50 pod zgrzew czarny COLT",
             "length": 227,
             "width": 178,
             "height": 50,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 2,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_colt
         },
         {
@@ -79,10 +89,11 @@ export default function PojemnikiPodZgrzew() {
             "length": 227,
             "width": 178,
             "height": 40,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 1,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_nd
         },
         {
@@ -91,10 +102,11 @@ export default function PojemnikiPodZgrzew() {
             "length": 227,
             "width": 178,
             "height": 40,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 2,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_2d
         },
         {
@@ -103,10 +115,11 @@ export default function PojemnikiPodZgrzew() {
             "length": 227,
             "width": 178,
             "height": 40,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 3,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_3d
         },
         {
@@ -115,10 +128,11 @@ export default function PojemnikiPodZgrzew() {
             "length": 227,
             "width": 178,
             "height": 30,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 1,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_nd
         },
         {
@@ -127,10 +141,11 @@ export default function PojemnikiPodZgrzew() {
             "length": 227,
             "width": 178,
             "height": 30,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 2,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_2d
         },
         {
@@ -139,11 +154,168 @@ export default function PojemnikiPodZgrzew() {
             "length": 227,
             "width": 178,
             "height": 30,
-            "material": "PET",
+            "material": "PP",
             "number_of_compartments": 3,
             "color": "Czarny",
             "amount": 50,
+            "capacity": null,
             "image": pojemnik_3d
+        },
+        {
+            "id": 11,
+            "name": "Pojemnik W1/601D 650ml",
+            "length": 187,
+            "width": 137,
+            "height": 36,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 640,
+            "capacity": 650,
+            "image": W1_601D
+        },
+        {
+            "id": 12,
+            "name": "Pojemnik W1/602D 850ml",
+            "length": 187,
+            "width": 137,
+            "height": 50,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 640,
+            "capacity": 850,
+            "image": W1_602D
+        },
+        {
+            "id": 13,
+            "name": "Pojemnik W1/603D 1000ml",
+            "length": 187,
+            "width": 137,
+            "height": 60,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 640,
+            "capacity": 1000,
+            "image": W1_603D
+        },
+        {
+            "id": 14,
+            "name": "Pojemnik MAP 178/113/40 500ml",
+            "length": 178,
+            "width": 113,
+            "height": 40,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 320,
+            "capacity": 500,
+            "image": map_nd
+        },
+        {
+            "id": 15,
+            "name": "Pojemnik MAP 178/113/50 600ml",
+            "length": 178,
+            "width": 113,
+            "height": 50,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 320,
+            "capacity": 600,
+            "image": map_nd
+        },
+        {
+            "id": 16,
+            "name": "Pojemnik MAP 178/113/60 750ml",
+            "length": 178,
+            "width": 113,
+            "height": 60,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 320,
+            "capacity": 750,
+            "image": map_nd
+        },
+        {
+            "id": 17,
+            "name": "Pojemnik MAP 178/113/70 850ml",
+            "length": 178,
+            "width": 113,
+            "height": 70,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 320,
+            "capacity": 850,
+            "image": map_nd
+        },
+        {
+            "id": 18,
+            "name": "Pojemnik MAP 227/178/45 1-komorowy",
+            "length": 227,
+            "width": 178,
+            "height": 45,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 320,
+            "capacity": null,
+            "image": pojemnik_nd
+        },
+        {
+            "id": 19,
+            "name": "Pojemnik MAP 227/178/45 3-komorowy",
+            "length": 227,
+            "width": 178,
+            "height": 45,
+            "material": "PP",
+            "number_of_compartments": 3,
+            "color": "Czarny",
+            "amount": 320,
+            "capacity": null,
+            "image": pojemnik_3d
+        },
+        {
+            "id": 20,
+            "name": "Pojemnik MAP 227/178/45 COLT",
+            "length": 227,
+            "width": 178,
+            "height": 45,
+            "material": "PP",
+            "number_of_compartments": 2,
+            "color": "Czarny",
+            "amount": 320,
+            "capacity": null,
+            "image": pojemnik_colt
+        },
+        {
+            "id": 21,
+            "name": "Pojemnik W1/623 2300ml",
+            "length": 227,
+            "width": 178,
+            "height": 81,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 320,
+            "capacity": 2300,
+            "image": W1_623
+        },
+        {
+            "id": 22,
+            "name": "Pojemnik W1/623 1750ml",
+            "length": 227,
+            "width": 178,
+            "height": 60,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 320,
+            "capacity": 1750,
+            "image": W1_623
         }
     ]
 
@@ -190,12 +362,24 @@ export default function PojemnikiPodZgrzew() {
         if (option === "1") {
             sorted_products = filtered_products.sort((p1, p2) => p1.id >= p2.id ? 1 : -1);
         } else if (option === "2") {
-            sorted_products = filtered_products.sort((p1, p2) => p1.height >= p2.height ? 1 : -1);
+            sorted_products = filtered_products.sort((p1, p2) => p1.length >= p2.length ? 1 : -1);
         } else if (option === "3") {
-            sorted_products = filtered_products.sort((p1, p2) => p1.height >= p2.height ? -1 : 1);
+            sorted_products = filtered_products.sort((p1, p2) => p1.length >= p2.length ? -1 : 1);
         } else if (option === "4") {
-            sorted_products = filtered_products.sort((p1, p2) => p1.number_of_compartments >= p2.number_of_compartments ? 1 : -1);
+            sorted_products = filtered_products.sort((p1, p2) => p1.width >= p2.width ? 1 : -1);
         } else if (option === "5") {
+            sorted_products = filtered_products.sort((p1, p2) => p1.width >= p2.width ? -1 : 1);
+        } else if (option === "6") {
+            sorted_products = filtered_products.sort((p1, p2) => p1.height >= p2.height ? 1 : -1);
+        } else if (option === "7") {
+            sorted_products = filtered_products.sort((p1, p2) => p1.height >= p2.height ? -1 : 1);
+        } else if (option === "8") {
+            sorted_products = filtered_products.sort((p1, p2) => p1.capacity >= p2.capacity ? 1 : -1);
+        } else if (option === "9") {
+            sorted_products = filtered_products.sort((p1, p2) => p1.capacity >= p2.capacity ? -1 : 1);
+        } else if (option === "10") {
+            sorted_products = filtered_products.sort((p1, p2) => p1.number_of_compartments >= p2.number_of_compartments ? 1 : -1);
+        } else if (option === "11") {
             sorted_products = filtered_products.sort((p1, p2) => p1.number_of_compartments >= p2.number_of_compartments ? -1 : 1);
         }
 
@@ -205,17 +389,47 @@ export default function PojemnikiPodZgrzew() {
     }
 
     const filter = (e) => {
-        const height = document
-            .getElementById("select_height")
-            .value;
-        console.log(height);
-
         const number_of_compartments = document
             .getElementById("select_compartments")
             .value;
 
+        const min_width = document
+            .getElementById("form_min_width")
+            .value.toUpperCase();
+        const max_width = document
+            .getElementById("form_max_width")
+            .value.toUpperCase();
 
-        var p = products.filter(product => ((height === "" || product.height == height))
+        const min_length = document
+            .getElementById("form_min_length")
+            .value.toUpperCase();
+        const max_length = document
+            .getElementById("form_max_length")
+            .value.toUpperCase();
+
+        const min_height = document
+            .getElementById("form_min_height")
+            .value.toUpperCase();
+        const max_height = document
+            .getElementById("form_max_height")
+            .value.toUpperCase();
+
+        const min_capacity = document
+            .getElementById("form_min_capacity")
+            .value.toUpperCase();
+        const max_capacity = document
+            .getElementById("form_max_capacity")
+            .value.toUpperCase();
+
+
+        var p = products.filter(product => (min_height === "" || product.height >= min_height)
+            && (max_height === "" || product.height <= max_height)
+            && (min_length === "" || product.length >= min_length)
+            && (max_length === "" || product.length <= max_length)
+            && (min_width === "" || product.width >= min_width)
+            && (max_width === "" || product.width <= max_width)
+            && (min_capacity === "" || (product.capacity != null && product.capacity >= min_capacity))
+            && (max_capacity === "" || (product.capacity != null && product.capacity <= max_capacity))
             && (number_of_compartments === "" || product.number_of_compartments == number_of_compartments))
 
         set_filtered_products(p)
@@ -226,7 +440,7 @@ export default function PojemnikiPodZgrzew() {
         <Container>
 
             <Helmet>
-                <title>Pojemniki pod zgrzew - Hurtownia Opakowań Henryk Klimowicz</title>
+                <title>Pojemniki obiadowe pod zgrzew - Hurtownia Opakowań Henryk Klimowicz</title>
                 <meta name="description" content="Pojemniki pod zgrzew do pakowania jedzenia na wynos." />
                 <link rel="canonical" href="/pojemniki_pod_zgrzew" />
             </Helmet>
@@ -235,15 +449,31 @@ export default function PojemnikiPodZgrzew() {
 
             <div className='row'>
 
-                <div className='col-md-3'>
-                    <InputGroup className="mb-3">
-                        <InputGroup.Text>Wysokość</InputGroup.Text>
-                        <Form.Select id="select_height" aria-label="select_height" onChange={e => filter(e)}>
-                            <option value="">Wszystko</option>
-                            <option value="50">5 cm</option>
-                            <option value="40">4 cm</option>
-                            <option value="30 ">3 cm</option>
-                        </Form.Select>
+                <div className='col-md-2'>
+                    <InputGroup className="mb-3" onChange={e => filter(e)}>
+                        <InputGroup.Text>Długość min.</InputGroup.Text>
+                        <Form.Control id="form_min_length" aria-label="min_length" />
+                    </InputGroup>
+                </div>
+
+                <div className='col-md-2'>
+                    <InputGroup className="mb-3" onChange={e => filter(e)}>
+                        <InputGroup.Text>Szerokość min.</InputGroup.Text>
+                        <Form.Control id="form_min_width" aria-label="min_width" />
+                    </InputGroup>
+                </div>
+
+                <div className='col-md-2'>
+                    <InputGroup className="mb-3" onChange={e => filter(e)}>
+                        <InputGroup.Text>Wysokość min.</InputGroup.Text>
+                        <Form.Control id="form_min_height" aria-label="min_height" />
+                    </InputGroup>
+                </div>
+
+                <div className='col-md-2'>
+                    <InputGroup className="mb-3" onChange={e => filter(e)}>
+                        <InputGroup.Text>Pojemność min.</InputGroup.Text>
+                        <Form.Control id="form_min_capacity" aria-label="min_capacity" />
                     </InputGroup>
                 </div>
 
@@ -259,15 +489,53 @@ export default function PojemnikiPodZgrzew() {
                     </InputGroup>
                 </div>
 
+            </div>
+
+            <div className='row'>
+
+                <div className='col-md-2'>
+                    <InputGroup className="mb-3" onChange={e => filter(e)}>
+                        <InputGroup.Text>Długość max.</InputGroup.Text>
+                        <Form.Control id="form_max_length" aria-label="max_length" />
+                    </InputGroup>
+                </div>
+
+                <div className='col-md-2'>
+                    <InputGroup className="mb-3" onChange={e => filter(e)}>
+                        <InputGroup.Text>Szerokość max.</InputGroup.Text>
+                        <Form.Control id="form_max_width" aria-label="max_width" />
+                    </InputGroup>
+                </div>
+
+                <div className='col-md-2'>
+                    <InputGroup className="mb-3" onChange={e => filter(e)}>
+                        <InputGroup.Text>Wysokość max.</InputGroup.Text>
+                        <Form.Control id="form_max_height" aria-label="max_height" />
+                    </InputGroup>
+                </div>
+
+                <div className='col-md-2'>
+                    <InputGroup className="mb-3" onChange={e => filter(e)}>
+                        <InputGroup.Text>Pojemność max.</InputGroup.Text>
+                        <Form.Control id="form_max_capacity" aria-label="max_capacity" />
+                    </InputGroup>
+                </div>
+
                 <div className='col-md-3'>
                     <InputGroup className="mb-3">
                         <InputGroup.Text>Sortowanie</InputGroup.Text>
                         <Form.Select id="select_sort" onChange={e => sort(e)}>
                             <option value="1">Domyślne</option>
-                            <option value="2">Wysokość rosnąco</option>
-                            <option value="3">Wysokość malejąco</option>
-                            <option value="4">Liczba komór rosnąco</option>
-                            <option value="5">Liczba komór malejąco</option>
+                            <option value="2">Długość rosnąco</option>
+                            <option value="3">Długość malejąco</option>
+                            <option value="4">Szerokość rosnąco</option>
+                            <option value="5">Szerokość malejąco</option>
+                            <option value="6">Wysokość rosnąco</option>
+                            <option value="7">Wysokość malejąco</option>
+                            <option value="8">Pojemność rosnąco</option>
+                            <option value="9">Pojemność malejąco</option>
+                            <option value="10">Liczba komór rosnąco</option>
+                            <option value="11">Liczba komór malejąco</option>
                         </Form.Select>
                     </InputGroup>
                 </div>

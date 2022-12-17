@@ -10,6 +10,7 @@ import patera_aluminiowa from "../images/tace_kateringowe/patera_aluminiowa.jpg"
 import pojemnik_nd from "../images/pojemniki_do_zgrzewu/pojemnik_nd.jpg"
 import folia_pod_zgrzew from "../images/pojemniki_do_zgrzewu/folia_pod_zgrzew.jpeg"
 import menubox_nd from "../images/pojemniki_styropianowe/menubox_nd.png"
+import zaupa_500 from "../images/zupy/zupa_500.jpg"
 
 import { Helmet } from 'react-helmet';
 
@@ -112,7 +113,21 @@ export default function Products() {
 
                     <Link to={"/pojemniki_pod_zgrzew"} className="subnav_link">
                         <div className="row justify-content-center text-center contact-info">
-                            Pojemniki pod zgrzew
+                            Pojemniki obiadowe pod zgrzew
+                        </div>
+                    </Link>
+                </div>
+
+                <div className="col-md-auto img">
+                    <Link to={"/pojemniki_okragle_pod_zgrzew"}>
+                        <div className="row">
+                            <img src={zaupa_500} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                        </div>
+                    </Link>
+
+                    <Link to={"/pojemniki_okragle_pod_zgrzew"} className="subnav_link">
+                        <div className="row justify-content-center text-center contact-info">
+                            Pojemniki okrągłe <br /> pod zgrzew
                         </div>
                     </Link>
                 </div>
