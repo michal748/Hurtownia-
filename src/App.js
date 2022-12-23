@@ -16,6 +16,7 @@ import PojemnikiPodZgrzew from './components/PojemnikiPodZgrzew';
 import PrzykryciaDoZgrzewu from './components/PrzykryciaDoZgrzewu';
 import PojemnikiStyropianowe from './components/PojemnikiStyropianowe';
 import PojemnikiOkraglePodZgrzew from './components/PojemnikiOkraglePodZgrzew';
+import KubkiPapierowe from './components/KubkiPapierowe';
 
 
 
@@ -43,6 +44,7 @@ function App() {
             <Route path="/przykrycia_do_pojemnikow_pod_zgrzew" element={<PrzykryciaDoZgrzewu />} />
             <Route path="/pojemniki_styropianowe" element={<PojemnikiStyropianowe />} />
             <Route path="/pojemniki_okragle_pod_zgrzew" element={<PojemnikiOkraglePodZgrzew />} />
+            <Route path="/kubeczki_papierowe" element={<KubkiPapierowe />} />
             <Route path="" element={<Contact />} />
             <Route
               path="*"

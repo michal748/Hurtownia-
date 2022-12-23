@@ -11,6 +11,7 @@ import pojemnik_nd from "../images/pojemniki_do_zgrzewu/pojemnik_nd.jpg"
 import folia_pod_zgrzew from "../images/pojemniki_do_zgrzewu/folia_pod_zgrzew.jpeg"
 import menubox_nd from "../images/pojemniki_styropianowe/menubox_nd.png"
 import zaupa_500 from "../images/zupy/zupa_500.jpg"
+import kubek_papierowy_kraft from "../images/kubki_papierowe/kubek_papierowy_kraft.jpg"
 
 import { Helmet } from 'react-helmet';
 
@@ -156,6 +157,20 @@ export default function Products() {
                     <Link to={"/pojemniki_styropianowe"} className="subnav_link">
                         <div className="row justify-content-center text-center contact-info">
                             Pojemniki styropianowe
+                        </div>
+                    </Link>
+                </div>
+
+                <div className="col-md-auto img">
+                    <Link to={"/kubeczki_papierowe"}>
+                        <div className="row">
+                            <img src={kubek_papierowy_kraft} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                        </div>
+                    </Link>
+
+                    <Link to={"/kubeczki_papierowe"} className="subnav_link">
+                        <div className="row justify-content-center text-center contact-info">
+                            Kubeczki papierowe <br /> przykrywki, owijki
                         </div>
                     </Link>
                 </div>
