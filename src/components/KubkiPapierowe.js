@@ -28,7 +28,6 @@ export default function KubkiPapierowe() {
     };
     const handleClose = () => setShow(false);
 
-    var i = 0;
     const products = [
         {
             "id": 1,
