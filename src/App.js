@@ -18,6 +18,7 @@ import PojemnikiStyropianowe from './components/PojemnikiStyropianowe';
 import PojemnikiOkraglePodZgrzew from './components/PojemnikiOkraglePodZgrzew';
 import KubkiPapierowe from './components/KubkiPapierowe';
 import PojemnikiKraft from './components/PojemnikiKraft';
+import Talerze from './components/Talerze';
 
 
 
@@ -47,6 +48,7 @@ function App() {
             <Route path="/pojemniki_okragle_pod_zgrzew" element={<PojemnikiOkraglePodZgrzew />} />
             <Route path="/kubeczki_papierowe" element={<KubkiPapierowe />} />
             <Route path="/pojemniki_kraft" element={<PojemnikiKraft />} />
+            <Route path="/talerze" element={<Talerze />} />
             <Route path="" element={<Contact />} />
             <Route
               path="*"

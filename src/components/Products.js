@@ -13,6 +13,7 @@ import menubox_nd from "../images/pojemniki_styropianowe/menubox_nd.png"
 import zaupa_500 from "../images/zupy/zupa_500.jpg"
 import kubek_papierowy_kraft from "../images/kubki_papierowe/kubek.jpg"
 import kraft from "../images/pojemniki_kraft/kraft.jpg"
+import chinet_23 from "../images/talerze/chinet_23.jpg"
 
 import { Helmet } from 'react-helmet';
 
@@ -186,6 +187,20 @@ export default function Products() {
                     <Link to={"/pojemniki_kraft"} className="subnav_link">
                         <div className="row justify-content-center text-center contact-info">
                             Pojemniki kraft
+                        </div>
+                    </Link>
+                </div>
+
+                <div className="col-md-auto img">
+                    <Link to={"/talerze"}>
+                        <div className="row">
+                            <img src={chinet_23} width="150" height="150" className="my-class" alt="pojemnik pod zgrzew" />
+                        </div>
+                    </Link>
+
+                    <Link to={"/talerze"} className="subnav_link">
+                        <div className="row justify-content-center text-center contact-info">
+                            Talerze i tacki
                         </div>
                     </Link>
                 </div>

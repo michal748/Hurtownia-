@@ -140,8 +140,8 @@ export default function KubkiPapierowe() {
         },
         {
             "id": 12,
-            "name": "Owijka papierowa do kubka 300-400 ml",
-            "cup": "300 - 400",
+            "name": "Owijka papierowa do kubka 300-500 ml",
+            "cup": "300 - 500",
             "color": "Brązowy",
             "amount": 50,
             "type": "owijka",
