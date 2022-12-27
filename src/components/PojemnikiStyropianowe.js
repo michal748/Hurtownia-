@@ -18,6 +18,12 @@ import hamburger_podwojny from "../images/pojemniki_styropianowe/hamburger_podwo
 import huhtamaki_nd from "../images/pojemniki_styropianowe/huhtamaki_nd.jpg"
 import huhtamaki_2d from "../images/pojemniki_styropianowe/huhtamaki_2d.jpg"
 import huhtamaki_3d from "../images/pojemniki_styropianowe/huhtamaki_3d.jpg"
+import chinet_nd from "../images/pojemniki_styropianowe/chinet_nd.jpg"
+import chinet_2d from "../images/pojemniki_styropianowe/chinet_2d.jpg"
+import chinet_3d from "../images/pojemniki_styropianowe/chinet_3d.jpg"
+import chinet_pol_obiadu from "../images/pojemniki_styropianowe/chinet_pol_obiadu.jpg"
+import chinet_hamburger from "../images/pojemniki_styropianowe/chinet_hamburger.jpg"
+import chinet_hamburger_podwojny from "../images/pojemniki_styropianowe/chinet_hamburger_podwojny.jpg"
 
 export default function PojemnikiStyropianowe() {
 
@@ -39,6 +45,7 @@ export default function PojemnikiStyropianowe() {
             "number_of_compartments": 1,
             "color": "Biały",
             "amount": 125,
+            "material": "Styropian",
             "image": menubox_nd
         },
         {
@@ -50,6 +57,7 @@ export default function PojemnikiStyropianowe() {
             "number_of_compartments": 2,
             "color": "Biały",
             "amount": 125,
+            "material": "Styropian",
             "image": menubox_2d
         },
         {
@@ -61,6 +69,7 @@ export default function PojemnikiStyropianowe() {
             "number_of_compartments": 3,
             "color": "Biały",
             "amount": 125,
+            "material": "Styropian",
             "image": menubox_3d
         },
         {
@@ -72,6 +81,7 @@ export default function PojemnikiStyropianowe() {
             "number_of_compartments": 1,
             "color": "Biały",
             "amount": 125,
+            "material": "Styropian",
             "image": menubox_pol_obiadu
         },
         {
@@ -83,6 +93,7 @@ export default function PojemnikiStyropianowe() {
             "number_of_compartments": 1,
             "color": "Biały",
             "amount": 125,
+            "material": "Styropian",
             "image": hamburger_duzy
         },
         {
@@ -94,6 +105,7 @@ export default function PojemnikiStyropianowe() {
             "number_of_compartments": 1,
             "color": "Biały",
             "amount": 125,
+            "material": "Styropian",
             "image": hamburger_podwojny
         },
         {
@@ -105,6 +117,7 @@ export default function PojemnikiStyropianowe() {
             "number_of_compartments": 1,
             "color": "Biały",
             "amount": 160,
+            "material": "Styropian",
             "image": huhtamaki_nd
         },
         {
@@ -116,6 +129,7 @@ export default function PojemnikiStyropianowe() {
             "number_of_compartments": 2,
             "color": "Biały",
             "amount": 160,
+            "material": "Styropian",
             "image": huhtamaki_2d
         },
         {
@@ -127,7 +141,80 @@ export default function PojemnikiStyropianowe() {
             "number_of_compartments": 3,
             "color": "Biały",
             "amount": 160,
+            "material": "Styropian",
             "image": huhtamaki_3d
+        },
+        {
+            "id": 10,
+            "name": "Menubox niedzielony chinet",
+            "length": 230,
+            "width": 205,
+            "height": 66,
+            "number_of_compartments": 1,
+            "color": "Biały",
+            "amount": 50,
+            "material": "Trzcina cukrowa",
+            "image": chinet_nd
+        },
+        {
+            "id": 11,
+            "name": "Menubox dwudzielny chinet",
+            "length": 230,
+            "width": 205,
+            "height": 66,
+            "number_of_compartments": 2,
+            "color": "Biały",
+            "amount": 50,
+            "material": "Trzcina cukrowa",
+            "image": chinet_2d
+        },
+        {
+            "id": 12,
+            "name": "Menubox trójdzielny chinet",
+            "length": 230,
+            "width": 205,
+            "height": 66,
+            "number_of_compartments": 3,
+            "color": "Biały",
+            "amount": 50,
+            "material": "Trzcina cukrowa",
+            "image": chinet_3d
+        },
+        {
+            "id": 13,
+            "name": "Menubox pół obiadu chinet",
+            "length": 230,
+            "width": 150,
+            "height": 66,
+            "number_of_compartments": 1,
+            "color": "Biały",
+            "amount": 50,
+            "material": "Trzcina cukrowa",
+            "image": chinet_pol_obiadu
+        },
+        {
+            "id": 14,
+            "name": "Menubox hamburger duży chinet",
+            "length": 152,
+            "width": 152,
+            "height": 45,
+            "number_of_compartments": 1,
+            "color": "Biały",
+            "amount": 50,
+            "material": "Trzcina cukrowa",
+            "image": chinet_hamburger
+        },
+        {
+            "id": 15,
+            "name": "Menubox hamburger podwójny 600ml chinet",
+            "length": 180,
+            "width": 125,
+            "height": 45,
+            "number_of_compartments": 1,
+            "color": "Biały",
+            "amount": 50,
+            "material": "Trzcina cukrowa",
+            "image": chinet_hamburger_podwojny
         }
     ]
 
@@ -196,6 +283,10 @@ export default function PojemnikiStyropianowe() {
     }
 
     const filter = (e) => {
+        const material = document
+            .getElementById("select_material")
+            .value;
+
         const number_of_compartments = document
             .getElementById("select_compartments")
             .value;
@@ -224,7 +315,9 @@ export default function PojemnikiStyropianowe() {
             && (max_length === "" || product.length <= max_length)
             && (min_width === "" || product.width >= min_width)
             && (max_width === "" || product.width <= max_width)
-            && (number_of_compartments === "" || product.number_of_compartments == number_of_compartments))
+            && (number_of_compartments === "" || product.number_of_compartments == number_of_compartments)
+            && (material === "" || product.material == material)
+        )
 
         set_filtered_products(p)
         set_list_of_products(map_products(p));
@@ -239,7 +332,7 @@ export default function PojemnikiStyropianowe() {
                 <link rel="canonical" href="/pojemniki_styropianowe" />
             </Helmet>
 
-            <ProductHeader product_name='Pojemniki styropianowe'></ProductHeader>
+            <ProductHeader product_name='Pojemniki obiadowe'></ProductHeader>
 
             <div className='row'>
 
@@ -315,6 +408,17 @@ export default function PojemnikiStyropianowe() {
                     <InputGroup className="mb-3" onChange={e => filter(e)}>
                         <InputGroup.Text>Wysokość max.</InputGroup.Text>
                         <Form.Control id="form_max_height" aria-label="max_height" />
+                    </InputGroup>
+                </div>
+
+                <div className='col-md-3'>
+                    <InputGroup className="mb-3">
+                        <InputGroup.Text>Materiał</InputGroup.Text>
+                        <Form.Select id="select_material" aria-label="select_material" onChange={e => filter(e)}>
+                            <option value="">Wszystko</option>
+                            <option value="Styropian">Styropian</option>
+                            <option value="Trzcina cukrowa">Trzcina cukrowa</option>
+                        </Form.Select>
                     </InputGroup>
                 </div>
 

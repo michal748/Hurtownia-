@@ -12,6 +12,8 @@ import { Helmet } from 'react-helmet';
 import chinet_23 from "../images/talerze/chinet_23.jpg";
 import chinet_owalny from "../images/talerze/chinet_owalny.jpg";
 import chinet_kwadrat from "../images/talerze/chinet_kwadrat.jpg";
+import talerz_papierowy from "../images/talerze/talerz_papierowy.jpg";
+import talerz_plastikowy from "../images/talerze/talerz_plastikowy.jpg";
 
 export default function Talerze() {
 
@@ -93,6 +95,86 @@ export default function Talerze() {
             "color": "Biały",
             "amount": 50,
             "image": chinet_kwadrat
+        },
+        {
+            "id": 8,
+            "name": "Tacka tekturowa ∅15",
+            "diameter": "∅15",
+            "shape": "Okrągły",
+            "material": "Tektura",
+            "color": "Biały",
+            "amount": 100,
+            "image": talerz_papierowy
+        },
+        {
+            "id": 9,
+            "name": "Tacka tekturowa ∅18",
+            "diameter": "∅18",
+            "shape": "Okrągły",
+            "material": "Tektura",
+            "color": "Biały",
+            "amount": 100,
+            "image": talerz_papierowy
+        },
+        {
+            "id": 10,
+            "name": "Tacka tekturowa ∅22",
+            "diameter": "∅22",
+            "shape": "Okrągły",
+            "material": "Tektura",
+            "color": "Biały",
+            "amount": 100,
+            "image": talerz_papierowy
+        },
+        {
+            "id": 11,
+            "name": "Tacka tekturowa ∅25",
+            "diameter": "∅25",
+            "shape": "Okrągły",
+            "material": "Tektura",
+            "color": "Biały",
+            "amount": 100,
+            "image": talerz_papierowy
+        },
+        {
+            "id": 12,
+            "name": "Tacka tekturowa ∅33",
+            "diameter": "∅33",
+            "shape": "Okrągły",
+            "material": "Tektura",
+            "color": "Biały",
+            "amount": 100,
+            "image": talerz_papierowy
+        },
+        {
+            "id": 13,
+            "name": "Tacka tekturowa ∅42",
+            "diameter": "∅42",
+            "shape": "Okrągły",
+            "material": "Tektura",
+            "color": "Biały",
+            "amount": 100,
+            "image": talerz_papierowy
+        },
+        {
+            "id": 14,
+            "name": "Talerz plastikowy deserowy ∅17",
+            "diameter": "∅17",
+            "shape": "Okrągły",
+            "material": "Plastik",
+            "color": "Biały",
+            "amount": 100,
+            "image": talerz_plastikowy
+        },
+        {
+            "id": 15,
+            "name": "Talerz plastikowy niedzielony ∅22",
+            "diameter": "∅22",
+            "shape": "Okrągły",
+            "material": "Plastik",
+            "color": "Biały",
+            "amount": 100,
+            "image": talerz_plastikowy
         }
     ]
 
@@ -216,7 +298,7 @@ export default function Talerze() {
                             <option value="">Wszystko</option>
                             <option value="Trzcina cukrowa">Trzcina cukrowa</option>
                             <option value="Plastik">Plastik</option>
-                            <option value="Papier">Papier</option>
+                            <option value="Tektura">Tektura</option>
                         </Form.Select>
                     </InputGroup>
                 </div>
@@ -227,9 +309,12 @@ export default function Talerze() {
                         <Form.Select id="select_diameter" aria-label="select_diameter" onChange={e => filter(e)}>
                             <option value="">Wszystko</option>
                             <option value="∅17">∅17</option>
+                            <option value="∅22">∅22</option>
                             <option value="∅23">∅23</option>
                             <option value="∅26">∅26</option>
                             <option value="∅32">∅32</option>
+                            <option value="∅33">∅33</option>
+                            <option value="∅42">∅42</option>
                         </Form.Select>
                     </InputGroup>
                 </div>
@@ -244,16 +329,6 @@ export default function Talerze() {
                         </Form.Select>
                     </InputGroup>
                 </div>
-
-            </div>
-
-            <div className='row'>
-
-
-
-
-
-
 
             </div>
 

@@ -158,7 +158,7 @@ export default function Products() {
 
                     <Link to={"/pojemniki_styropianowe"} className="subnav_link">
                         <div className="row justify-content-center text-center contact-info">
-                            Pojemniki styropianowe
+                            Pojemniki <br /> obiadowe
                         </div>
                     </Link>
                 </div>
@@ -193,7 +193,7 @@ export default function Products() {
 
                 <div className="col-md-auto img">
                     <Link to={"/talerze"}>
-                        <div className="row">
+                        <div c lassName="row">
                             <img src={chinet_23} width="150" height="150" className="my-class" alt="pojemnik pod zgrzew" />
                         </div>
                     </Link>
