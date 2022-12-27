@@ -15,6 +15,9 @@ import menubox_3d from "../images/pojemniki_styropianowe/menubox_3d.jpg"
 import menubox_pol_obiadu from "../images/pojemniki_styropianowe/menubox_pol_obiadu.jpg"
 import hamburger_duzy from "../images/pojemniki_styropianowe/hamburger_duzy.jpg"
 import hamburger_podwojny from "../images/pojemniki_styropianowe/hamburger_podwojny.jpg"
+import huhtamaki_nd from "../images/pojemniki_styropianowe/huhtamaki_nd.jpg"
+import huhtamaki_2d from "../images/pojemniki_styropianowe/huhtamaki_2d.jpg"
+import huhtamaki_3d from "../images/pojemniki_styropianowe/huhtamaki_3d.jpg"
 
 export default function PojemnikiStyropianowe() {
 
@@ -92,6 +95,39 @@ export default function PojemnikiStyropianowe() {
             "color": "Biały",
             "amount": 125,
             "image": hamburger_podwojny
+        },
+        {
+            "id": 7,
+            "name": "Menubox niedzielony huhtamaki",
+            "length": 240,
+            "width": 205,
+            "height": 75,
+            "number_of_compartments": 1,
+            "color": "Biały",
+            "amount": 160,
+            "image": huhtamaki_nd
+        },
+        {
+            "id": 8,
+            "name": "Menubox dwudzielny huhtamaki",
+            "length": 240,
+            "width": 205,
+            "height": 75,
+            "number_of_compartments": 2,
+            "color": "Biały",
+            "amount": 160,
+            "image": huhtamaki_2d
+        },
+        {
+            "id": 9,
+            "name": "Menubox trójdzielny huhtamaki",
+            "length": 240,
+            "width": 205,
+            "height": 75,
+            "number_of_compartments": 3,
+            "color": "Biały",
+            "amount": 160,
+            "image": huhtamaki_3d
         }
     ]
 

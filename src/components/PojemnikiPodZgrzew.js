@@ -18,6 +18,8 @@ import W1_602D from "../images/pojemniki_do_zgrzewu/W1_602D.jpg"
 import W1_603D from "../images/pojemniki_do_zgrzewu/W1_603D.jpg"
 import map_nd from "../images/pojemniki_do_zgrzewu/map_nd.jpg"
 import W1_623 from "../images/pojemniki_do_zgrzewu/W1_623.jpg"
+import przykrywka_pod_zgrzew from "../images/pojemniki_do_zgrzewu/przykrywka_pod_zgrzewu.jpg"
+import folia_pod_zgrzew from "../images/pojemniki_do_zgrzewu/folia_pod_zgrzew.jpeg"
 
 
 export default function PojemnikiPodZgrzew() {
@@ -42,6 +44,7 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_nd
         },
         {
@@ -55,6 +58,7 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_2d
         },
         {
@@ -68,6 +72,7 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_3d
         },
         {
@@ -81,6 +86,7 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_colt
         },
         {
@@ -94,6 +100,7 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_nd
         },
         {
@@ -107,6 +114,7 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_2d
         },
         {
@@ -120,6 +128,7 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_3d
         },
         {
@@ -133,6 +142,7 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_nd
         },
         {
@@ -146,6 +156,7 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_2d
         },
         {
@@ -159,10 +170,23 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 50,
             "capacity": null,
+            "type": "pojemnik",
             "image": pojemnik_3d
         },
         {
             "id": 11,
+            "name": "Przykrywka do pojemnika pod zgrzew 227x178x20",
+            "length": 227,
+            "width": 178,
+            "height": 20,
+            "type": "przykrywka",
+            "color": "Bezbarwny",
+            "amount": 50,
+            "box": "227x178x50/40/30",
+            "image": przykrywka_pod_zgrzew
+        },
+        {
+            "id": 12,
             "name": "Pojemnik W1/601D 650ml",
             "length": 187,
             "width": 137,
@@ -172,10 +196,11 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 640,
             "capacity": 650,
+            "type": "pojemnik",
             "image": W1_601D
         },
         {
-            "id": 12,
+            "id": 13,
             "name": "Pojemnik W1/602D 850ml",
             "length": 187,
             "width": 137,
@@ -185,10 +210,11 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 640,
             "capacity": 850,
+            "type": "pojemnik",
             "image": W1_602D
         },
         {
-            "id": 13,
+            "id": 14,
             "name": "Pojemnik W1/603D 1000ml",
             "length": 187,
             "width": 137,
@@ -198,10 +224,23 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 640,
             "capacity": 1000,
+            "type": "pojemnik",
             "image": W1_603D
         },
         {
-            "id": 14,
+            "id": 15,
+            "name": "Przykrywka W2/601 do pojemnika pod zgrzew",
+            "length": 187,
+            "width": 137,
+            "height": 10,
+            "type": "przykrywka",
+            "color": "Bezbarwny",
+            "amount": 640,
+            "box": "W1/601D, W1/602D, W1/603D",
+            "image": przykrywka_pod_zgrzew
+        },
+        {
+            "id": 16,
             "name": "Pojemnik MAP 178/113/40 500ml",
             "length": 178,
             "width": 113,
@@ -211,10 +250,11 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 320,
             "capacity": 500,
+            "type": "pojemnik",
             "image": map_nd
         },
         {
-            "id": 15,
+            "id": 17,
             "name": "Pojemnik MAP 178/113/50 600ml",
             "length": 178,
             "width": 113,
@@ -224,10 +264,11 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 320,
             "capacity": 600,
+            "type": "pojemnik",
             "image": map_nd
         },
         {
-            "id": 16,
+            "id": 18,
             "name": "Pojemnik MAP 178/113/60 750ml",
             "length": 178,
             "width": 113,
@@ -237,10 +278,11 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 320,
             "capacity": 750,
+            "type": "pojemnik",
             "image": map_nd
         },
         {
-            "id": 17,
+            "id": 19,
             "name": "Pojemnik MAP 178/113/70 850ml",
             "length": 178,
             "width": 113,
@@ -250,49 +292,50 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 320,
             "capacity": 850,
+            "type": "pojemnik",
             "image": map_nd
         },
+        // {
+        //     "id": 18,
+        //     "name": "Pojemnik MAP 227/178/45 1-komorowy",
+        //     "length": 227,
+        //     "width": 178,
+        //     "height": 45,
+        //     "material": "PP",
+        //     "number_of_compartments": 1,
+        //     "color": "Czarny",
+        //     "amount": 320,
+        //     "capacity": null,
+        //     "image": pojemnik_nd
+        // },
+        // {
+        //     "id": 19,
+        //     "name": "Pojemnik MAP 227/178/45 3-komorowy",
+        //     "length": 227,
+        //     "width": 178,
+        //     "height": 45,
+        //     "material": "PP",
+        //     "number_of_compartments": 3,
+        //     "color": "Czarny",
+        //     "amount": 320,
+        //     "capacity": null,
+        //     "image": pojemnik_3d
+        // },
+        // {
+        //     "id": 20,
+        //     "name": "Pojemnik MAP 227/178/45 COLT",
+        //     "length": 227,
+        //     "width": 178,
+        //     "height": 45,
+        //     "material": "PP",
+        //     "number_of_compartments": 2,
+        //     "color": "Czarny",
+        //     "amount": 320,
+        //     "capacity": null,
+        //     "image": pojemnik_colt
+        // },
         {
-            "id": 18,
-            "name": "Pojemnik MAP 227/178/45 1-komorowy",
-            "length": 227,
-            "width": 178,
-            "height": 45,
-            "material": "PP",
-            "number_of_compartments": 1,
-            "color": "Czarny",
-            "amount": 320,
-            "capacity": null,
-            "image": pojemnik_nd
-        },
-        {
-            "id": 19,
-            "name": "Pojemnik MAP 227/178/45 3-komorowy",
-            "length": 227,
-            "width": 178,
-            "height": 45,
-            "material": "PP",
-            "number_of_compartments": 3,
-            "color": "Czarny",
-            "amount": 320,
-            "capacity": null,
-            "image": pojemnik_3d
-        },
-        {
-            "id": 20,
-            "name": "Pojemnik MAP 227/178/45 COLT",
-            "length": 227,
-            "width": 178,
-            "height": 45,
-            "material": "PP",
-            "number_of_compartments": 2,
-            "color": "Czarny",
-            "amount": 320,
-            "capacity": null,
-            "image": pojemnik_colt
-        },
-        {
-            "id": 21,
+            "id": 23,
             "name": "Pojemnik W1/623 2300ml",
             "length": 227,
             "width": 178,
@@ -302,11 +345,12 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 320,
             "capacity": 2300,
+            "type": "pojemnik",
             "image": W1_623
         },
         {
-            "id": 22,
-            "name": "Pojemnik W1/623 1750ml",
+            "id": 24,
+            "name": "Pojemnik W1/622 1750ml",
             "length": 227,
             "width": 178,
             "height": 60,
@@ -315,7 +359,55 @@ export default function PojemnikiPodZgrzew() {
             "color": "Czarny",
             "amount": 320,
             "capacity": 1750,
+            "type": "pojemnik",
             "image": W1_623
+        },
+        {
+            "id": 25,
+            "name": "Pojemnik W1/624 3000ml",
+            "length": 227,
+            "width": 178,
+            "height": 100,
+            "material": "PP",
+            "number_of_compartments": 1,
+            "color": "Czarny",
+            "amount": 380,
+            "capacity": 3000,
+            "type": "pojemnik",
+            "image": W1_623
+        },
+        {
+            "id": 26,
+            "name": "Folia PET/PP pod zgrzew lintop 250 mb 185x250",
+            "length": 250,
+            "width": 185,
+            "thickness": 50,
+            "type": "Folia",
+            "color": "Bezbarwny",
+            "amount": 1,
+            "image": folia_pod_zgrzew
+        },
+        {
+            "id": 27,
+            "name": "Folia PET/PP pod zgrzew 250 mb 460x250",
+            "length": 250,
+            "width": 460,
+            "thickness": 50,
+            "type": "Folia",
+            "color": "Bezbarwny",
+            "amount": 1,
+            "image": folia_pod_zgrzew
+        },
+        {
+            "id": 28,
+            "name": "Folia PP pod zgrzew 190/50my",
+            "length": 250,
+            "width": 190,
+            "thickness": 50,
+            "type": "Folia",
+            "color": "Bezbarwny",
+            "amount": 1,
+            "image": folia_pod_zgrzew
         }
     ]
 
@@ -329,19 +421,46 @@ export default function PojemnikiPodZgrzew() {
                     <Card.Title>{product.name}</Card.Title>
                     <hr />
                     <Card.Text>
-                        <b>Długość:</b> {product.length} mm
-                        <br />
-                        <b>Szerokość:</b> {product.width} mm
-                        <br />
-                        <b>Wysokość:</b> {product.height} mm
-                        <br />
-                        <b>Materiał:</b> {product.material}
-                        <br />
-                        <b>Liczba komór:</b> {product.number_of_compartments}
-                        <br />
-                        <b>Kolor:</b> {product.color}
-                        <br />
-                        <b>Pakowane po:</b> {product.amount} sztuk
+                        {product.type === "pojemnik" &&
+                            <div>
+                                <b>Długość:</b> {product.length} mm
+                                <br />
+                                <b>Szerokość:</b> {product.width} mm
+                                <br />
+                                <b>Wysokość:</b> {product.height} mm
+                                <br />
+                                <b>Materiał:</b> {product.material}
+                                <br />
+                                <b>Liczba komór:</b> {product.number_of_compartments}
+                                <br />
+                                <b>Kolor:</b> {product.color}
+                                <br />
+                                <b>Pakowane po:</b> {product.amount} sztuk
+                            </div>}
+                        {product.type === "przykrywka" &&
+                            <div>
+                                <b>Pasuje na pojemnik:</b> {product.box}
+                                <br />
+                                <b>Długość:</b> {product.length} mm
+                                <br />
+                                <b>Szerokość:</b> {product.width} mm
+                                <br />
+                                <b>Wysokość:</b> {product.height} mm
+                                <br />
+                                <b>Kolor:</b> {product.color}
+                                <br />
+                                <b>Pakowane po:</b> {product.amount} sztuk
+                            </div>}
+                        {product.type === "Folia" &&
+                            <div><b>Długość:</b> {product.length} mb
+                                <br />
+                                <b>Szerokość:</b> {product.width} mm
+                                <br />
+                                <b>Grubość:</b> {product.thickness} μm
+                                <br />
+                                <b>Kolor:</b> {product.color}
+                                <br />
+                            </div>}
                     </Card.Text>
                     {/* <Button variant="primary">Go somewhere</Button> */}
                 </Card.Body>
@@ -389,6 +508,10 @@ export default function PojemnikiPodZgrzew() {
     }
 
     const filter = (e) => {
+        const type = document
+            .getElementById("select_type")
+            .value;
+
         const number_of_compartments = document
             .getElementById("select_compartments")
             .value;
@@ -422,7 +545,8 @@ export default function PojemnikiPodZgrzew() {
             .value.toUpperCase();
 
 
-        var p = products.filter(product => (min_height === "" || product.height >= min_height)
+        var p = products.filter(product => (type === "" || product.type == type)
+            && (min_height === "" || product.height >= min_height)
             && (max_height === "" || product.height <= max_height)
             && (min_length === "" || product.length >= min_length)
             && (max_length === "" || product.length <= max_length)
@@ -446,6 +570,20 @@ export default function PojemnikiPodZgrzew() {
             </Helmet>
 
             <ProductHeader product_name='Pojemniki pod zgrzew'></ProductHeader>
+
+            <div className='row'>
+                <div className='col-md-3'>
+                    <InputGroup className="mb-3">
+                        <InputGroup.Text>Typ produktu</InputGroup.Text>
+                        <Form.Select id="select_type" aria-label="select_type" onChange={e => filter(e)}>
+                            <option value="">Wszystko</option>
+                            <option value="pojemnik">Pojemniki</option>
+                            <option value="przykrywka">Przykrywki</option>
+                            <option value="Folia">Folie</option>
+                        </Form.Select>
+                    </InputGroup>
+                </div>
+            </div>
 
             <div className='row'>
 

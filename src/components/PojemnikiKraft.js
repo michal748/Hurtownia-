@@ -54,6 +54,29 @@ export default function PojemnikiKraft() {
         },
         {
             "id": 3,
+            "name": "Pojemnik na zupę kraft 750 ml",
+            "diameter": 115,
+            "capacity": 750,
+            "height": 136,
+            "color": "Brązowy",
+            "amount": 25,
+            "type": "pojemnik",
+            "material": "papier + PE",
+            "image": kraft_zupa
+        },
+        {
+            "id": 4,
+            "name": "Przykrywka do pojemnika kraft ∅115",
+            "cup": "750",
+            "diameter": 115,
+            "color": "Brązowy",
+            "amount": 25,
+            "type": "przykrywka",
+            "material": "papier + PE",
+            "image": przykrywka_zupa
+        },
+        {
+            "id": 5,
             "name": "Pojemnik sałatkowy kraft 500 ml",
             "diameter": 149,
             "capacity": 500,
@@ -65,7 +88,7 @@ export default function PojemnikiKraft() {
             "image": kraft_500
         },
         {
-            "id": 4,
+            "id": 6,
             "name": "Pojemnik sałatkowy kraft 750 ml",
             "diameter": 149,
             "capacity": 750,
@@ -77,7 +100,7 @@ export default function PojemnikiKraft() {
             "image": kraft_750
         },
         {
-            "id": 5,
+            "id": 7,
             "name": "Pojemnik sałatkowy kraft 1000 ml",
             "diameter": 149,
             "capacity": 1000,
@@ -89,7 +112,7 @@ export default function PojemnikiKraft() {
             "image": kraft_1000
         },
         {
-            "id": 6,
+            "id": 8,
             "name": "Przykrywka do pojemnika kraft ∅149",
             "cup": "500ml, 750ml, 1000ml",
             "diameter": 149,
@@ -100,7 +123,7 @@ export default function PojemnikiKraft() {
             "image": przykrywka_kraft
         },
         {
-            "id": 7,
+            "id": 9,
             "name": "Pojemnik sałatkowy kraft 1300 ml",
             "diameter": 184,
             "capacity": 1300,
@@ -112,7 +135,7 @@ export default function PojemnikiKraft() {
             "image": kraft_1300
         },
         {
-            "id": 8,
+            "id": 10,
             "name": "Przykrywka do pojemnika kraft ∅184",
             "cup": "1300ml",
             "diameter": 184,
@@ -280,6 +303,7 @@ export default function PojemnikiKraft() {
                         <Form.Select id="select_diameter" aria-label="select_diameter" onChange={e => filter(e)}>
                             <option value="">Wszystko</option>
                             <option value="97">97 mm</option>
+                            <option value="115">115 mm</option>
                             <option value="149">149 mm</option>
                             <option value="184">184 mm</option>
                         </Form.Select>

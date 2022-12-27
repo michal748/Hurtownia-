@@ -39,7 +39,7 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/torby_papierowe_z_uchem"}>
                         <div className="row">
-                            <img src={torba_papierowa_z_uchem} width="200" height="200" className="my-class" alt="torba papierowa z uchem" />
+                            <img src={torba_papierowa_z_uchem} width="150" height="150" className="my-class" alt="torba papierowa z uchem" />
                         </div>
                     </Link>
 
@@ -53,7 +53,7 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/torebki_papierowe"}>
                         <div className="row">
-                            <img src={bagietka} width="200" height="200" className="my-class" alt="torebka papierowa" />
+                            <img src={bagietka} width="150" height="150" className="my-class" alt="torebka papierowa" />
                         </div>
                     </Link>
 
@@ -67,7 +67,7 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/torebki_krzyzowe"}>
                         <div className="row">
-                            <img src={torebka_krzyzowa} width="200" height="200" className="my-class" alt="torebka papierowa" />
+                            <img src={torebka_krzyzowa} width="150" height="150" className="my-class" alt="torebka papierowa" />
                         </div>
                     </Link>
 
@@ -81,7 +81,7 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/kartony_transportowe"}>
                         <div className="row">
-                            <img src={karton_transportowy} width="200" height="200" className="my-class" alt="karton transportowy" />
+                            <img src={karton_transportowy} width="150" height="150" className="my-class" alt="karton transportowy" />
                         </div>
                     </Link>
 
@@ -95,7 +95,7 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/tace_kateringowe"}>
                         <div className="row">
-                            <img src={patera_aluminiowa} width="200" height="200" className="my-class" alt="taca kateringowa" />
+                            <img src={patera_aluminiowa} width="150" height="150" className="my-class" alt="taca kateringowa" />
                         </div>
                     </Link>
 
@@ -109,13 +109,13 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/pojemniki_pod_zgrzew"}>
                         <div className="row">
-                            <img src={pojemnik_nd} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                            <img src={pojemnik_nd} width="150" height="150" className="my-class" alt="pojemnik pod zgrzew" />
                         </div>
                     </Link>
 
                     <Link to={"/pojemniki_pod_zgrzew"} className="subnav_link">
                         <div className="row justify-content-center text-center contact-info">
-                            Pojemniki obiadowe pod zgrzew
+                            Pojemniki pod zgrzew, <br /> przykrywki, folie
                         </div>
                     </Link>
                 </div>
@@ -123,13 +123,13 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/pojemniki_okragle_pod_zgrzew"}>
                         <div className="row">
-                            <img src={zaupa_500} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                            <img src={zaupa_500} width="150" height="150" className="my-class" alt="pojemnik pod zgrzew" />
                         </div>
                     </Link>
 
                     <Link to={"/pojemniki_okragle_pod_zgrzew"} className="subnav_link">
                         <div className="row justify-content-center text-center contact-info">
-                            Pojemniki okrągłe <br /> pod zgrzew
+                            Pojemniki <br /> okrągłe
                         </div>
                     </Link>
                 </div>
@@ -137,7 +137,7 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/przykrycia_do_pojemnikow_pod_zgrzew"}>
                         <div className="row">
-                            <img src={folia_pod_zgrzew} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                            <img src={folia_pod_zgrzew} width="150" height="150" className="my-class" alt="pojemnik pod zgrzew" />
                         </div>
                     </Link>
 
@@ -151,7 +151,7 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/pojemniki_styropianowe"}>
                         <div className="row">
-                            <img src={menubox_nd} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                            <img src={menubox_nd} width="150" height="150" className="my-class" alt="pojemnik pod zgrzew" />
                         </div>
                     </Link>
 
@@ -165,7 +165,7 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/kubeczki_papierowe"}>
                         <div className="row">
-                            <img src={kubek_papierowy_kraft} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                            <img src={kubek_papierowy_kraft} width="150" height="150" className="my-class" alt="pojemnik pod zgrzew" />
                         </div>
                     </Link>
 
@@ -179,7 +179,7 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/pojemniki_kraft"}>
                         <div className="row">
-                            <img src={kraft} width="200" height="200" className="my-class" alt="pojemnik pod zgrzew" />
+                            <img src={kraft} width="150" height="150" className="my-class" alt="pojemnik pod zgrzew" />
                         </div>
                     </Link>
 
