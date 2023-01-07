@@ -19,6 +19,8 @@ import PojemnikiOkraglePodZgrzew from './components/PojemnikiOkraglePodZgrzew';
 import KubkiPapierowe from './components/KubkiPapierowe';
 import PojemnikiKraft from './components/PojemnikiKraft';
 import Talerze from './components/Talerze';
+import PodkladyPodTort from './components/PodkladyPodTort';
+import Pizza from './components/Pizza';
 
 
 
@@ -26,11 +28,6 @@ function App() {
   return (
     <Router>
       <div className="App">
-        <Helmet>
-          <title>Hurtownia Opakowań Henryk Klimowicz</title>
-          <meta name="description" content="Hurtowania Opakowań Henryk Klimowicz" />
-          <link rel="canonical" href="/" />
-        </Helmet>
         <Navigation />
         <div className="p-4">
           <Routes>
@@ -49,6 +46,8 @@ function App() {
             <Route path="/kubeczki_papierowe" element={<KubkiPapierowe />} />
             <Route path="/pojemniki_kraft" element={<PojemnikiKraft />} />
             <Route path="/talerze" element={<Talerze />} />
+            <Route path="/podklady_pod_tort" element={<PodkladyPodTort />} />
+            <Route path="/pizza" element={<Pizza />} />
             <Route path="" element={<Contact />} />
             <Route
               path="*"

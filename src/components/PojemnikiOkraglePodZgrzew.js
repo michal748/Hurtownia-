@@ -211,8 +211,8 @@ export default function PojemnikiOkraglePodZgrzew() {
         <Container>
 
             <Helmet>
-                <title>Pojemniki okrągłe pod zgrzew - Hurtownia Opakowań Henryk Klimowicz</title>
-                <meta name="description" content="Pojemniki okrągłe pod zgrzew do pakowania zup, surówek i jedzenia na wynos." />
+                <title>Pojemniki okrągłe - Hurtownia Opakowań Henryk Klimowicz</title>
+                <meta name="description" content="Pojemniki okrągłe do pakowania zup, surówek i jedzenia na wynos." />
                 <link rel="canonical" href="/pojemniki_okragle_pod_zgrzew" />
             </Helmet>
 

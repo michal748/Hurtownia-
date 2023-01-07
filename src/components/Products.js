@@ -14,6 +14,8 @@ import zaupa_500 from "../images/zupy/zupa_500.jpg"
 import kubek_papierowy_kraft from "../images/kubki_papierowe/kubek.jpg"
 import kraft from "../images/pojemniki_kraft/kraft.jpg"
 import chinet_23 from "../images/talerze/chinet_23.jpg"
+import zloty_krazek from "../images/podklady_pod_tort/zloty_krazek.jpeg"
+import pizza from "../images/pizza/pizza.jpg"
 
 import { Helmet } from 'react-helmet';
 
@@ -201,6 +203,34 @@ export default function Products() {
                     <Link to={"/talerze"} className="subnav_link">
                         <div className="row justify-content-center text-center contact-info">
                             Talerze i tacki
+                        </div>
+                    </Link>
+                </div>
+
+                <div className="col-md-auto img">
+                    <Link to={"/podklady_pod_tort"}>
+                        <div c lassName="row">
+                            <img src={zloty_krazek} width="180" height="150" className="my-class" alt="pojemnik pod zgrzew" />
+                        </div>
+                    </Link>
+
+                    <Link to={"/podklady_pod_tort"} className="subnav_link">
+                        <div className="row justify-content-center text-center contact-info">
+                            Podkłady pod tort
+                        </div>
+                    </Link>
+                </div>
+
+                <div className="col-md-auto img">
+                    <Link to={"/pizza"}>
+                        <div c lassName="row">
+                            <img src={pizza} width="180" height="150" className="my-class" alt="pojemnik pod zgrzew" />
+                        </div>
+                    </Link>
+
+                    <Link to={"/pizza"} className="subnav_link">
+                        <div className="row justify-content-center text-center contact-info">
+                            Kartony na pizze
                         </div>
                     </Link>
                 </div>

@@ -12,6 +12,7 @@ import { Helmet } from 'react-helmet';
 import patera_aluminiowa from "../images/tace_kateringowe/patera_aluminiowa.jpg";
 import taca_kateringowa_czarna from "../images/tace_kateringowe/taca_kateringowa_czarna.jpg";
 import pokrywka_do_tacy_kateringowej from "../images/tace_kateringowe/pokrywka_do_tacy_kateringowej.jpg";
+import chinet_owalny from "../images/talerze/chinet_owalny.jpg"
 
 export default function TaceKateringowe() {
 
@@ -131,6 +132,28 @@ export default function TaceKateringowe() {
             "color": "Bezbarwny",
             "amount": 10,
             "image": pokrywka_do_tacy_kateringowej
+        },
+        {
+            "id": 10,
+            "name": "Talerz chinet owalny mały ∅26",
+            "length": 260,
+            "width": 190,
+            "height": 10,
+            "material": "Trzcina cukrowa",
+            "color": "Biały",
+            "amount": 50,
+            "image": chinet_owalny
+        },
+        {
+            "id": 5,
+            "name": "Talerz chinet owalny duży ∅32",
+            "length": 320,
+            "width": 250,
+            "height": 10,
+            "material": "Trzcina cukrowa",
+            "color": "Biały",
+            "amount": 50,
+            "image": chinet_owalny
         }
     ]
 
@@ -339,6 +362,7 @@ export default function TaceKateringowe() {
                             <option value="">Wszystko</option>
                             <option value="Aluminium">Aluminium</option>
                             <option value="PET">PET</option>
+                            <option value="PET">Trzcina cukrowa</option>
                         </Form.Select>
                     </InputGroup>
                 </div>
