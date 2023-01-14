@@ -21,6 +21,7 @@ import PojemnikiKraft from './components/PojemnikiKraft';
 import Talerze from './components/Talerze';
 import PodkladyPodTort from './components/PodkladyPodTort';
 import Pizza from './components/Pizza';
+import OpakowaniaPrzemyslowe from './components/OpkowaniaPrzemyslowe';
 
 
 
@@ -48,6 +49,7 @@ function App() {
             <Route path="/talerze" element={<Talerze />} />
             <Route path="/podklady_pod_tort" element={<PodkladyPodTort />} />
             <Route path="/pizza" element={<Pizza />} />
+            <Route path="/opakowania_przemyslowe" element={<OpakowaniaPrzemyslowe />} />
             <Route path="" element={<Contact />} />
             <Route
               path="*"

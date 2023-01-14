@@ -16,6 +16,7 @@ import kraft from "../images/pojemniki_kraft/kraft.jpg"
 import chinet_23 from "../images/talerze/chinet_23.jpg"
 import zloty_krazek from "../images/podklady_pod_tort/zloty_krazek.jpeg"
 import pizza from "../images/pizza/pizza.jpg"
+import folia_stretch_czarna from "../images/opakowania_przemyslowe/folia_stretch_czarna.jpg"
 
 import { Helmet } from 'react-helmet';
 
@@ -224,13 +225,27 @@ export default function Products() {
                 <div className="col-md-auto img">
                     <Link to={"/pizza"}>
                         <div c lassName="row">
-                            <img src={pizza} width="180" height="150" className="my-class" alt="pojemnik pod zgrzew" />
+                            <img src={pizza} width="180" height="150" className="my-class" alt="piza" />
                         </div>
                     </Link>
 
                     <Link to={"/pizza"} className="subnav_link">
                         <div className="row justify-content-center text-center contact-info">
                             Kartony na pizze
+                        </div>
+                    </Link>
+                </div>
+
+                <div className="col-md-auto img">
+                    <Link to={"/opakowania_przemyslowe"}>
+                        <div c lassName="row">
+                            <img src={folia_stretch_czarna} width="230" height="180" className="my-class" alt="folia stretch czarna" />
+                        </div>
+                    </Link>
+
+                    <Link to={"/opakowania_przemyslowe"} className="subnav_link">
+                        <div className="row justify-content-center text-center contact-info">
+                            Opakowania przemysłowe
                         </div>
                     </Link>
                 </div>
