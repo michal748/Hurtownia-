@@ -260,7 +260,7 @@ export default function TaceKateringowe() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Tace kateringowe - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -379,6 +379,6 @@ export default function TaceKateringowe() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

@@ -256,7 +256,7 @@ export default function Talerze() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Talerze, tacki - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -340,6 +340,6 @@ export default function Talerze() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

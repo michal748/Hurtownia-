@@ -167,7 +167,7 @@ export default function KartonyTransportowe() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Kartony transportowe - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -251,6 +251,6 @@ export default function KartonyTransportowe() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

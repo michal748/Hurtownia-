@@ -240,7 +240,7 @@ export default function TorebkiPapierowe() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Torebki papierowe - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -350,6 +350,6 @@ export default function TorebkiPapierowe() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

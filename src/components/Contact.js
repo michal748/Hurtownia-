@@ -9,7 +9,8 @@ import { Helmet } from 'react-helmet';
 export default function Contact() {
     return (
 
-        <Container>
+        <div className='col container_column'>
+
             <Helmet>
                 <title>Kontakt - Hurtownia Opakowań Henryk Klimowicz</title>
                 <meta name="description" content="Skontatkuj się z hurtownią za pomocą telefonu lub poprzez wiadomość email. Zobacz jak do nas dojechać." />
@@ -119,7 +120,7 @@ export default function Contact() {
                     </div>
                 </div>
             </div>
-        </Container >
+        </div >
 
 
     )

@@ -324,7 +324,7 @@ export default function PojemnikiStyropianowe() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Pojemniki styropianowe - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -432,6 +432,6 @@ export default function PojemnikiStyropianowe() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

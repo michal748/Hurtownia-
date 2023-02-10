@@ -208,7 +208,7 @@ export default function PojemnikiOkraglePodZgrzew() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Pojemniki okrągłe - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -302,6 +302,6 @@ export default function PojemnikiOkraglePodZgrzew() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

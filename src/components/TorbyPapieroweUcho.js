@@ -277,7 +277,7 @@ export default function TorbyPapieroweUcho() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Torby papierowe z uchem - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -381,6 +381,6 @@ export default function TorbyPapieroweUcho() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

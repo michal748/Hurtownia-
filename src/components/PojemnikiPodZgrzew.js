@@ -561,7 +561,7 @@ export default function PojemnikiPodZgrzew() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Pojemniki obiadowe pod zgrzew - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -688,6 +688,6 @@ export default function PojemnikiPodZgrzew() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

@@ -5,6 +5,8 @@ import Alert from 'react-bootstrap/Alert';
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet";
 
+import '../index.css'
+
 export default function Start() {
     return (
         <Container>
@@ -15,8 +17,9 @@ export default function Start() {
                 <link rel="canonical" href="/start" />
             </Helmet>
 
-            <div className="row">
+            <div className="row mt-3">
                 <Slides />
+
             </div>
 
             <div className="row p-4">
@@ -44,16 +47,6 @@ export default function Start() {
                 </div>
 
             </div>
-
-            <div className="row p-4">
-
-                <div className="col justify-content-center text-center">
-                    <Link to={"/produkty"} className="subnav_link">
-                        <Button variant="warning" size="lg">Zobacz pełną ofertę</Button>
-                    </Link>
-                </div>
-            </div>
-
 
         </Container>
     )

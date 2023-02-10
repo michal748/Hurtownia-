@@ -388,7 +388,7 @@ export default function PodkladyPodTort() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Podkłady pod tort - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -473,6 +473,6 @@ export default function PodkladyPodTort() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

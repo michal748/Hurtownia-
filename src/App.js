@@ -8,7 +8,7 @@ import TorbyPapieroweUcho from './components/TorbyPapieroweUcho.js';
 import TorebkiPapierowe from './components/TorebkiPapierowe';
 import TorebkiKrzyzowe from './components/TorebkiKrzyzowe';
 import Products from './components/Products.js'
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
 import KartonyTransportowe from './components/KartonyTransportowe';
 import TaceKateringowe from './components/TaceKateringowe';
@@ -21,20 +21,23 @@ import PojemnikiKraft from './components/PojemnikiKraft';
 import Talerze from './components/Talerze';
 import PodkladyPodTort from './components/PodkladyPodTort';
 import Pizza from './components/Pizza';
+import Katalog from './components/Katalog';
 import OpakowaniaPrzemyslowe from './components/OpkowaniaPrzemyslowe';
+import Container from 'react-bootstrap/Container';
 
 
 
 function App() {
   return (
     <Router>
-      <div className="App">
+      <Container fluid>
         <Navigation />
-        <div className="p-4">
+        <div className='row'>
           <Routes>
             <Route path="/start" element={<Start />} />
             <Route path="/kontakt" element={<Contact />} />
             <Route path="/produkty" element={<Products />} />
+            <Route path="/katalog" element={<Katalog />} />
             <Route path="/torby_papierowe_z_uchem" element={<TorbyPapieroweUcho />} />
             <Route path="/torebki_papierowe" element={<TorebkiPapierowe />} />
             <Route path="/torebki_krzyzowe" element={<TorebkiKrzyzowe />} />
@@ -50,7 +53,8 @@ function App() {
             <Route path="/podklady_pod_tort" element={<PodkladyPodTort />} />
             <Route path="/pizza" element={<Pizza />} />
             <Route path="/opakowania_przemyslowe" element={<OpakowaniaPrzemyslowe />} />
-            <Route path="" element={<Contact />} />
+            {/* <Route path="" element={<Contact />} /> */}
+            <Route path="/" element={<Navigate to="/kontakt" />} />
             <Route
               path="*"
               element={
@@ -61,7 +65,7 @@ function App() {
             />
           </Routes>
         </div>
-      </div>
+      </Container>
     </Router>
   );
 }

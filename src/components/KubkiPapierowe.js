@@ -317,7 +317,7 @@ export default function KubkiPapierowe() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Kubeczki papierowe - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -408,6 +408,6 @@ export default function KubkiPapierowe() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

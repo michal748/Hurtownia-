@@ -181,7 +181,7 @@ export default function Pizza() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>Kartony na pizze - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -189,7 +189,7 @@ export default function Pizza() {
                 <link rel="canonical" href="/pizza" />
             </Helmet>
 
-            <ProductHeader product_name='Kartony na pizze'></ProductHeader>
+            {/* <ProductHeader product_name='Kartony na pizze'></ProductHeader> */}
 
             <div className='row'>
 
@@ -245,6 +245,6 @@ export default function Pizza() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }

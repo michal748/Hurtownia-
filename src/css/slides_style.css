@@ -1,11 +1,11 @@
-.my_slides{
+/* .my_slides{
     max-width: 1000px;
     display: block;
 }
 
 .my-slide-photo{
-    height: 500px;
-}
+    height: 600px;
+} */
 
 .carousel-caption {
     left:0 !important;
@@ -19,7 +19,16 @@
   
 }
 
-/* .carousel-caption p {
-  margin-top:40%;
-} */
+.carousel-container {
+    position: relative;
+    max-width: 432px;
+    max-height: 600px;
 
+     
+     }
+
+.carousel.slide.img {
+                height: 100%;
+                width: auto;
+}
+        

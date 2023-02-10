@@ -290,7 +290,7 @@ export default function OpakowaniaPrzemyslowe() {
     }
 
     return (
-        <Container>
+        <div className="col container_column">
 
             <Helmet>
                 <title>OpakowaniaPrzemyslowe - Hurtownia Opakowań Henryk Klimowicz</title>
@@ -325,6 +325,6 @@ export default function OpakowaniaPrzemyslowe() {
                 <img src={image_to_display} className="img-fluid" alt="wzór" />
             </Modal>
 
-        </Container >
+        </div >
     )
 }
