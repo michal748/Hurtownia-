@@ -17,8 +17,7 @@ import chinet_23 from "../images/talerze/chinet_23.jpg"
 import zloty_krazek from "../images/podklady_pod_tort/zloty_krazek.jpeg"
 import pizza from "../images/pizza/pizza.jpg"
 import folia_stretch_czarna from "../images/opakowania_przemyslowe/folia_stretch_czarna.jpg"
-
-import SingleProduct from './SingleProduct';
+import SingleProduct from './SingleProduct.js';
 
 import { Helmet } from 'react-helmet';
 

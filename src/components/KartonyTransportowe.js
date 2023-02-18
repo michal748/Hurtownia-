@@ -38,7 +38,7 @@ export default function KartonyTransportowe() {
         },
         {
             "id": 2,
-            "name": "Pudełko transportowe z okienkiem 22,5x15,3x8",
+            "name": "Pudełko transportowe z okienkiem 25,5x15,3x8",
             "width": 15.3,
             "length": 25.5,
             "height": 8,
