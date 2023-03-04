@@ -24,6 +24,8 @@ import Pizza from './components/Pizza';
 import Katalog from './components/Katalog';
 import OpakowaniaPrzemyslowe from './components/OpkowaniaPrzemyslowe';
 import Container from 'react-bootstrap/Container';
+import Wiaderka from './components/Wiaderka';
+import PojemnikiCukiernicze from './components/PojemnikiCukiernicze';
 
 
 
@@ -53,6 +55,8 @@ function App() {
             <Route path="/podklady_pod_tort" element={<PodkladyPodTort />} />
             <Route path="/pizza" element={<Pizza />} />
             <Route path="/opakowania_przemyslowe" element={<OpakowaniaPrzemyslowe />} />
+            <Route path="/wiaderka" element={<Wiaderka />} />
+            <Route path="/pojemniki_cukiernicze" element={<PojemnikiCukiernicze />} />
             {/* <Route path="" element={<Contact />} /> */}
             <Route path="/" element={<Navigate to="/kontakt" />} />
             <Route

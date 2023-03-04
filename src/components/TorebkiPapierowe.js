@@ -140,6 +140,17 @@ export default function TorebkiPapierowe() {
             "amount": 250,
             "window": "N",
             "image": torba_10
+        },
+        {
+            "id": 11,
+            "name": "Torba papierowa szara 340x180x60",
+            "width": 60,
+            "length": 180,
+            "height": 340,
+            "color": "Brązowy",
+            "amount": 1000,
+            "window": "F",
+            "image": torba_5
         }
     ]
 
@@ -151,7 +162,7 @@ export default function TorebkiPapierowe() {
                 <Button variant="image" onClick={e => handleShow(product.image)} style={{ padding: 0 }}><Card.Img variant="top" style={{ 'marginTop': 10 }} src={product.image} alt={product.name} /></Button>
                 <Card.Body>
                     <Card.Title>{product.name}</Card.Title>
-                    <hr />
+                    <hr style={{ border: "1px solid #0275d8" }} />
                     <Card.Text>
                         <b>Długość:</b> {product.length} mm
                         <br />

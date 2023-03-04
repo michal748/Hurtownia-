@@ -18,6 +18,8 @@ import zloty_krazek from "../images/podklady_pod_tort/zloty_krazek.jpeg"
 import pizza from "../images/pizza/pizza.jpg"
 import folia_stretch_czarna from "../images/opakowania_przemyslowe/folia_stretch_czarna.jpg"
 import SingleProduct from './SingleProduct.js';
+import wiaderko from "../images/wiaderka/wiaderko_1l.jpg"
+import f80 from "../images/pojemniczki/f80.jpg"
 
 import { Helmet } from 'react-helmet';
 
@@ -56,6 +58,9 @@ export default function Products() {
                 <SingleProduct link_to_products="/podklady_pod_tort" image_of_product={zloty_krazek} description="Podkłady pod tort"></SingleProduct>
                 <SingleProduct link_to_products="/pizza" image_of_product={pizza} description="Kartony na pizze"></SingleProduct>
                 <SingleProduct link_to_products="/opakowania_przemyslowe" image_of_product={folia_stretch_czarna} description="Opakowania przemysłowe"></SingleProduct>
+                <SingleProduct link_to_products="/wiaderka" image_of_product={wiaderko} description="Wiaderka do żywności"></SingleProduct>
+                <SingleProduct link_to_products="/pojemniki_cukiernicze" image_of_product={f80} description="Pojemniki cukiernicze"></SingleProduct>
+
 
             </div >
 

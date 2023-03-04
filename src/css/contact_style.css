@@ -13,6 +13,10 @@
   width: 14rem !important;
 }
 
+.zzz{
+  min-height: 200px;
+}
+
 .img:hover {
   /* -webkit-filter: brightness(70%); */
   /* filter: contrast(200%); */

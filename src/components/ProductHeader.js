@@ -6,7 +6,7 @@ import Nav from 'react-bootstrap/Nav';
 
 export default function Products({ product_name }) {
     return (
-        <div className='col'>
+        <div className='col mt-3'>
 
             <div className='row mb-4'>
                 <div className='col-md-auto'>
