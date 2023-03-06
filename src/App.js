@@ -26,7 +26,8 @@ import OpakowaniaPrzemyslowe from './components/OpkowaniaPrzemyslowe';
 import Container from 'react-bootstrap/Container';
 import Wiaderka from './components/Wiaderka';
 import PojemnikiCukiernicze from './components/PojemnikiCukiernicze';
-
+import PudelkaNaTorty from './components/PudelkaNaTorty'
+import ForemkiAluminiowe from './components/ForemkiAluminiowe';
 
 
 function App() {
@@ -57,6 +58,8 @@ function App() {
             <Route path="/opakowania_przemyslowe" element={<OpakowaniaPrzemyslowe />} />
             <Route path="/wiaderka" element={<Wiaderka />} />
             <Route path="/pojemniki_cukiernicze" element={<PojemnikiCukiernicze />} />
+            <Route path="/pudelka_na_torty" element={<PudelkaNaTorty />} />
+            <Route path="/foremki_aluminiowe" element={<ForemkiAluminiowe />} />
             {/* <Route path="" element={<Contact />} /> */}
             <Route path="/" element={<Navigate to="/kontakt" />} />
             <Route

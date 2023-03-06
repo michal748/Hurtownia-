@@ -20,6 +20,8 @@ import folia_stretch_czarna from "../images/opakowania_przemyslowe/folia_stretch
 import SingleProduct from './SingleProduct.js';
 import wiaderko from "../images/wiaderka/wiaderko_1l.jpg"
 import f80 from "../images/pojemniczki/f80.jpg"
+import tort from "../images/pudelka_na_torty/tort.jpg"
+import R59 from "../images/foremki_aluminiowe/R59.jpg"
 
 import { Helmet } from 'react-helmet';
 
@@ -60,6 +62,8 @@ export default function Products() {
                 <SingleProduct link_to_products="/opakowania_przemyslowe" image_of_product={folia_stretch_czarna} description="Opakowania przemysłowe"></SingleProduct>
                 <SingleProduct link_to_products="/wiaderka" image_of_product={wiaderko} description="Wiaderka do żywności"></SingleProduct>
                 <SingleProduct link_to_products="/pojemniki_cukiernicze" image_of_product={f80} description="Pojemniki cukiernicze"></SingleProduct>
+                <SingleProduct link_to_products="/pudelka_na_torty" image_of_product={tort} description="Pudelka na torty"></SingleProduct>
+                <SingleProduct link_to_products="/foremki_aluminiowe" image_of_product={R59} description="Foremki aluminiowe"></SingleProduct>
 
 
             </div >
