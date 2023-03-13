@@ -3,7 +3,6 @@ import './css/slides_style.css'
 import Navigation from './components/Navigation.js';
 import Start from './components/Start.js';
 import Contact from './components/Contact.js';
-import WorkInProgress from './components/WorkInProgress';
 import TorbyPapieroweUcho from './components/TorbyPapieroweUcho.js';
 import TorebkiPapierowe from './components/TorebkiPapierowe';
 import TorebkiKrzyzowe from './components/TorebkiKrzyzowe';
@@ -28,6 +27,7 @@ import Wiaderka from './components/Wiaderka';
 import PojemnikiCukiernicze from './components/PojemnikiCukiernicze';
 import PudelkaNaTorty from './components/PudelkaNaTorty'
 import ForemkiAluminiowe from './components/ForemkiAluminiowe';
+import PojemnikiSalatkowe from './components/PojemnikiSalatkowe';
 
 
 function App() {
@@ -60,6 +60,7 @@ function App() {
             <Route path="/pojemniki_cukiernicze" element={<PojemnikiCukiernicze />} />
             <Route path="/pudelka_na_torty" element={<PudelkaNaTorty />} />
             <Route path="/foremki_aluminiowe" element={<ForemkiAluminiowe />} />
+            <Route path="/pojemniki_salatkowe" element={<PojemnikiSalatkowe />} />
             {/* <Route path="" element={<Contact />} /> */}
             <Route path="/" element={<Navigate to="/kontakt" />} />
             <Route

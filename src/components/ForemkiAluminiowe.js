@@ -28,7 +28,7 @@ export default function ForemkiAluminiowe() {
     const products = [
         {
             "id": 1,
-            "name": "Foremka aluminiowa R59",
+            "name": "Foremka aluminiowa 1000ml",
             "width": "-",
             "length": "-",
             "height": "-",
@@ -37,7 +37,7 @@ export default function ForemkiAluminiowe() {
         },
         {
             "id": 2,
-            "name": "Foremka aluminiowa R44 pod dekiel",
+            "name": "Foremka aluminiowa 1000ml pod dekiel",
             "width": "-",
             "length": "-",
             "height": "-",
@@ -55,7 +55,7 @@ export default function ForemkiAluminiowe() {
         },
         {
             "id": 4,
-            "name": "Foremka aluminiowa R61G",
+            "name": "Foremka aluminiowa 600ml",
             "width": "-",
             "length": "-",
             "height": "-",

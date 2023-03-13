@@ -22,6 +22,7 @@ import wiaderko from "../images/wiaderka/wiaderko_1l.jpg"
 import f80 from "../images/pojemniczki/f80.jpg"
 import tort from "../images/pudelka_na_torty/tort.jpg"
 import R59 from "../images/foremki_aluminiowe/R59.jpg"
+import salatka_diament from "../images/pojemniki_salatkowe/salatka_diament.jpg"
 
 import { Helmet } from 'react-helmet';
 
@@ -34,14 +35,6 @@ export default function Products() {
                 <meta name="description" content="Zobacz nasze produkty: torby i torebki papierowe, opakowania jednorazowe, sztućce plastikowe, serwetki." />
                 <link rel="canonical" href="/produkty" />
             </Helmet>
-
-            {/* <div className='row'>
-                <Alert variant="danger">
-                    <p>Strona obecnie znajduje się w przebudowie.</p>
-                    <p>Wszystkie produkty staramy się umieszczać poniżej tak szybko jak tylko możemy</p>
-                    <p>Zapraszamy do zakładki 'Kontakt'.</p>
-                </Alert>
-            </div> */}
 
             <div className="row justify-content-center p-4">
 
@@ -64,7 +57,7 @@ export default function Products() {
                 <SingleProduct link_to_products="/pojemniki_cukiernicze" image_of_product={f80} description="Pojemniki cukiernicze"></SingleProduct>
                 <SingleProduct link_to_products="/pudelka_na_torty" image_of_product={tort} description="Pudelka na torty"></SingleProduct>
                 <SingleProduct link_to_products="/foremki_aluminiowe" image_of_product={R59} description="Foremki aluminiowe"></SingleProduct>
-
+                <SingleProduct link_to_products="/pojemniki_salatkowe" image_of_product={salatka_diament} description="Pojemniki sałatkowe"></SingleProduct>
 
             </div >
 
