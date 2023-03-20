@@ -30,14 +30,24 @@ export default function PudelkaNaTorty() {
                     <Card.Title>{product.name}</Card.Title>
                     <hr style={{ border: "1px solid #0275d8" }} />
                     <Card.Text>
-                        <b>Długość:</b> {product.length} mm
-                        <br />
-                        <b>Szerokość:</b> {product.width} mm
-                        <br />
-                        <b>Wysokość:</b> {product.height} mm
-                        <br />
-                        {/* <b>Kolor:</b> {product.color} */}
-                        {/* <br /> */}
+                        {product.type==="pudelko" && 
+                            <div>
+                                <b>Długość:</b> {product.length} mm
+                                <br />
+                                <b>Szerokość:</b> {product.width} mm
+                                <br />
+                                <b>Wysokość:</b> {product.height} mm
+                                <br />
+                            </div>
+                        }
+                        {product.type==="pojemnik" && 
+                            <div>
+                                <b>Średnica:</b> {product.diameter} mm
+                                <br />
+                                <b>Wysokość:</b> {product.height} mm
+                                <br />
+                            </div>
+                        }
                         <b>Pakowane po:</b> {product.amount} sztuk
                     </Card.Text>
                     {/* <Button variant="primary">Go somewhere</Button> */}

@@ -4,6 +4,7 @@ import tort_165_110_80 from "../images/pudelka_na_torty/tort.jpg"
 import tort_32_32_14 from "../images/pudelka_na_torty/tort_32_32_14.png"
 import tort_42_32_15 from "../images/pudelka_na_torty/tort_42_32_15.png"
 import tort_bez_okienka from "../images/pudelka_na_torty/tort_bez_okienka.jpg"
+import tort_pojemnik from "../images/pudelka_na_torty/tort_pojemnik.jpg"
 
 const products = [
     {
@@ -15,6 +16,7 @@ const products = [
         "color": "Biały",
         "window": "nie",
         "amount": 25,
+        "type": "pudelko",
         "image": kuferek_21_21_12
     },
     {
@@ -26,6 +28,7 @@ const products = [
         "color": "Biały",
         "window": "nie",
         "amount": 25,
+        "type": "pudelko",
         "image": kuferek_21_21_12
     },
     {
@@ -37,6 +40,7 @@ const products = [
         "color": "Biały",
         "window": "nie",
         "amount": 25,
+        "type": "pudelko",
         "image": kuferek_21_21_12
     },
     {
@@ -48,6 +52,7 @@ const products = [
         "color": "Biały",
         "window": "tak",
         "amount": 50,
+        "type": "pudelko",
         "image": tort
     },
     {
@@ -59,6 +64,7 @@ const products = [
         "color": "Biały",
         "window": "tak",
         "amount": 50,
+        "type": "pudelko",
         "image": tort_165_110_80
     },
     {
@@ -70,6 +76,7 @@ const products = [
         "color": "Biały",
         "window": "tak",
         "amount": 50,
+        "type": "pudelko",
         "image": tort_165_110_80
     },
     {
@@ -81,6 +88,7 @@ const products = [
         "color": "Biały",
         "window": "tak",
         "amount": 50,
+        "type": "pudelko",
         "image": tort_32_32_14
     },
     {
@@ -92,6 +100,7 @@ const products = [
         "color": "Biały",
         "window": "nie",
         "amount": 10,
+        "type": "pudelko",
         "image": tort_42_32_15
     },
     {
@@ -103,6 +112,7 @@ const products = [
         "color": "Biały",
         "window": "nie",
         "amount": 25,
+        "type": "pudelko",
         "image": tort_bez_okienka
     },
     {
@@ -114,6 +124,7 @@ const products = [
         "color": "Biały",
         "window": "nie",
         "amount": 50,
+        "type": "pudelko",
         "image": tort_bez_okienka
     },
     {
@@ -125,7 +136,44 @@ const products = [
         "color": "Biały",
         "window": "nie",
         "amount": 15,
+        "type": "pudelko",
         "image": tort_bez_okienka
+    },
+    {
+        "id": 12,
+        "name": "Pojemnik na tort 1025",
+        "diameter": 185,
+        "height": 89,
+        "amount": 25,
+        "type": "pojemnik",
+        "image": tort_pojemnik
+    },
+    {
+        "id": 13,
+        "name": "Pojemnik na tort 1845",
+        "diameter": 250,
+        "height": 116,
+        "amount": 25,
+        "type": "pojemnik",
+        "image": tort_pojemnik
+    },
+    {
+        "id": 14,
+        "name": "Pojemnik na tort 1045",
+        "diameter": 296,
+        "height": 112,
+        "amount": 25,
+        "type": "pojemnik",
+        "image": tort_pojemnik
+    },
+    {
+        "id": 15,
+        "name": "Pojemnik na tort 1056",
+        "diameter": 360,
+        "height": 131,
+        "amount": 25,
+        "type": "pojemnik",
+        "image": tort_pojemnik
     }
 ]
 
