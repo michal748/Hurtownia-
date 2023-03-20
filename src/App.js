@@ -28,6 +28,7 @@ import PojemnikiCukiernicze from './components/PojemnikiCukiernicze';
 import PudelkaNaTorty from './components/PudelkaNaTorty'
 import ForemkiAluminiowe from './components/ForemkiAluminiowe';
 import PojemnikiSalatkowe from './components/PojemnikiSalatkowe';
+import TorebkiProzniowe from './components/TorebkiProzniowe';
 
 
 function App() {
@@ -61,6 +62,7 @@ function App() {
             <Route path="/pudelka_na_torty" element={<PudelkaNaTorty />} />
             <Route path="/foremki_aluminiowe" element={<ForemkiAluminiowe />} />
             <Route path="/pojemniki_salatkowe" element={<PojemnikiSalatkowe />} />
+            <Route path="/torebki_prozniowe" element={<TorebkiProzniowe />} />
             {/* <Route path="" element={<Contact />} /> */}
             <Route path="/" element={<Navigate to="/kontakt" />} />
             <Route

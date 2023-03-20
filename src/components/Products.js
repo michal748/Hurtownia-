@@ -1,67 +1,151 @@
-import React from 'react';
-import { Container, Alert } from 'react-bootstrap';
+import React from "react";
+import { Container, Alert } from "react-bootstrap";
 import { Link } from "react-router-dom";
 
 import torba_papierowa_z_uchem from "../images/torby_papierowe/uchwyt_plaski_320_170_290.png";
-import bagietka from "../images/torebki_papierowe/bagietka_270_120_50.jpg"
-import torebka_krzyzowa from "../images/torebki_krzyzowe/torebka_krzyzowa.jpg"
+import bagietka from "../images/torebki_papierowe/bagietka_270_120_50.jpg";
+import torebka_krzyzowa from "../images/torebki_krzyzowe/torebka_krzyzowa.jpg";
 import karton_transportowy from "../images/kartony_transportowe/karton_transportowy_25_15_8.jpeg";
 import patera_aluminiowa from "../images/tace_kateringowe/patera_aluminiowa.jpg";
-import pojemnik_nd from "../images/pojemniki_do_zgrzewu/pojemnik_nd.jpg"
-import folia_pod_zgrzew from "../images/pojemniki_do_zgrzewu/folia_pod_zgrzew.jpeg"
-import menubox_nd from "../images/pojemniki_styropianowe/menubox_nd.png"
-import zaupa_500 from "../images/zupy/zupka_500.jpg"
-import kubek_papierowy_kraft from "../images/kubki_papierowe/kubek.jpg"
-import kraft from "../images/pojemniki_kraft/kraft.jpg"
-import chinet_23 from "../images/talerze/chinet_23.jpg"
-import zloty_krazek from "../images/podklady_pod_tort/zloty_krazek.jpeg"
-import pizza from "../images/pizza/pizza.jpg"
-import folia_stretch_czarna from "../images/opakowania_przemyslowe/folia_stretch_czarna.jpg"
-import SingleProduct from './SingleProduct.js';
-import wiaderko from "../images/wiaderka/wiaderko_1l.jpg"
-import f80 from "../images/pojemniczki/f80.jpg"
-import tort from "../images/pudelka_na_torty/tort.jpg"
-import R59 from "../images/foremki_aluminiowe/R59.jpg"
-import salatka_diament from "../images/pojemniki_salatkowe/salatka_diament.jpg"
+import pojemnik_nd from "../images/pojemniki_do_zgrzewu/pojemnik_nd.jpg";
+import folia_pod_zgrzew from "../images/pojemniki_do_zgrzewu/folia_pod_zgrzew.jpeg";
+import menubox_nd from "../images/pojemniki_styropianowe/menubox_nd.png";
+import zaupa_500 from "../images/zupy/zupka_500.jpg";
+import kubek_papierowy_kraft from "../images/kubki_papierowe/kubek.jpg";
+import kraft from "../images/pojemniki_kraft/kraft.jpg";
+import chinet_23 from "../images/talerze/chinet_23.jpg";
+import zloty_krazek from "../images/podklady_pod_tort/zloty_krazek.jpeg";
+import pizza from "../images/pizza/pizza.jpg";
+import folia_stretch_czarna from "../images/opakowania_przemyslowe/folia_stretch_czarna.jpg";
+import SingleProduct from "./SingleProduct.js";
+import wiaderko from "../images/wiaderka/wiaderko_1l.jpg";
+import f80 from "../images/pojemniczki/f80.jpg";
+import tort from "../images/pudelka_na_torty/tort.jpg";
+import R59 from "../images/foremki_aluminiowe/R59.jpg";
+import salatka_diament from "../images/pojemniki_salatkowe/salatka_diament.jpg";
+import pape from "../images/torebki_prozniowe/pape.jpg";
 
-import { Helmet } from 'react-helmet';
+import { Helmet } from "react-helmet";
 
 export default function Products() {
-    return (
-        <div className="col container_column">
+  return (
+    <div className="col container_column">
+      <Helmet>
+        <title>Produkty - Hurtownia Opakowań Henryk Klimowicz</title>
+        <meta
+          name="description"
+          content="Zobacz nasze produkty: torby i torebki papierowe, opakowania jednorazowe, sztućce plastikowe, serwetki."
+        />
+        <link rel="canonical" href="/produkty" />
+      </Helmet>
 
-            <Helmet>
-                <title>Produkty - Hurtownia Opakowań Henryk Klimowicz</title>
-                <meta name="description" content="Zobacz nasze produkty: torby i torebki papierowe, opakowania jednorazowe, sztućce plastikowe, serwetki." />
-                <link rel="canonical" href="/produkty" />
-            </Helmet>
-
-            <div className="row justify-content-center p-4">
-
-                <SingleProduct link_to_products="/torby_papierowe_z_uchem" image_of_product={torba_papierowa_z_uchem} description="Torby papierowe z uchem"></SingleProduct>
-                <SingleProduct link_to_products="/torebki_papierowe" image_of_product={bagietka} description="Torebki papierowe"></SingleProduct>
-                <SingleProduct link_to_products="/torebki_krzyzowe" image_of_product={torebka_krzyzowa} description="Torebki krzyżowe"></SingleProduct>
-                <SingleProduct link_to_products="/kartony_transportowe" image_of_product={karton_transportowy} description="Kartony transportowe"></SingleProduct>
-                <SingleProduct link_to_products="/tace_kateringowe" image_of_product={patera_aluminiowa} description="Tace kateringowe"></SingleProduct>
-                <SingleProduct link_to_products="/pojemniki_pod_zgrzew" image_of_product={pojemnik_nd} description="Pojemniki pod zgrzew, przykrywki, folie"></SingleProduct>
-                <SingleProduct link_to_products="/pojemniki_okragle_pod_zgrzew" image_of_product={zaupa_500} description="Pojemniki okrągłe"></SingleProduct>
-                <SingleProduct link_to_products="/przykrycia_do_pojemnikow_pod_zgrzew" image_of_product={folia_pod_zgrzew} description="Przykrycia do pojemników pod zgrzew"></SingleProduct>
-                <SingleProduct link_to_products="/pojemniki_styropianowe" image_of_product={menubox_nd} description="Pojemniki obiadowe"></SingleProduct>
-                <SingleProduct link_to_products="/kubeczki_papierowe" image_of_product={kubek_papierowy_kraft} description="Kubeczki papierowe przykrywki, owijki"></SingleProduct>
-                <SingleProduct link_to_products="/pojemniki_kraft" image_of_product={kraft} description="Pojemniki kraft"></SingleProduct>
-                <SingleProduct link_to_products="/talerze" image_of_product={chinet_23} description="Talerze i tacki"></SingleProduct>
-                <SingleProduct link_to_products="/podklady_pod_tort" image_of_product={zloty_krazek} description="Podkłady pod tort"></SingleProduct>
-                <SingleProduct link_to_products="/pizza" image_of_product={pizza} description="Kartony na pizze"></SingleProduct>
-                <SingleProduct link_to_products="/opakowania_przemyslowe" image_of_product={folia_stretch_czarna} description="Opakowania przemysłowe"></SingleProduct>
-                <SingleProduct link_to_products="/wiaderka" image_of_product={wiaderko} description="Wiaderka do żywności"></SingleProduct>
-                <SingleProduct link_to_products="/pojemniki_cukiernicze" image_of_product={f80} description="Pojemniki cukiernicze"></SingleProduct>
-                <SingleProduct link_to_products="/pudelka_na_torty" image_of_product={tort} description="Pudelka na torty"></SingleProduct>
-                <SingleProduct link_to_products="/foremki_aluminiowe" image_of_product={R59} description="Foremki aluminiowe"></SingleProduct>
-                <SingleProduct link_to_products="/pojemniki_salatkowe" image_of_product={salatka_diament} description="Pojemniki sałatkowe"></SingleProduct>
-
-            </div >
-
-
-        </div >
-    )
+      <div className="row justify-content-center p-4">
+        <SingleProduct
+          link_to_products="/torby_papierowe_z_uchem"
+          image_of_product={torba_papierowa_z_uchem}
+          description="Torby papierowe z uchem"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/torebki_papierowe"
+          image_of_product={bagietka}
+          description="Torebki papierowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/torebki_krzyzowe"
+          image_of_product={torebka_krzyzowa}
+          description="Torebki krzyżowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/kartony_transportowe"
+          image_of_product={karton_transportowy}
+          description="Kartony transportowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/tace_kateringowe"
+          image_of_product={patera_aluminiowa}
+          description="Tace kateringowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/pojemniki_pod_zgrzew"
+          image_of_product={pojemnik_nd}
+          description="Pojemniki pod zgrzew, przykrywki, folie"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/pojemniki_okragle_pod_zgrzew"
+          image_of_product={zaupa_500}
+          description="Pojemniki okrągłe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/przykrycia_do_pojemnikow_pod_zgrzew"
+          image_of_product={folia_pod_zgrzew}
+          description="Przykrycia do pojemników pod zgrzew"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/pojemniki_styropianowe"
+          image_of_product={menubox_nd}
+          description="Pojemniki obiadowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/kubeczki_papierowe"
+          image_of_product={kubek_papierowy_kraft}
+          description="Kubeczki papierowe przykrywki, owijki"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/pojemniki_kraft"
+          image_of_product={kraft}
+          description="Pojemniki kraft"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/talerze"
+          image_of_product={chinet_23}
+          description="Talerze i tacki"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/podklady_pod_tort"
+          image_of_product={zloty_krazek}
+          description="Podkłady pod tort"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/pizza"
+          image_of_product={pizza}
+          description="Kartony na pizze"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/opakowania_przemyslowe"
+          image_of_product={folia_stretch_czarna}
+          description="Opakowania przemysłowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/wiaderka"
+          image_of_product={wiaderko}
+          description="Wiaderka do żywności"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/pojemniki_cukiernicze"
+          image_of_product={f80}
+          description="Pojemniki cukiernicze"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/pudelka_na_torty"
+          image_of_product={tort}
+          description="Pudelka na torty"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/foremki_aluminiowe"
+          image_of_product={R59}
+          description="Foremki aluminiowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/pojemniki_salatkowe"
+          image_of_product={salatka_diament}
+          description="Pojemniki sałatkowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/torebki_prozniowe"
+          image_of_product={pape}
+          description="Torebki próżniowe"
+        ></SingleProduct>
+      </div>
+    </div>
+  );
 }
