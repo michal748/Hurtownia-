@@ -76,6 +76,10 @@ export default function Navigation() {
               <NavDropdown.Item href="/torebki_prozniowe">
                 Torebki do pakowania próżniowego
               </NavDropdown.Item>
+              <NavDropdown.Item href="/rekawiczki">Rękawiczki</NavDropdown.Item>
+              <NavDropdown.Item href="/reklamowki_foliowe">
+                Reklamówki foliowe
+              </NavDropdown.Item>
             </NavDropdown>
             <Nav.Link as={Link} to="/katalog">
               Katalogi

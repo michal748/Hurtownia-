@@ -24,6 +24,8 @@ import tort from "../images/pudelka_na_torty/tort.jpg";
 import R59 from "../images/foremki_aluminiowe/R59.jpg";
 import salatka_diament from "../images/pojemniki_salatkowe/salatka_diament.jpg";
 import pape from "../images/torebki_prozniowe/pape.jpg";
+import nitryle_niebieskie from "../images/rekawiczki/nitryle_niebieskie.jpg";
+import reklamowka from "../images/reklamowki/zolta.jpg";
 
 import { Helmet } from "react-helmet";
 
@@ -144,6 +146,16 @@ export default function Products() {
           link_to_products="/torebki_prozniowe"
           image_of_product={pape}
           description="Torebki próżniowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/rekawiczki"
+          image_of_product={nitryle_niebieskie}
+          description="Rękawiczki"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/reklamowki_foliowe"
+          image_of_product={reklamowka}
+          description="Reklamówki foliowe"
         ></SingleProduct>
       </div>
     </div>
