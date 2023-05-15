@@ -1,7 +1,7 @@
 .container_column{
-    padding-top: 10px;
-    margin-left: 100px;
-    margin-right: 100px;
+    padding-top: 1%;
+    margin-left: 3%;
+    margin-right: 3%;
 }
 
 .c_image{
@@ -12,5 +12,25 @@
 .dropdown-menu {
     max-height: 300px;
     overflow-y: scroll;
-  }
+}
 
+.asd{
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.my-nav-container{
+    padding-left: 8.5% !important
+}
+
+.product-header-font{
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 4%;
+}
+
+@media screen and (max-width:500px) {
+    .product-header-font{
+      font-size: calc(.6rem + .6rem);
+  }
+}

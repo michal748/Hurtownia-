@@ -6,6 +6,7 @@ import Form from "react-bootstrap/Form";
 import InputGroup from "react-bootstrap/InputGroup";
 import ProductHeader from "./ProductHeader.js";
 import { Helmet } from "react-helmet";
+import Accordion from "react-bootstrap/Accordion";
 
 import { products } from "../products/rekawiczki_data";
 
@@ -67,7 +68,7 @@ export default function Rekawiczki() {
 
       <ProductHeader product_name="Rękawiczki nitrylowe, lateksowe, winylowe oraz robocze"></ProductHeader>
 
-      <div className="row">{list_of_products}</div>
+      <div className="row justify-content-center">{list_of_products}</div>
 
       <Modal show={show} onHide={handleClose} centered size="xl">
         <img src={image_to_display} className="img-fluid" alt="wzór" />

@@ -36,6 +36,26 @@
     font-size: 20px;
 }
 
+@media screen and (max-width:500px) {
+  .contact-info{
+    font-size: calc(.5rem + .5rem);
+}
+}
+
+.contact-padding-top{
+  padding-top: 3%;
+}
+
+.contact-address-align{
+  text-align: center;
+}
+
+
+.contact-align{
+  text-align: center;
+  padding-top: 6%;
+}
+
   
   /* a.subnav_link:link {
     text-decoration: none; }

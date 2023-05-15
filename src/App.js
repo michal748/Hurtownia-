@@ -41,7 +41,7 @@ function App() {
     <Router>
       <Container fluid>
         <Navigation />
-        <div className="row">
+        <div className="row justify-content-center">
           <Routes>
             <Route path="/start" element={<Start />} />
             <Route path="/kontakt" element={<Contact />} />

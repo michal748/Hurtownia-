@@ -4,6 +4,7 @@ import Button from "react-bootstrap/Button";
 import Card from "react-bootstrap/Card";
 import Modal from "react-bootstrap/Modal";
 import Form from "react-bootstrap/Form";
+import Accordion from "react-bootstrap/Accordion";
 import InputGroup from "react-bootstrap/InputGroup";
 
 import ProductHeader from "./ProductHeader.js";
@@ -213,57 +214,66 @@ export default function Pizza() {
 
       <ProductHeader product_name="Kartony na pizze"></ProductHeader>
 
-      <div className="row">
-        <div className="col-md-2">
-          <InputGroup className="mb-2">
-            <InputGroup.Text>Rozmiar</InputGroup.Text>
-            <Form.Select
-              id="select_size"
-              aria-label="select_size"
-              onChange={(e) => filter(e)}
-            >
-              <option value="">Wszystko</option>
-              <option value="26">26</option>
-              <option value="28">28</option>
-              <option value="31">31</option>
-              <option value="32">32</option>
-              <option value="36">36</option>
-              <option value="41">41</option>
-              <option value="45">45</option>
-              <option value="50">50</option>
-              <option value="60">60</option>
-            </Form.Select>
-          </InputGroup>
-        </div>
+      <div className="row asd">
+        <Accordion>
+          <Accordion.Item eventKey="0">
+            <Accordion.Header>Filtruj produkty</Accordion.Header>
+            <Accordion.Body style={{ "margin-top": 20 }}>
+              <div className="row">
+                <div className="col-md-2">
+                  <InputGroup className="mb-2">
+                    <InputGroup.Text>Rozmiar</InputGroup.Text>
+                    <Form.Select
+                      id="select_size"
+                      aria-label="select_size"
+                      onChange={(e) => filter(e)}
+                    >
+                      <option value="">Wszystko</option>
+                      <option value="26">26</option>
+                      <option value="28">28</option>
+                      <option value="31">31</option>
+                      <option value="32">32</option>
+                      <option value="36">36</option>
+                      <option value="41">41</option>
+                      <option value="45">45</option>
+                      <option value="50">50</option>
+                      <option value="60">60</option>
+                    </Form.Select>
+                  </InputGroup>
+                </div>
 
-        <div className="col-md-2">
-          <InputGroup className="mb-2">
-            <InputGroup.Text>Typ</InputGroup.Text>
-            <Form.Select
-              id="select_type"
-              aria-label="select_type"
-              onChange={(e) => filter(e)}
-            >
-              <option value="">Wszystko</option>
-              <option value="karton">Karton</option>
-              <option value="Podkład">Podkład</option>
-            </Form.Select>
-          </InputGroup>
-        </div>
+                <div className="col-md-2">
+                  <InputGroup className="mb-2">
+                    <InputGroup.Text>Typ</InputGroup.Text>
+                    <Form.Select
+                      id="select_type"
+                      aria-label="select_type"
+                      onChange={(e) => filter(e)}
+                    >
+                      <option value="">Wszystko</option>
+                      <option value="karton">Karton</option>
+                      <option value="Podkład">Podkład</option>
+                    </Form.Select>
+                  </InputGroup>
+                </div>
 
-        <div className="col-md-3">
-          <InputGroup className="mb-3">
-            <InputGroup.Text>Sortowanie</InputGroup.Text>
-            <Form.Select id="select_sort" onChange={(e) => sort(e)}>
-              <option value="1">Domyślne</option>
-              <option value="2">Rozmiar rosnąco</option>
-              <option value="3">Rozmiar malejąco</option>
-            </Form.Select>
-          </InputGroup>
-        </div>
+                <div className="col-md-3">
+                  <InputGroup className="mb-3">
+                    <InputGroup.Text>Sortowanie</InputGroup.Text>
+                    <Form.Select id="select_sort" onChange={(e) => sort(e)}>
+                      <option value="1">Domyślne</option>
+                      <option value="2">Rozmiar rosnąco</option>
+                      <option value="3">Rozmiar malejąco</option>
+                    </Form.Select>
+                  </InputGroup>
+                </div>
+              </div>
+            </Accordion.Body>
+          </Accordion.Item>
+        </Accordion>
       </div>
 
-      <div className="row">{list_of_products}</div>
+      <div className="row justify-content-center">{list_of_products}</div>
 
       <Modal show={show} onHide={handleClose} centered size="xl">
         <img src={image_to_display} className="img-fluid" alt="wzór" />
