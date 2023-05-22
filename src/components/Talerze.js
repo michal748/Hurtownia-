@@ -278,7 +278,7 @@ export default function Talerze() {
 
       <ProductHeader product_name="Talerze plastikowe, ekologiczne, tacki tekturowe"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

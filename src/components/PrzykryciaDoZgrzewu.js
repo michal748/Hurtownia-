@@ -205,7 +205,7 @@ export default function TaceKateringowe() {
 
       <ProductHeader product_name="Przykrycia do pojemników pod zgrzew"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

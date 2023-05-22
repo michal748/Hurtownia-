@@ -294,7 +294,7 @@ export default function TaceKateringowe() {
 
       <ProductHeader product_name="Tace kateringowe"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

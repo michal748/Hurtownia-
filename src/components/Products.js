@@ -26,6 +26,7 @@ import salatka_diament from "../images/pojemniki_salatkowe/salatka_diament.jpg";
 import pape from "../images/torebki_prozniowe/pape.jpg";
 import nitryle_niebieskie from "../images/rekawiczki/nitryle_niebieskie.jpg";
 import reklamowka from "../images/reklamowki/zolta.jpg";
+import serwetka from "../images/serwetki/czerwona.jpg";
 
 import { Helmet } from "react-helmet";
 
@@ -156,6 +157,11 @@ export default function Products() {
           link_to_products="/reklamowki_foliowe"
           image_of_product={reklamowka}
           description="Reklamówki foliowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/serwetki"
+          image_of_product={serwetka}
+          description="Serwetki"
         ></SingleProduct>
       </div>
     </div>

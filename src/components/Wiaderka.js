@@ -232,7 +232,7 @@ export default function Wiaderka() {
 
       <ProductHeader product_name="Wiaderka do przechowywania żywności"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

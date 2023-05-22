@@ -84,6 +84,7 @@ export default function Navigation() {
                 <NavDropdown.Item href="/reklamowki_foliowe">
                   Reklamówki foliowe
                 </NavDropdown.Item>
+                <NavDropdown.Item href="/serwetki">Serwetki</NavDropdown.Item>
               </NavDropdown>
               <Nav.Link as={Link} to="/katalog">
                 Katalogi

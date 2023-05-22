@@ -8,7 +8,7 @@ import kod from "../images/reklamowki/kod.jpg";
 const products = [
   {
     id: 0,
-    name: "Reklamowka foliowa na rolce",
+    name: "Reklamówka foliowa na rolce",
     width: 22,
     height: 40,
     amount: "100 szt.",
@@ -16,7 +16,7 @@ const products = [
   },
   {
     id: 1,
-    name: "Reklamowka foliowa 22x40",
+    name: "Reklamówka foliowa 22x40",
     width: 22,
     height: 40,
     amount: "100 szt.",
@@ -24,7 +24,7 @@ const products = [
   },
   {
     id: 2,
-    name: "Reklamowka foliowa 25x43",
+    name: "Reklamówka foliowa 25x43",
     width: 25,
     height: 43,
     amount: "100 szt.",
@@ -32,7 +32,7 @@ const products = [
   },
   {
     id: 3,
-    name: "Reklamowka foliowa 25x45 wzmacniana",
+    name: "Reklamówka foliowa 25x45 wzmacniana",
     width: 25,
     height: 45,
     amount: "100 szt.",
@@ -40,7 +40,7 @@ const products = [
   },
   {
     id: 4,
-    name: "Reklamowka foliowa 28x50",
+    name: "Reklamówka foliowa 28x50",
     width: 28,
     height: 50,
     amount: "200 szt.",
@@ -48,7 +48,7 @@ const products = [
   },
   {
     id: 5,
-    name: "Reklamowka foliowa 30x55",
+    name: "Reklamówka foliowa 30x55",
     width: 30,
     height: 55,
     amount: "100 szt.",
@@ -56,7 +56,7 @@ const products = [
   },
   {
     id: 6,
-    name: "Reklamowka foliowa 30x55 wzmacniana",
+    name: "Reklamówka foliowa 30x55 wzmacniana",
     width: 30,
     height: 55,
     amount: "100 szt.",
@@ -64,7 +64,7 @@ const products = [
   },
   {
     id: 7,
-    name: "Reklamowka foliowa 30x55 40μm z kodem",
+    name: "Reklamówka foliowa 30x55 40μm z kodem",
     width: 30,
     height: 55,
     amount: "100 szt.",
@@ -72,7 +72,7 @@ const products = [
   },
   {
     id: 8,
-    name: "Reklamowka foliowa 34x65",
+    name: "Reklamówka foliowa 34x65",
     width: 34,
     height: 65,
     amount: "100 szt.",
@@ -80,7 +80,7 @@ const products = [
   },
   {
     id: 9,
-    name: "Reklamowka foliowa 44x70",
+    name: "Reklamówka foliowa 44x70",
     width: 44,
     height: 70,
     amount: "100 szt.",
@@ -88,7 +88,7 @@ const products = [
   },
   {
     id: 10,
-    name: "Reklamowka foliowa 44x90 biała",
+    name: "Reklamówka foliowa 44x90 biała",
     width: 44,
     height: 90,
     amount: "100 szt.",
@@ -96,7 +96,7 @@ const products = [
   },
   {
     id: 11,
-    name: "Reklamowka foliowa 44x90 czarna",
+    name: "Reklamówka foliowa 44x90 czarna",
     width: 44,
     height: 90,
     amount: "100 szt.",

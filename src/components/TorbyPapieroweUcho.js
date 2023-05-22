@@ -316,134 +316,106 @@ export default function TorbyPapieroweUcho() {
 
       <ProductHeader product_name="Torby papierowe z uchem"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>
             <Accordion.Body style={{ "margin-top": 20 }}>
               <div className="row asd">
-                <Accordion>
-                  <Accordion.Item eventKey="0">
-                    <Accordion.Header>Filtruj produkty</Accordion.Header>
-                    <Accordion.Body style={{ "margin-top": 20 }}>
-                      <div className="row">
-                        <div className="col-md-2">
-                          <InputGroup
-                            className="mb-3"
-                            onChange={(e) => filter(e)}
-                          >
-                            <InputGroup.Text>Długość min.</InputGroup.Text>
-                            <Form.Control
-                              id="form_min_length"
-                              aria-label="min_length"
-                            />
-                          </InputGroup>
-                        </div>
+                <div className="row">
+                  <div className="col-md-2">
+                    <InputGroup className="mb-3" onChange={(e) => filter(e)}>
+                      <InputGroup.Text>Długość min.</InputGroup.Text>
+                      <Form.Control
+                        id="form_min_length"
+                        aria-label="min_length"
+                      />
+                    </InputGroup>
+                  </div>
 
-                        <div className="col-md-2">
-                          <InputGroup
-                            className="mb-3"
-                            onChange={(e) => filter(e)}
-                          >
-                            <InputGroup.Text>Szerokość min.</InputGroup.Text>
-                            <Form.Control
-                              id="form_min_width"
-                              aria-label="min_width"
-                            />
-                          </InputGroup>
-                        </div>
+                  <div className="col-md-2">
+                    <InputGroup className="mb-3" onChange={(e) => filter(e)}>
+                      <InputGroup.Text>Szerokość min.</InputGroup.Text>
+                      <Form.Control
+                        id="form_min_width"
+                        aria-label="min_width"
+                      />
+                    </InputGroup>
+                  </div>
 
-                        <div className="col-md-2">
-                          <InputGroup
-                            className="mb-3"
-                            onChange={(e) => filter(e)}
-                          >
-                            <InputGroup.Text>Wysokość min.</InputGroup.Text>
-                            <Form.Control
-                              id="form_min_height"
-                              aria-label="min_height"
-                            />
-                          </InputGroup>
-                        </div>
+                  <div className="col-md-2">
+                    <InputGroup className="mb-3" onChange={(e) => filter(e)}>
+                      <InputGroup.Text>Wysokość min.</InputGroup.Text>
+                      <Form.Control
+                        id="form_min_height"
+                        aria-label="min_height"
+                      />
+                    </InputGroup>
+                  </div>
 
-                        <div className="col-md-2">
-                          <InputGroup className="mb-3">
-                            <InputGroup.Text>Kolor</InputGroup.Text>
-                            <Form.Select
-                              id="form_color"
-                              aria-label="color_select"
-                              onChange={(e) => filter(e)}
-                            >
-                              <option value="">Wszystko</option>
-                              <option value="Brązowy">Brązowy</option>
-                              <option value="Biały">Biały</option>
-                              <option value="Nadruk">Nadruk</option>
-                            </Form.Select>
-                          </InputGroup>
-                        </div>
+                  <div className="col-md-2">
+                    <InputGroup className="mb-3">
+                      <InputGroup.Text>Kolor</InputGroup.Text>
+                      <Form.Select
+                        id="form_color"
+                        aria-label="color_select"
+                        onChange={(e) => filter(e)}
+                      >
+                        <option value="">Wszystko</option>
+                        <option value="Brązowy">Brązowy</option>
+                        <option value="Biały">Biały</option>
+                        <option value="Nadruk">Nadruk</option>
+                      </Form.Select>
+                    </InputGroup>
+                  </div>
 
-                        <div className="col-md-3">
-                          <InputGroup className="mb-3">
-                            <InputGroup.Text>Sortowanie</InputGroup.Text>
-                            <Form.Select
-                              id="select_sort"
-                              onChange={(e) => sort(e)}
-                            >
-                              <option value="1">Domyślne</option>
-                              <option value="2">Szerokość rosnąco</option>
-                              <option value="3">Szerokość malejąco</option>
-                              <option value="4">Długość rosnąco</option>
-                              <option value="5">Długość malejąco</option>
-                              <option value="6">Wysokość rosnąco</option>
-                              <option value="7">Wysokość malejąco</option>
-                            </Form.Select>
-                          </InputGroup>
-                        </div>
-                      </div>
+                  <div className="col-md-3">
+                    <InputGroup className="mb-3">
+                      <InputGroup.Text>Sortowanie</InputGroup.Text>
+                      <Form.Select id="select_sort" onChange={(e) => sort(e)}>
+                        <option value="1">Domyślne</option>
+                        <option value="2">Szerokość rosnąco</option>
+                        <option value="3">Szerokość malejąco</option>
+                        <option value="4">Długość rosnąco</option>
+                        <option value="5">Długość malejąco</option>
+                        <option value="6">Wysokość rosnąco</option>
+                        <option value="7">Wysokość malejąco</option>
+                      </Form.Select>
+                    </InputGroup>
+                  </div>
+                </div>
 
-                      <div className="row">
-                        <div className="col-md-2">
-                          <InputGroup
-                            className="mb-3"
-                            onChange={(e) => filter(e)}
-                          >
-                            <InputGroup.Text>Długość max.</InputGroup.Text>
-                            <Form.Control
-                              id="form_max_length"
-                              aria-label="max_length"
-                            />
-                          </InputGroup>
-                        </div>
+                <div className="row">
+                  <div className="col-md-2">
+                    <InputGroup className="mb-3" onChange={(e) => filter(e)}>
+                      <InputGroup.Text>Długość max.</InputGroup.Text>
+                      <Form.Control
+                        id="form_max_length"
+                        aria-label="max_length"
+                      />
+                    </InputGroup>
+                  </div>
 
-                        <div className="col-md-2">
-                          <InputGroup
-                            className="mb-3"
-                            onChange={(e) => filter(e)}
-                          >
-                            <InputGroup.Text>Szerokość max.</InputGroup.Text>
-                            <Form.Control
-                              id="form_max_width"
-                              aria-label="max_width"
-                            />
-                          </InputGroup>
-                        </div>
+                  <div className="col-md-2">
+                    <InputGroup className="mb-3" onChange={(e) => filter(e)}>
+                      <InputGroup.Text>Szerokość max.</InputGroup.Text>
+                      <Form.Control
+                        id="form_max_width"
+                        aria-label="max_width"
+                      />
+                    </InputGroup>
+                  </div>
 
-                        <div className="col-md-2">
-                          <InputGroup
-                            className="mb-3"
-                            onChange={(e) => filter(e)}
-                          >
-                            <InputGroup.Text>Wysokość max.</InputGroup.Text>
-                            <Form.Control
-                              id="form_max_height"
-                              aria-label="max_height"
-                            />
-                          </InputGroup>
-                        </div>
-                      </div>
-                    </Accordion.Body>
-                  </Accordion.Item>
-                </Accordion>
+                  <div className="col-md-2">
+                    <InputGroup className="mb-3" onChange={(e) => filter(e)}>
+                      <InputGroup.Text>Wysokość max.</InputGroup.Text>
+                      <Form.Control
+                        id="form_max_height"
+                        aria-label="max_height"
+                      />
+                    </InputGroup>
+                  </div>
+                </div>
               </div>
             </Accordion.Body>
           </Accordion.Item>

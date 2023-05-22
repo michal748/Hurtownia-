@@ -106,7 +106,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="col-md-6">
+          <div className="col-md-6 google-map-col">
             <iframe
               title="Mapa"
               height="100%"

@@ -248,7 +248,7 @@ export default function TorebkiKrzyzowe() {
 
       <ProductHeader product_name="Torebki krzyżowe"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

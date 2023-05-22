@@ -246,7 +246,7 @@ export default function PojemnikiOkraglePodZgrzew() {
 
       <ProductHeader product_name="Pojemniki okrągłe pod zgrzew"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

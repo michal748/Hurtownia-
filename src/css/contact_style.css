@@ -1,19 +1,19 @@
 .img {
   border-radius: 10px;
   background: #fff;
-  box-shadow: 0 6px 10px rgba(0,0,0,.08), 0 0 6px rgba(0,0,0,.05);
-  transition: .3s transform cubic-bezier(.155,1.105,.295,1.12),.3s box-shadow,.3s -webkit-transform cubic-bezier(.155,1.105,.295,1.12);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, .08), 0 0 6px rgba(0, 0, 0, .05);
+  transition: .3s transform cubic-bezier(.155, 1.105, .295, 1.12), .3s box-shadow, .3s -webkit-transform cubic-bezier(.155, 1.105, .295, 1.12);
   padding: 14px 80px 18px 36px;
   cursor: pointer;
   margin: 10px;
   border: 1px solid rgb(214, 214, 214);
 }
 
-.single_product{
+.single_product {
   width: 14rem !important;
 }
 
-.zzz{
+.zzz {
   min-height: 200px;
 }
 
@@ -28,64 +28,64 @@
 
   transform: scale(1.05);
   /* box-shadow: 5px 5px 20px #9ad0ff; */
-  box-shadow: 0 10px 20px rgba(0,0,0,.12), 0 4px 8px rgba(0,0,0,.06);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, .12), 0 4px 8px rgba(0, 0, 0, .06);
 }
 
 
-.contact-info{
-    font-size: 20px;
+.contact-info {
+  font-size: 20px;
 }
 
 @media screen and (max-width:500px) {
-  .contact-info{
+  .contact-info {
     font-size: calc(.5rem + .5rem);
-}
+  }
+
+  .google-map-col {
+    padding-top: 5%;
+    padding-bottom: 5%;
+  }
 }
 
-.contact-padding-top{
+.contact-padding-top {
   padding-top: 3%;
 }
 
-.contact-address-align{
+.contact-address-align {
   text-align: center;
 }
 
 
-.contact-align{
+.contact-align {
   text-align: center;
   padding-top: 6%;
 }
 
-  
-  /* a.subnav_link:link {
-    text-decoration: none; }
-  
-  a.subnav_link:hover {
-    cursor: pointer;
-    color: #0275d8; } */
+a.subnav_link:link {
+  color: #0275d8;
+  text-decoration: none;
+}
 
+a.subnav_link:visited {
+  color: black;
+}
 
-      
-    a.subnav_link:link {
-        color:  #0275d8;
-        text-decoration: none; }
-      
-      a.subnav_link:visited {
-        color: black; }
-      
-      a.subnav_link:hover {                  /* MUST OCCUR AFTER VISITED */
-        cursor: pointer;
-        color: #0275d8; }
-      
-      a.subnav_link:active {
-        color: #0275d8; }
+a.subnav_link:hover {
+  /* MUST OCCUR AFTER VISITED */
+  cursor: pointer;
+  color: #0275d8;
+}
 
-        .my-class {
-            border-radius: 15%;
-            transition: 400ms;
-        } 
+a.subnav_link:active {
+  color: #0275d8;
+}
 
-        .my-class:hover {
-            border-radius: 0%;
-            transition: 400ms;
-        } 
+.my-class {
+  border-radius: 15%;
+  transition: 400ms;
+}
+
+.my-class:hover {
+  border-radius: 0%;
+  transition: 400ms;
+}

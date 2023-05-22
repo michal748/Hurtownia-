@@ -164,7 +164,7 @@ export default function PudelkaNaTorty() {
 
       <ProductHeader product_name="Pudełka na torty i ciasta"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

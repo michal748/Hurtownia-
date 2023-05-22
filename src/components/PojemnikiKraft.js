@@ -270,7 +270,7 @@ export default function PojemnikiKraft() {
 
       <ProductHeader product_name="Pojemniki kraft"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

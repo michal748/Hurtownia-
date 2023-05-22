@@ -209,7 +209,7 @@ export default function KartonyTransportowe() {
 
       <ProductHeader product_name="Kartony transportowe"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

@@ -345,7 +345,7 @@ export default function KubkiPapierowe() {
 
       <ProductHeader product_name="Kubeczki papierowe, przykrywki, owijki"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

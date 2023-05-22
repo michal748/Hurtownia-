@@ -134,7 +134,7 @@ export default function OpakowaniaPrzemyslowe() {
 
       <ProductHeader product_name="Opkowania przemysłowe"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>

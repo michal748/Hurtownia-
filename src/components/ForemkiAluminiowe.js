@@ -225,7 +225,7 @@ export default function ForemkiAluminiowe() {
 
       <ProductHeader product_name="Foremki aluminiowe"></ProductHeader>
 
-      <div className="row asd">
+      <div className="row my-accodrion-row">
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>
