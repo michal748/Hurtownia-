@@ -6,7 +6,7 @@ import Nav from "react-bootstrap/Nav";
 
 import contact_style from "../css/contact_style.css";
 
-export default function Products({ product_name }) {
+export default function ProductHeader({ product_name }) {
   return (
     <div className="row mt-3 product-header-col ">
       <div className="col-auto my-array-col ">
@@ -16,7 +16,9 @@ export default function Products({ product_name }) {
           />
         </Link>
       </div>
-      <div className="col product-header-font">{product_name}</div>
+      <div className="col product-header-font">
+        <h1>{product_name}</h1>
+      </div>
     </div>
   );
 }

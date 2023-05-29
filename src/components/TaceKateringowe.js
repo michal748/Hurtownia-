@@ -289,7 +289,7 @@ export default function TaceKateringowe() {
           name="description"
           content="Tace kateringowe do serwowania posiłków na zimno i na ciepło."
         />
-        <link rel="canonical" href="/tace_kateringowe" />
+        <link rel="canonical" href="/tace-kateringowe" />
       </Helmet>
 
       <ProductHeader product_name="Tace kateringowe"></ProductHeader>

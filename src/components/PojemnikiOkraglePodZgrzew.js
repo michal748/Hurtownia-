@@ -241,7 +241,7 @@ export default function PojemnikiOkraglePodZgrzew() {
           name="description"
           content="Pojemniki okrągłe do pakowania zup, surówek i jedzenia na wynos."
         />
-        <link rel="canonical" href="/pojemniki_okragle_pod_zgrzew" />
+        <link rel="canonical" href="/pojemniki-okragle-pod-zgrzew" />
       </Helmet>
 
       <ProductHeader product_name="Pojemniki okrągłe pod zgrzew"></ProductHeader>

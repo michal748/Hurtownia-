@@ -126,7 +126,7 @@ export default function ReklamowkiFoliowe() {
           name="description"
           content="Reklamówki foliowe do pakowania zakupów."
         />
-        <link rel="canonical" href="/reklamowki_foliowe" />
+        <link rel="canonical" href="/reklamowki-foliowe" />
       </Helmet>
 
       <ProductHeader product_name="Reklamówki foliowe"></ProductHeader>

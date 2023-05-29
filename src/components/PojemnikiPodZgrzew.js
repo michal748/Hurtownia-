@@ -609,7 +609,7 @@ export default function PojemnikiPodZgrzew() {
           name="description"
           content="Pojemniki pod zgrzew do pakowania jedzenia na wynos."
         />
-        <link rel="canonical" href="/pojemniki_pod_zgrzew" />
+        <link rel="canonical" href="/pojemniki-pod-zgrzew" />
       </Helmet>
 
       <ProductHeader product_name="Pojemniki pod zgrzew"></ProductHeader>

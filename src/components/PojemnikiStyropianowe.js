@@ -362,7 +362,7 @@ export default function PojemnikiStyropianowe() {
           name="description"
           content="Pojemniki obiadowe styropianowe do pakowania jedzenia na wynos."
         />
-        <link rel="canonical" href="/pojemniki_styropianowe" />
+        <link rel="canonical" href="/pojemniki-styropianowe" />
       </Helmet>
 
       <ProductHeader product_name="Pojemniki obiadowe"></ProductHeader>

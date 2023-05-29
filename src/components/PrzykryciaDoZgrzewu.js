@@ -200,7 +200,7 @@ export default function TaceKateringowe() {
           name="description"
           content="Przykrycia do pojemników pod zgrzew. Folie do zgrzewu oraz przykryki plastikowe."
         />
-        <link rel="canonical" href="/przykrycia_do_pojemnikow_pod_zgrzew" />
+        <link rel="canonical" href="/przykrycia-do-pojemnikow-pod-zgrzew" />
       </Helmet>
 
       <ProductHeader product_name="Przykrycia do pojemników pod zgrzew"></ProductHeader>

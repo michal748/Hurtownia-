@@ -304,14 +304,16 @@ export default function TorbyPapieroweUcho() {
   return (
     <div className="col container_column">
       <Helmet>
-        <title>
-          Torby papierowe z uchem - Hurtownia Opakowań Henryk Klimowicz
-        </title>
+        <title>Torby papierowe z uchem - Hurtownia Opakowań Klimowicz</title>
         <meta
           name="description"
           content="Przeglądaj torby papierowe z uchem na zakupy dostępne w naszej ofercie. Różne rozmiary oraz kolory."
         />
-        <link rel="canonical" href="/torby_papierowe_z_uchem" />
+        <meta
+          name="keywords"
+          content="Troba papierowa, ekologiczne, torby papierowe z uchwytem, torebki papierowe"
+        />
+        <link rel="canonical" href="/torby-papierowe-z-uchem" />
       </Helmet>
 
       <ProductHeader product_name="Torby papierowe z uchem"></ProductHeader>
@@ -320,7 +322,7 @@ export default function TorbyPapieroweUcho() {
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>
-            <Accordion.Body style={{ "margin-top": 20 }}>
+            <Accordion.Body style={{ margiTop: 20 }}>
               <div className="row asd">
                 <div className="row">
                   <div className="col-md-2">

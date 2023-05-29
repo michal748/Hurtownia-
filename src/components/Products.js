@@ -44,57 +44,57 @@ export default function Products() {
 
       <div className="row justify-content-center p-4">
         <SingleProduct
-          link_to_products="/torby_papierowe_z_uchem"
+          link_to_products="/torby-papierowe-z-uchem"
           image_of_product={torba_papierowa_z_uchem}
           description="Torby papierowe z uchem"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/torebki_papierowe"
+          link_to_products="/torebki-papierowe"
           image_of_product={bagietka}
           description="Torebki papierowe"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/torebki_krzyzowe"
+          link_to_products="/torebki-krzyzowe"
           image_of_product={torebka_krzyzowa}
           description="Torebki krzyżowe"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/kartony_transportowe"
+          link_to_products="/kartony-transportowe"
           image_of_product={karton_transportowy}
           description="Kartony transportowe"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/tace_kateringowe"
+          link_to_products="/tace-kateringowe"
           image_of_product={patera_aluminiowa}
           description="Tace kateringowe"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/pojemniki_pod_zgrzew"
+          link_to_products="/pojemniki-pod-zgrzew"
           image_of_product={pojemnik_nd}
           description="Pojemniki pod zgrzew, przykrywki, folie"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/pojemniki_okragle_pod_zgrzew"
+          link_to_products="/pojemniki-okragle-pod-zgrzew"
           image_of_product={zaupa_500}
           description="Pojemniki okrągłe"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/przykrycia_do_pojemnikow_pod_zgrzew"
+          link_to_products="/przykrycia-do-pojemnikow-pod-zgrzew"
           image_of_product={folia_pod_zgrzew}
           description="Przykrycia do pojemników pod zgrzew"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/pojemniki_styropianowe"
+          link_to_products="/pojemniki-styropianowe"
           image_of_product={menubox_nd}
           description="Pojemniki obiadowe"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/kubeczki_papierowe"
+          link_to_products="/kubeczki-papierowe"
           image_of_product={kubek_papierowy_kraft}
           description="Kubeczki papierowe przykrywki, owijki"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/pojemniki_kraft"
+          link_to_products="/pojemniki-kraft"
           image_of_product={kraft}
           description="Pojemniki kraft"
         ></SingleProduct>
@@ -104,7 +104,7 @@ export default function Products() {
           description="Talerze i tacki"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/podklady_pod_tort"
+          link_to_products="/podklady-pod-tort"
           image_of_product={zloty_krazek}
           description="Podkłady pod tort"
         ></SingleProduct>
@@ -114,7 +114,7 @@ export default function Products() {
           description="Kartony na pizze"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/opakowania_przemyslowe"
+          link_to_products="/opakowania-przemyslowe"
           image_of_product={folia_stretch_czarna}
           description="Opakowania przemysłowe"
         ></SingleProduct>
@@ -124,27 +124,27 @@ export default function Products() {
           description="Wiaderka do żywności"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/pojemniki_cukiernicze"
+          link_to_products="/pojemniki-cukiernicze"
           image_of_product={f80}
           description="Pojemniki cukiernicze"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/pudelka_na_torty"
+          link_to_products="/pudelka-na-torty"
           image_of_product={tort}
           description="Pudelka na torty"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/foremki_aluminiowe"
+          link_to_products="/foremki-aluminiowe"
           image_of_product={R59}
           description="Foremki aluminiowe"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/pojemniki_salatkowe"
+          link_to_products="/pojemniki-salatkowe"
           image_of_product={salatka_diament}
           description="Pojemniki sałatkowe"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/torebki_prozniowe"
+          link_to_products="/torebki-prozniowe"
           image_of_product={pape}
           description="Torebki próżniowe"
         ></SingleProduct>
@@ -154,7 +154,7 @@ export default function Products() {
           description="Rękawiczki"
         ></SingleProduct>
         <SingleProduct
-          link_to_products="/reklamowki_foliowe"
+          link_to_products="/reklamowki-foliowe"
           image_of_product={reklamowka}
           description="Reklamówki foliowe"
         ></SingleProduct>

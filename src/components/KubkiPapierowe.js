@@ -340,7 +340,7 @@ export default function KubkiPapierowe() {
           name="description"
           content="Kubeczki papierowe do gorących i zimnych napojów. Na kawę i herbatę."
         />
-        <link rel="canonical" href="/kubeczki_papierowe" />
+        <link rel="canonical" href="/kubeczki-papierowe" />
       </Helmet>
 
       <ProductHeader product_name="Kubeczki papierowe, przykrywki, owijki"></ProductHeader>

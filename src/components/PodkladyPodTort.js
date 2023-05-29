@@ -433,7 +433,7 @@ export default function PodkladyPodTort() {
           name="description"
           content="Podkłady pod tort do wyściełania opakowań."
         />
-        <link rel="canonical" href="/podklady_pod_tort" />
+        <link rel="canonical" href="/podklady-pod-tort" />
       </Helmet>
 
       <ProductHeader product_name="Podkłady pod tort"></ProductHeader>

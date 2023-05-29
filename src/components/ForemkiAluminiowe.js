@@ -220,7 +220,7 @@ export default function ForemkiAluminiowe() {
           name="description"
           content="Foremki aluminiowe na żywność do piekarnika"
         />
-        <link rel="canonical" href="/pudelka_na_torty" />
+        <link rel="canonical" href="/foremki-aluminiowe" />
       </Helmet>
 
       <ProductHeader product_name="Foremki aluminiowe"></ProductHeader>

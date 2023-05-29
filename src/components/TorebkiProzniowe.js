@@ -123,7 +123,7 @@ export default function TorebkiProzniowe() {
           name="description"
           content="Gładkie torebki do pakowania próżniowego produktów spożywczych"
         />
-        <link rel="canonical" href="/torebki_prozniowe" />
+        <link rel="canonical" href="/torebki-prozniowe/" />
       </Helmet>
 
       <ProductHeader product_name="Torebki do pakowania próżniowego"></ProductHeader>

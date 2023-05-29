@@ -227,7 +227,7 @@ export default function Wiaderka() {
           name="description"
           content="Wiaderka do przechowywania żywności w lodówce"
         />
-        <link rel="canonical" href="/wiaderka" />
+        <link rel="canonical" href="/wiaderka/" />
       </Helmet>
 
       <ProductHeader product_name="Wiaderka do przechowywania żywności"></ProductHeader>

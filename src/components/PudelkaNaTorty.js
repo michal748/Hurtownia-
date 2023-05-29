@@ -159,7 +159,7 @@ export default function PudelkaNaTorty() {
           name="description"
           content="Pudełka kartonowe do pakowania tortów i ciast. Kartony z okienkiem i bez okienka do transportu"
         />
-        <link rel="canonical" href="/pudelka_na_torty" />
+        <link rel="canonical" href="/pudelka-na-torty" />
       </Helmet>
 
       <ProductHeader product_name="Pudełka na torty i ciasta"></ProductHeader>

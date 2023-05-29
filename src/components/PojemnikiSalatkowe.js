@@ -118,7 +118,7 @@ export default function PojemnikiSalatkowe() {
           name="description"
           content="Pojemniki bezbarwne w kształcie dimantu oraz ośmiokąta na sałatkę."
         />
-        <link rel="canonical" href="/pojemniki_salatkowe" />
+        <link rel="canonical" href="/pojemniki-salatkowe" />
       </Helmet>
 
       <ProductHeader product_name="Pojemniki sałatkowe"></ProductHeader>

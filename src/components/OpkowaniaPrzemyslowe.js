@@ -129,7 +129,7 @@ export default function OpakowaniaPrzemyslowe() {
           name="description"
           content="Folie stretch, tektura falista, pianka, folia pęcherzykowa"
         />
-        <link rel="canonical" href="/opakowania_przemyslowe" />
+        <link rel="canonical" href="/opakowania-przemyslowe" />
       </Helmet>
 
       <ProductHeader product_name="Opkowania przemysłowe"></ProductHeader>
@@ -138,7 +138,7 @@ export default function OpakowaniaPrzemyslowe() {
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>
-            <Accordion.Body style={{ "margin-top": 20 }}>
+            <Accordion.Body style={{ marginTop: 20 }}>
               <div className="row">
                 <div className="col-md-3">
                   <InputGroup className="mb-3">

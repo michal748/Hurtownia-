@@ -282,7 +282,7 @@ export default function TorebkiPapierowe() {
           name="description"
           content="Przeglądaj torebki papierowe na bagietki dostępne w naszej ofercie. Różne rozmiary oraz kolory."
         />
-        <link rel="canonical" href="/torebki_papierowe" />
+        <link rel="canonical" href="/torebki-papierowe/" />
       </Helmet>
 
       <ProductHeader product_name="Torebki papierowe"></ProductHeader>

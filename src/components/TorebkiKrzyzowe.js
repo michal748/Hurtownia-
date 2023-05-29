@@ -243,7 +243,7 @@ export default function TorebkiKrzyzowe() {
           name="description"
           content="Przeglądaj torebki krzyżowe na mąkę oraz bułkę tartą dostępne w naszej ofercie. Różne rozmiary oraz kolory."
         />
-        <link rel="canonical" href="/torebki_krzyzowe" />
+        <link rel="canonical" href="/torebki-krzyzowe" />
       </Helmet>
 
       <ProductHeader product_name="Torebki krzyżowe"></ProductHeader>

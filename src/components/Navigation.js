@@ -9,7 +9,7 @@ export default function Navigation() {
     <div className="row">
       <Navbar bg="primary" variant="dark" expand="sm">
         <Container fluid className="my-nav-container">
-          <Navbar.Brand to="/" className="primary">
+          <Navbar.Brand as={Link} to="/" className="primary">
             Hurtownia Opakowań
           </Navbar.Brand>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
@@ -20,71 +20,82 @@ export default function Navigation() {
               </Nav.Link>
               {/* <Nav.Link as={Link} to="/produkty">Produkty</Nav.Link> */}
               <NavDropdown title="Produkty" id="basic-nav-dropdown">
-                <NavDropdown.Item href="/produkty">Wszystkie</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/produkty">
+                  Wszystkie
+                </NavDropdown.Item>
                 <NavDropdown.Divider />
-                <NavDropdown.Item href="/torby_papierowe_z_uchem">
+                <NavDropdown.Item as={Link} to="/torby-papierowe-z-uchem">
                   Torby papierowe z uchem
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/torebki_papierowe">
+                <NavDropdown.Item as={Link} to="/torebki-papierowe">
                   Torebki papierowe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/torebki_krzyzowe">
+                <NavDropdown.Item as={Link} to="/torebki-krzyzowe">
                   Torebki krzyżowe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/kartony_transportowe">
+                <NavDropdown.Item as={Link} to="/kartony-transportowe">
                   Kartony transportowe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/tace_kateringowe">
+                <NavDropdown.Item as={Link} to="/tace-kateringowe">
                   Tace kateringow
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/pojemniki_pod_zgrzew">
+                <NavDropdown.Item as={Link} to="/pojemniki-pod-zgrzew">
                   Pojemniki pod zgrzew
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/pojemniki_okragle_pod_zgrzew">
+                <NavDropdown.Item as={Link} to="/pojemniki-okragle-pod-zgrzew">
                   Pojemniki okrągłe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/przykrycia_do_pojemnikow_pod_zgrzew">
+                <NavDropdown.Item
+                  as={Link}
+                  to="/przykrycia-do-pojemnikow-pod-zgrzew"
+                >
                   Przykrycia do pojemników pod zgrzew
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/pojemniki_styropianowe">
+                <NavDropdown.Item as={Link} to="/pojemniki-styropianowe">
                   Pojemniki styropianowe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/kubeczki_papierowe">
+                <NavDropdown.Item as={Link} to="/kubeczki-papierowe">
                   Kubeczki papierowe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/pojemniki_kraft">
+                <NavDropdown.Item as={Link} to="/pojemniki-kraft">
                   Pojkemniki kraft
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/talerze">Talerze</NavDropdown.Item>
-                <NavDropdown.Item href="/pizza">
+                <NavDropdown.Item as={Link} to="/talerze">
+                  Talerze
+                </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/pizza">
                   Kartony na pizze
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/opakowania_przemyslowe">
+                <NavDropdown.Item as={Link} to="/opakowania-przemyslowe">
                   Opakowania przemysłowe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/wiaderka">Wiaderka</NavDropdown.Item>
-                <NavDropdown.Item href="/pojemniki_cukiernicze">
+                <NavDropdown.Item as={Link} to="/wiaderka">
+                  Wiaderka
+                </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/pojemniki-cukiernicze">
                   Pojemniki cukiernicze
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/pudelka_na_torty">
+                <NavDropdown.Item as={Link} to="/pudelka-na-torty">
                   Pudełka na torty
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/foremki_aluminiowe">
+                <NavDropdown.Item as={Link} to="/foremki-aluminiowe">
                   Foremki aluminiowe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/pojemniki_salatkowe">
+                <NavDropdown.Item as={Link} to="/pojemniki-salatkowe">
                   Pojemniki sałatkowe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/torebki_prozniowe">
+                <NavDropdown.Item as={Link} to="/torebki-prozniowe">
                   Torebki do pakowania próżniowego
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/rekawiczki">
+                <NavDropdown.Item as={Link} to="/rekawiczki">
                   Rękawiczki
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/reklamowki_foliowe">
+                <NavDropdown.Item as={Link} to="/reklamowki-foliowe">
                   Reklamówki foliowe
                 </NavDropdown.Item>
-                <NavDropdown.Item href="/serwetki">Serwetki</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/serwetki">
+                  Serwetki
+                </NavDropdown.Item>
               </NavDropdown>
               <Nav.Link as={Link} to="/katalog">
                 Katalogi

@@ -204,7 +204,7 @@ export default function KartonyTransportowe() {
           name="description"
           content="Kartony transportowe z okienkiem do prezentowego pakowania produktów"
         />
-        <link rel="canonical" href="/kartony_transportowe" />
+        <link rel="canonical" href="/kartony-transportowe" />
       </Helmet>
 
       <ProductHeader product_name="Kartony transportowe"></ProductHeader>

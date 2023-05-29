@@ -49,55 +49,55 @@ function App() {
             <Route path="/produkty" element={<Products />} />
             <Route path="/katalog" element={<Katalog />} />
             <Route
-              path="/torby_papierowe_z_uchem"
+              path="/torby-papierowe-z-uchem"
               element={<TorbyPapieroweUcho />}
             />
-            <Route path="/torebki_papierowe" element={<TorebkiPapierowe />} />
-            <Route path="/torebki_krzyzowe" element={<TorebkiKrzyzowe />} />
+            <Route path="/torebki-papierowe" element={<TorebkiPapierowe />} />
+            <Route path="/torebki-krzyzowe" element={<TorebkiKrzyzowe />} />
             <Route
-              path="/kartony_transportowe"
+              path="/kartony-transportowe"
               element={<KartonyTransportowe />}
             />
-            <Route path="/tace_kateringowe" element={<TaceKateringowe />} />
+            <Route path="/tace-kateringowe" element={<TaceKateringowe />} />
             <Route
-              path="/pojemniki_pod_zgrzew"
+              path="/pojemniki-pod-zgrzew"
               element={<PojemnikiPodZgrzew />}
             />
             <Route
-              path="/przykrycia_do_pojemnikow_pod_zgrzew"
+              path="/przykrycia-do-pojemnikow-pod-zgrzew"
               element={<PrzykryciaDoZgrzewu />}
             />
             <Route
-              path="/pojemniki_styropianowe"
+              path="/pojemniki-styropianowe"
               element={<PojemnikiStyropianowe />}
             />
             <Route
-              path="/pojemniki_okragle_pod_zgrzew"
+              path="/pojemniki-okragle-pod-zgrzew"
               element={<PojemnikiOkraglePodZgrzew />}
             />
-            <Route path="/kubeczki_papierowe" element={<KubkiPapierowe />} />
-            <Route path="/pojemniki_kraft" element={<PojemnikiKraft />} />
+            <Route path="/kubeczki-papierowe" element={<KubkiPapierowe />} />
+            <Route path="/pojemniki-kraft" element={<PojemnikiKraft />} />
             <Route path="/talerze" element={<Talerze />} />
-            <Route path="/podklady_pod_tort" element={<PodkladyPodTort />} />
+            <Route path="/podklady-pod-tort" element={<PodkladyPodTort />} />
             <Route path="/pizza" element={<Pizza />} />
             <Route
-              path="/opakowania_przemyslowe"
+              path="/opakowania-przemyslowe"
               element={<OpakowaniaPrzemyslowe />}
             />
             <Route path="/wiaderka" element={<Wiaderka />} />
             <Route
-              path="/pojemniki_cukiernicze"
+              path="/pojemniki-cukiernicze"
               element={<PojemnikiCukiernicze />}
             />
-            <Route path="/pudelka_na_torty" element={<PudelkaNaTorty />} />
-            <Route path="/foremki_aluminiowe" element={<ForemkiAluminiowe />} />
+            <Route path="/pudelka-na-torty" element={<PudelkaNaTorty />} />
+            <Route path="/foremki-aluminiowe" element={<ForemkiAluminiowe />} />
             <Route
-              path="/pojemniki_salatkowe"
+              path="/pojemniki-salatkowe"
               element={<PojemnikiSalatkowe />}
             />
-            <Route path="/torebki_prozniowe" element={<TorebkiProzniowe />} />
+            <Route path="/torebki-prozniowe" element={<TorebkiProzniowe />} />
             <Route path="/rekawiczki" element={<Rekawiczki />} />
-            <Route path="/reklamowki_foliowe" element={<ReklamowkiFoliowe />} />
+            <Route path="/reklamowki-foliowe" element={<ReklamowkiFoliowe />} />
             <Route path="/serwetki" element={<Serwetki />} />
             {/* <Route path="" element={<Contact />} /> */}
             <Route path="/" element={<Navigate to="/kontakt" />} />

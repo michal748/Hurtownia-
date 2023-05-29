@@ -246,9 +246,9 @@ export default function PojemnikiKraft() {
     var p = products.filter(
       (product) =>
         (min_capacity === "" ||
-          (product.capacity != null && product.capacity >= min_capacity)) &&
+          (product.capacity !== null && product.capacity >= min_capacity)) &&
         (max_capacity === "" ||
-          (product.capacity != null && product.capacity <= max_capacity)) &&
+          (product.capacity !== null && product.capacity <= max_capacity)) &&
         (diameter === "" || diameter == product.diameter) &&
         (product_type === "" || product_type == product.type)
     );
@@ -265,7 +265,7 @@ export default function PojemnikiKraft() {
           name="description"
           content="Pojemniki kraft na sałatkę, zupę, zimne dania."
         />
-        <link rel="canonical" href="/pojemniki_kraft" />
+        <link rel="canonical" href="/pojemniki-kraft" />
       </Helmet>
 
       <ProductHeader product_name="Pojemniki kraft"></ProductHeader>
@@ -274,7 +274,7 @@ export default function PojemnikiKraft() {
         <Accordion>
           <Accordion.Item eventKey="0">
             <Accordion.Header>Filtruj produkty</Accordion.Header>
-            <Accordion.Body style={{ "margin-top": 20 }}>
+            <Accordion.Body style={{ marginTop: 20 }}>
               <div className="row">
                 <div className="col-md-2">
                   <InputGroup className="mb-3" onChange={(e) => filter(e)}>

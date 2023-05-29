@@ -215,7 +215,7 @@ export default function PojemnikiCukiernicze() {
           name="description"
           content="Pojemniki cukierncize do pakowania żywności, ciast"
         />
-        <link rel="canonical" href="/pojemniki_cukiernicze" />
+        <link rel="canonical" href="/pojemniki-cukiernicze" />
       </Helmet>
 
       <ProductHeader product_name="Pojemniki cukiernicze"></ProductHeader>
