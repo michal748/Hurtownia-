@@ -96,6 +96,9 @@ export default function Navigation() {
                 <NavDropdown.Item as={Link} to="/serwetki">
                   Serwetki
                 </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/miseczki-na-zupe">
+                  Miseczki na zupę
+                </NavDropdown.Item>
               </NavDropdown>
               <Nav.Link as={Link} to="/katalog">
                 Katalogi

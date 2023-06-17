@@ -27,6 +27,7 @@ import pape from "../images/torebki_prozniowe/pape.jpg";
 import nitryle_niebieskie from "../images/rekawiczki/nitryle_niebieskie.jpg";
 import reklamowka from "../images/reklamowki/zolta.jpg";
 import serwetka from "../images/serwetki/czerwona.jpg";
+import miseczka_chinet from "../images/miseczki/miseczka_chinet.jpg";
 
 import { Helmet } from "react-helmet";
 
@@ -162,6 +163,11 @@ export default function Products() {
           link_to_products="/serwetki"
           image_of_product={serwetka}
           description="Serwetki"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/miseczki-na-zupe"
+          image_of_product={miseczka_chinet}
+          description="Miseczki na zupę"
         ></SingleProduct>
       </div>
     </div>

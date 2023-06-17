@@ -64,7 +64,7 @@ export default function Katalog() {
             />
           </Button>
           <Card.Body>
-            <Card.Title>Katalog produktów Guillin</Card.Title>
+            <Card.Title>Katalog produktów Nomapack</Card.Title>
             {/* <Button variant="primary">Go somewhere</Button> */}
           </Card.Body>
         </Card>
