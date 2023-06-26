@@ -37,6 +37,7 @@ import Rekawiczki from "./components/Rekawiczki";
 import ReklamowkiFoliowe from "./components/ReklamowkiFoliowe";
 import Serwetki from "./components/Serwetki";
 import MiseczkiNaZupe from "./components/MiseczkiNaZupe";
+import Szukaj from "./components/Szukaj";
 
 function App() {
   return (
@@ -101,6 +102,7 @@ function App() {
             <Route path="/reklamowki-foliowe" element={<ReklamowkiFoliowe />} />
             <Route path="/serwetki" element={<Serwetki />} />
             <Route path="/miseczki-na-zupe" element={<MiseczkiNaZupe />} />
+            <Route path="/szukaj" element={<Szukaj />} />
             {/* <Route path="" element={<Contact />} /> */}
             <Route path="/" element={<Navigate to="/kontakt" />} />
             <Route

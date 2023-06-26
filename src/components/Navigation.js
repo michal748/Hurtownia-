@@ -3,8 +3,14 @@ import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
 import NavDropdown from "react-bootstrap/NavDropdown";
 import { Link } from "react-router-dom";
+import Form from "react-bootstrap/Form";
 
 export default function Navigation() {
+  const handleChange = (e) => {
+    console.log("test");
+    return <div>elo</div>;
+  };
+
   return (
     <div className="row">
       <Navbar bg="primary" variant="dark" expand="sm">
@@ -37,7 +43,7 @@ export default function Navigation() {
                   Kartony transportowe
                 </NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/tace-kateringowe">
-                  Tace kateringow
+                  Tace kateringowe
                 </NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/pojemniki-pod-zgrzew">
                   Pojemniki pod zgrzew
@@ -58,7 +64,7 @@ export default function Navigation() {
                   Kubeczki papierowe
                 </NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/pojemniki-kraft">
-                  Pojkemniki kraft
+                  Pojemniki kraft
                 </NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/talerze">
                   Talerze
@@ -105,6 +111,9 @@ export default function Navigation() {
               </Nav.Link>
               <Nav.Link as={Link} to="/kontakt">
                 Kontakt
+              </Nav.Link>
+              <Nav.Link as={Link} to="/szukaj">
+                Szukaj
               </Nav.Link>
             </Nav>
           </Navbar.Collapse>
