@@ -111,3 +111,42 @@ a.subnav_link:active {
   font-size: 15px;
   border-radius: 15px;
 }
+
+.search-button {
+  margin-right: 10%;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  margin-right: 8%;
+  margin-left: 8%;
+  margin-bottom: -5%;
+}
+
+.product-image {
+  width: 400px;
+  height: auto;
+}
+
+.product-description h3 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.product-description p {
+  font-size: 18px;
+  color: #000000;
+}
+
+@media screen and (max-width:500px) {
+  .product-image {
+    width: 200px;
+    height: auto;
+  }
+
+  .product-description p {
+    font-size: 13px;
+    color: #000000;
+  }
+}

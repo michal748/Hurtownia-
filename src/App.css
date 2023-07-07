@@ -31,10 +31,15 @@
 
 .square-row {
     padding-top: 3%;
+    margin-right: 8% !important;
+    margin-left: 8% !important;
+    align-content: center;
 }
 
 .about-us-row {
     padding-top: 2%;
+    margin-left: 8% !important;
+    margin-right: 8% !important;
 }
 
 .my-array-col {
@@ -63,5 +68,6 @@
 
     .square-row {
         padding-top: 5%;
+
     }
 }

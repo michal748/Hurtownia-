@@ -3,12 +3,20 @@ import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
 import NavDropdown from "react-bootstrap/NavDropdown";
 import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import Form from "react-bootstrap/Form";
+import Button from "react-bootstrap/Button";
+import Szukaj from "./Szukaj";
+
+import { AiOutlineSearch } from "react-icons/ai";
 
 export default function Navigation() {
-  const handleChange = (e) => {
-    console.log("test");
-    return <div>elo</div>;
+  const navigate = useNavigate();
+
+  const handleSubmit = () => {
+    const input = document.getElementById("myInput").value;
+    console.log(input);
+    navigate(`/szukaj?parametr=${input}`);
   };
 
   return (
@@ -112,10 +120,19 @@ export default function Navigation() {
               <Nav.Link as={Link} to="/kontakt">
                 Kontakt
               </Nav.Link>
-              <Nav.Link as={Link} to="/szukaj">
+              {/* <Nav.Link as={Link} to="/szukaj">
                 Szukaj
-              </Nav.Link>
+              </Nav.Link> */}
             </Nav>
+
+            <div className="search-button d-flex">
+              <Nav.Link as={Link} to="/szukaj">
+                <Button variant="light">
+                  Znajdź produkt{" "}
+                  <AiOutlineSearch style={{ fontSize: "23px" }} />
+                </Button>
+              </Nav.Link>
+            </div>
           </Navbar.Collapse>
         </Container>
       </Navbar>
