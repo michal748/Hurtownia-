@@ -28,6 +28,7 @@ import nitryle_niebieskie from "../images/rekawiczki/nitryle_niebieskie.jpg";
 import reklamowka from "../images/reklamowki/zolta.jpg";
 import serwetka from "../images/serwetki/czerwona.jpg";
 import miseczka_chinet from "../images/miseczki/miseczka_chinet.jpg";
+import podajnik_zz from "../images/art_gospodarcze/podajnik_zz.png";
 
 import { Helmet } from "react-helmet";
 
@@ -168,6 +169,11 @@ export default function Products() {
           link_to_products="/miseczki-na-zupe"
           image_of_product={miseczka_chinet}
           description="Miseczki na zupę"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/artykuly-gospodarcze"
+          image_of_product={podajnik_zz}
+          description="Artykuły gospodarcze"
         ></SingleProduct>
       </div>
     </div>
