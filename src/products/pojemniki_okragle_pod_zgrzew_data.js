@@ -4,6 +4,8 @@ import zupa_500_n from "../images/zupy/zupa_500_n.jpg";
 import zupa_350_c from "../images/zupy/zupa_350_c.jpg";
 import zupa_450_c from "../images/zupy/zupa_450_c.jpg";
 import zupa_500_c from "../images/zupy/zupa_500_c.jpg";
+import zupa_pre from "../images/zupy/zupa_pre.jpg";
+import zupa_1000 from "../images/zupy/zupa_1000.jpg";
 
 const products = [
   {
@@ -82,6 +84,39 @@ const products = [
     color: "Czarny",
     amount: 50,
     image: zupa_500_c,
+  },
+  {
+    id: 8,
+    name: "Pojemnik na zupę 1000ml",
+    height: 160,
+    diameter: 125,
+    capacity: 1000,
+    material: "PP",
+    color: "Bezbarwny",
+    amount: 50,
+    image: zupa_1000,
+  },
+  {
+    id: 9,
+    name: "Pojemnik na zupę 350ml PRE",
+    height: "-",
+    diameter: 125,
+    capacity: 350,
+    material: "PP",
+    color: "Bezbarwny",
+    amount: 50,
+    image: zupa_pre,
+  },
+  {
+    id: 10,
+    name: "Pojemnik na zupę 500ml PRE",
+    height: "-",
+    diameter: 125,
+    capacity: 500,
+    material: "PP",
+    color: "Bezbarwny",
+    amount: 50,
+    image: zupa_pre,
   },
 ];
 

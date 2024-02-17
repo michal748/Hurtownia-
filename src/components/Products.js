@@ -29,6 +29,7 @@ import reklamowka from "../images/reklamowki/zolta.jpg";
 import serwetka from "../images/serwetki/czerwona.jpg";
 import miseczka_chinet from "../images/miseczki/miseczka_chinet.jpg";
 import podajnik_zz from "../images/art_gospodarcze/podajnik_zz.png";
+import fartuch_fizelinowy from "../images/odziez/fartuch_fizelinowy.jpg";
 
 import { Helmet } from "react-helmet";
 
@@ -174,6 +175,11 @@ export default function Products() {
           link_to_products="/artykuly-gospodarcze"
           image_of_product={podajnik_zz}
           description="Artykuły gospodarcze"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/odziez-gastronomiczna"
+          image_of_product={fartuch_fizelinowy}
+          description="Odzież gastronomiczna"
         ></SingleProduct>
       </div>
     </div>

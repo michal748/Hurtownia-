@@ -8,6 +8,7 @@ import Card from "react-bootstrap/Card";
 import ProductHeader from "./ProductHeader";
 
 import guillin from "../images/guillin.png";
+import guillin2023 from "../images/guillin-2023.jpg";
 import nomapack from "../images/nomapack.png";
 
 import nomapack_pdf from "../catalogs/nomapack.pdf";
@@ -31,6 +32,30 @@ export default function Katalog() {
             variant="image"
             onClick={(e) =>
               window.open(
+                "https://mediatheque.groupeguillin.fr/brochure/CatalogueGUILLINpolska2023/mobile/index.html#p=1",
+                "_blank"
+              )
+            }
+            style={{ padding: 0 }}
+          >
+            <Card.Img
+              variant="top"
+              style={{ marginTop: 10 }}
+              src={guillin2023}
+              alt="Katalog Guillin"
+            />
+          </Button>
+          <Card.Body>
+            <Card.Title>Katalog produktów Guillin 2023</Card.Title>
+            {/* <Button variant="primary">Go somewhere</Button> */}
+          </Card.Body>
+        </Card>
+
+        <Card style={{ width: "16rem", margin: 20 }}>
+          <Button
+            variant="image"
+            onClick={(e) =>
+              window.open(
                 "https://mediatheque.groupeguillin.fr/brochure/GuillinPolska2020/ecatalog2020/",
                 "_blank"
               )
@@ -45,7 +70,7 @@ export default function Katalog() {
             />
           </Button>
           <Card.Body>
-            <Card.Title>Katalog produktów Guillin</Card.Title>
+            <Card.Title>Katalog produktów Guillin 2020</Card.Title>
             {/* <Button variant="primary">Go somewhere</Button> */}
           </Card.Body>
         </Card>

@@ -39,6 +39,7 @@ import Serwetki from "./components/Serwetki";
 import MiseczkiNaZupe from "./components/MiseczkiNaZupe";
 import Szukaj from "./components/Szukaj";
 import ArtGospodarcze from "./components/ArtGospodarcze";
+import Odziez from "./components/Odziez.js";
 
 function App() {
   return (
@@ -104,9 +105,10 @@ function App() {
             <Route path="/serwetki" element={<Serwetki />} />
             <Route path="/miseczki-na-zupe" element={<MiseczkiNaZupe />} />
             <Route path="/artykuly-gospodarcze" element={<ArtGospodarcze />} />
+            <Route path="/odziez-gastronomiczna" element={<Odziez />} />
             <Route path="/szukaj" element={<Szukaj />} />
-            {/* <Route path="" element={<Contact />} /> */}
-            <Route path="/" element={<Navigate to="/kontakt" />} />
+            <Route path="/" element={<Contact />} />
+            {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}
             <Route
               path="*"
               element={

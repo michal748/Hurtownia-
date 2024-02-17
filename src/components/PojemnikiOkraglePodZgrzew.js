@@ -159,7 +159,7 @@ export default function PojemnikiOkraglePodZgrzew() {
         <link rel="canonical" href="/pojemniki-okragle-pod-zgrzew" />
       </Helmet>
 
-      <ProductHeader product_name="Pojemniki okrągłe pod zgrzew"></ProductHeader>
+      <ProductHeader product_name="Pojemniki okrągłe na zupę"></ProductHeader>
 
       <div className="row my-accodrion-row">
         <Accordion>

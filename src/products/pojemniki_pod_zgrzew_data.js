@@ -9,6 +9,10 @@ import map_nd from "../images/pojemniki_do_zgrzewu/map_nd.jpg";
 import W1_623 from "../images/pojemniki_do_zgrzewu/W1_623.jpg";
 import przykrywka_pod_zgrzew from "../images/pojemniki_do_zgrzewu/przykrywka_pod_zgrzewu.jpg";
 import folia_pod_zgrzew from "../images/pojemniki_do_zgrzewu/folia_pod_zgrzew.jpeg";
+import msp_0d from "../images/pojemniki_do_zgrzewu/msp_0d.jpg";
+import msp_2d from "../images/pojemniki_do_zgrzewu/msp_2d.jpg";
+import msp_3d from "../images/pojemniki_do_zgrzewu/msp_3d.jpg";
+import msp_pk from "../images/pojemniki_do_zgrzewu/msp_pk.jpg";
 
 const products = [
   {
@@ -386,6 +390,60 @@ const products = [
     color: "Bezbarwny",
     amount: 1,
     image: folia_pod_zgrzew,
+  },
+  {
+    id: 29,
+    name: "Pojemnik żebrowany MSP 1-komorowy",
+    length: 227,
+    width: 178,
+    height: 50,
+    material: "PP",
+    number_of_compartments: 1,
+    color: "Czarny",
+    amount: 40,
+    capacity: 1100,
+    type: "pojemnik",
+    image: msp_0d,
+  },
+  {
+    id: 30,
+    name: "Pojemnik żebrowany MSP 2-komorowy",
+    length: 227,
+    width: 178,
+    height: 50,
+    material: "PP",
+    number_of_compartments: 2,
+    color: "Czarny",
+    amount: 40,
+    capacity: 1100,
+    type: "pojemnik",
+    image: msp_2d,
+  },
+  {
+    id: 31,
+    name: "Pojemnik żebrowany MSP 3-komorowy",
+    length: 227,
+    width: 178,
+    height: 50,
+    material: "PP",
+    number_of_compartments: 3,
+    color: "Czarny",
+    amount: 40,
+    capacity: 1100,
+    type: "pojemnik",
+    image: msp_3d,
+  },
+  {
+    id: 32,
+    name: "Przykrywka wypukła do pojemnika MSP",
+    length: 227,
+    width: 178,
+    height: 230,
+    type: "przykrywka",
+    color: "Bezbarwny",
+    amount: 80,
+    box: "MSP",
+    image: msp_pk,
   },
 ];
 

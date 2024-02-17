@@ -116,6 +116,9 @@ export default function Navigation() {
                 <NavDropdown.Item as={Link} to="/artykuly-gospodarcze">
                   Artykuły gospodarcze
                 </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/odziez-gastronomiczna">
+                  Odzież gastronomiczna
+                </NavDropdown.Item>
               </NavDropdown>
               <Nav.Link as={Link} to="/katalog">
                 Katalogi
