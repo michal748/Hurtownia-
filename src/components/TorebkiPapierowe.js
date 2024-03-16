@@ -267,7 +267,7 @@ export default function TorebkiPapierowe() {
 
       <div className="row justify-content-center">{list_of_products}</div>
 
-      <Modal show={show} onHide={handleClose} centered size="xl">
+      <Modal show={show} onHide={handleClose} centered size="lg">
         <img src={image_to_display} className="img-fluid" alt="wzór" />
       </Modal>
     </div>

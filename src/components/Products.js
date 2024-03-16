@@ -30,6 +30,9 @@ import serwetka from "../images/serwetki/czerwona.jpg";
 import miseczka_chinet from "../images/miseczki/miseczka_chinet.jpg";
 import podajnik_zz from "../images/art_gospodarcze/podajnik_zz.png";
 import fartuch_fizelinowy from "../images/odziez/fartuch_fizelinowy.jpg";
+import ajax5l from "../images/chemia_gospodarcza/ajax5l.jpg";
+import sus1 from "../images/pudelka_sus/sus1.png";
+import mop_gosia from "../images/sprzatanie/mop_gosia.jpg";
 
 import { Helmet } from "react-helmet";
 
@@ -180,6 +183,21 @@ export default function Products() {
           link_to_products="/odziez-gastronomiczna"
           image_of_product={fartuch_fizelinowy}
           description="Odzież gastronomiczna"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/chemia-gospodarcza"
+          image_of_product={ajax5l}
+          description="Chemia gospodarcza"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/pudelka-na-sushi"
+          image_of_product={sus1}
+          description="Pudełka na sushi"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/sprzatanie"
+          image_of_product={mop_gosia}
+          description="Sprzątanie"
         ></SingleProduct>
       </div>
     </div>

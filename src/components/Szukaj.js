@@ -33,6 +33,11 @@ import { products as products22 } from "../products/torebki_krzyzowe_data.js";
 import { products as products23 } from "../products/torebki_papierowe_data.js";
 import { products as products24 } from "../products/wiaderka_data.js";
 import { products as products25 } from "../products/foremki_aluminiowe_data.js";
+import { products as products26 } from "../products/chemia_gospodarcza.js";
+import { products as products27 } from "../products/odziez_data.js";
+import { products as products28 } from "../products/art_gospodarcze.js";
+import { products as products29 } from "../products/pudelka_sushi_data.js";
+import { products as products30 } from "../products/sprzatanie_data.js";
 
 export default function Szukaj() {
   const [products, setProducts] = useState([
@@ -61,6 +66,11 @@ export default function Szukaj() {
     ...products23,
     ...products24,
     ...products25,
+    ...products26,
+    ...products27,
+    ...products28,
+    ...products29,
+    ...products30,
   ]);
   const [show, setShow] = useState(false);
   const [image_to_display, set_image_to_display] = useState();

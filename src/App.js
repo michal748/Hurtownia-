@@ -40,6 +40,9 @@ import MiseczkiNaZupe from "./components/MiseczkiNaZupe";
 import Szukaj from "./components/Szukaj";
 import ArtGospodarcze from "./components/ArtGospodarcze";
 import Odziez from "./components/Odziez.js";
+import ChemiaGospodarcza from "./components/ChemiaGospodarcza.js";
+import PudelkaSushi from "./components/PudelkaSushi.js";
+import Sprzatanie from "./components/Sprzatanie.js";
 
 function App() {
   return (
@@ -107,6 +110,9 @@ function App() {
             <Route path="/artykuly-gospodarcze" element={<ArtGospodarcze />} />
             <Route path="/odziez-gastronomiczna" element={<Odziez />} />
             <Route path="/szukaj" element={<Szukaj />} />
+            <Route path="/chemia-gospodarcza" element={<ChemiaGospodarcza />} />
+            <Route path="/pudelka-na-sushi" element={<PudelkaSushi />} />
+            <Route path="/sprzatanie" element={<Sprzatanie />} />
             <Route path="/" element={<Contact />} />
             {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}
             <Route
