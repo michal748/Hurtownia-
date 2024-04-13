@@ -43,6 +43,7 @@ import Odziez from "./components/Odziez.js";
 import ChemiaGospodarcza from "./components/ChemiaGospodarcza.js";
 import PudelkaSushi from "./components/PudelkaSushi.js";
 import Sprzatanie from "./components/Sprzatanie.js";
+import Reczniki from "./components/Reczniki.js";
 
 function App() {
   return (
@@ -113,6 +114,7 @@ function App() {
             <Route path="/chemia-gospodarcza" element={<ChemiaGospodarcza />} />
             <Route path="/pudelka-na-sushi" element={<PudelkaSushi />} />
             <Route path="/sprzatanie" element={<Sprzatanie />} />
+            <Route path="/reczniki" element={<Reczniki />} />
             <Route path="/" element={<Contact />} />
             {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}
             <Route

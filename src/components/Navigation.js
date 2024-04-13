@@ -126,7 +126,10 @@ export default function Navigation() {
                   Pudełka na sushi
                 </NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/sprzatanie">
-                  Sprzatanie
+                  Sprzątanie
+                </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/reczniki">
+                  Ręczniki
                 </NavDropdown.Item>
               </NavDropdown>
               <Nav.Link as={Link} to="/katalog">
