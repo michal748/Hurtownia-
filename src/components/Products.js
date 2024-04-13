@@ -33,6 +33,7 @@ import fartuch_fizelinowy from "../images/odziez/fartuch_fizelinowy.jpg";
 import ajax5l from "../images/chemia_gospodarcza/ajax5l.jpg";
 import sus1 from "../images/pudelka_sus/sus1.png";
 import mop_gosia from "../images/sprzatanie/mop_gosia.jpg";
+import maxi_makulatura from "../images/reczniki/maxi_makulatura.jpg";
 
 import { Helmet } from "react-helmet";
 
@@ -198,6 +199,11 @@ export default function Products() {
           link_to_products="/sprzatanie"
           image_of_product={mop_gosia}
           description="Sprzątanie"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/reczniki"
+          image_of_product={maxi_makulatura}
+          description="Ręczniki"
         ></SingleProduct>
       </div>
     </div>

@@ -38,6 +38,7 @@ import { products as products27 } from "../products/odziez_data.js";
 import { products as products28 } from "../products/art_gospodarcze.js";
 import { products as products29 } from "../products/pudelka_sushi_data.js";
 import { products as products30 } from "../products/sprzatanie_data.js";
+import { products as products31 } from "../products/reczniki_data.js";
 
 export default function Szukaj() {
   const [products, setProducts] = useState([
@@ -71,6 +72,7 @@ export default function Szukaj() {
     ...products28,
     ...products29,
     ...products30,
+    ...products31,
   ]);
   const [show, setShow] = useState(false);
   const [image_to_display, set_image_to_display] = useState();
