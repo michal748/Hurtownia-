@@ -68,45 +68,13 @@ export default function Shake() {
     <div className="col container_column">
       <Helmet>
         <title>
-          Kartoniki, kubełki, koperty na żywność - Hurtownia Opakowań Henryk
-          Klimowicz
+          Kubki shake, miseczki do lodów - Hurtownia Opakowań Henryk Klimowicz
         </title>
-        <meta
-          name="description"
-          content="Kartoniki, kubełki, koperty na żywność"
-        />
+        <meta name="description" content="Kubki shake, miseczki do lodów" />
         <link rel="canonical" href="/opakowania-na-zywnosc" />
       </Helmet>
 
-      <ProductHeader product_name="Kartoniki, kubełki, koperty na żywność"></ProductHeader>
-
-      <div className="row my-accodrion-row">
-        <Accordion>
-          <Accordion.Item eventKey="0">
-            <Accordion.Header>Filtruj produkty</Accordion.Header>
-            <Accordion.Body style={{ marginTop: 20 }}>
-              <div className="row">
-                <div className="col-md-3">
-                  <InputGroup className="mb-3">
-                    <InputGroup.Text>Przeznaczenia</InputGroup.Text>
-                    <Form.Select
-                      id="select_type"
-                      aria-label="select_type"
-                      onChange={(e) => filter(e)}
-                    >
-                      <option value="">Wszystko</option>
-                      <option value="kartonik">Kartoniki</option>
-                      <option value="kubelek">Kubełki</option>
-                      <option value="koperta">Koperty</option>
-                      <option value="papierek">Papierki</option>
-                    </Form.Select>
-                  </InputGroup>
-                </div>
-              </div>
-            </Accordion.Body>
-          </Accordion.Item>
-        </Accordion>
-      </div>
+      <ProductHeader product_name="Kubki shake, miseczki do lodów"></ProductHeader>
 
       <div className="row justify-content-center">{list_of_products}</div>
 

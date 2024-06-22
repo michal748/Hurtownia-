@@ -137,7 +137,7 @@ export default function Navigation() {
                 <NavDropdown.Item as={Link} to="/kartoniki-koperty-owijki">
                   Kartoniki, kubełki, koperty na żywność
                 </NavDropdown.Item>
-                <NavDropdown.Item as={Link} to="/kartoniki-koperty-owijki">
+                <NavDropdown.Item as={Link} to="/shake-lody">
                   Kubki shake, miseczki na lody
                 </NavDropdown.Item>
               </NavDropdown>

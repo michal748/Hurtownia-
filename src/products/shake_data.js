@@ -2,6 +2,8 @@ import kubek_pet from "../images/shake/pet.jpg";
 import miseczka_lody from "../images/shake/miseczka_lody.jpg";
 import lopatka_fluor from "../images/shake/lopatka_fluor.jpg";
 import lopatka_drewno from "../images/shake/lopatka_drewno.jpg";
+import pokrywka_bez_dziurki from "../images/shake/pokrywka_bez_dziurki.jpg";
+import pokrywka_z_dziurka from "../images/shake/pokrywka_z_dziurka.jpg";
 
 const products = [
   {
@@ -38,6 +40,16 @@ const products = [
     id: 6,
     name: "Łopatka do lodów drewniana",
     image: lopatka_drewno,
+  },
+  {
+    id: 7,
+    name: "Pokrywka do kubka shake wypukła bez dziurki",
+    image: pokrywka_bez_dziurki,
+  },
+  {
+    id: 8,
+    name: "Pokrywka do kubka shake wypukła z dziurką",
+    image: pokrywka_z_dziurka,
   },
 ];
 
