@@ -44,6 +44,9 @@ import ChemiaGospodarcza from "./components/ChemiaGospodarcza.js";
 import PudelkaSushi from "./components/PudelkaSushi.js";
 import Sprzatanie from "./components/Sprzatanie.js";
 import Reczniki from "./components/Reczniki.js";
+import KartonyKlapowe from "./components/KartonyKlapowe.js";
+import OpakowaniaNaZywnosc from "./components/OpakowaniaNaZywnosc.js";
+import Shake from "./components/Shake.js";
 
 function App() {
   return (
@@ -115,6 +118,13 @@ function App() {
             <Route path="/pudelka-na-sushi" element={<PudelkaSushi />} />
             <Route path="/sprzatanie" element={<Sprzatanie />} />
             <Route path="/reczniki" element={<Reczniki />} />
+            <Route path="/kartony-klapowe" element={<KartonyKlapowe />} />
+            <Route path="/shake-lody" element={<Shake />} />
+            <Route
+              path="/kartoniki-koperty-owijki"
+              element={<OpakowaniaNaZywnosc />}
+            />
+
             <Route path="/" element={<Contact />} />
             {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}
             <Route

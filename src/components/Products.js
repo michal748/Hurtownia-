@@ -34,6 +34,9 @@ import ajax5l from "../images/chemia_gospodarcza/ajax5l.jpg";
 import sus1 from "../images/pudelka_sus/sus1.png";
 import mop_gosia from "../images/sprzatanie/mop_gosia.jpg";
 import maxi_makulatura from "../images/reczniki/maxi_makulatura.jpg";
+import karton_klapowy from "../images/kartony_klapowe/karton_klapowy.jpg";
+import hamburger_gigant from "../images/opakowania_na_zywnosc/hamburger_gigant.jpg";
+import kubek_pet from "../images/shake/pet.jpg";
 
 import { Helmet } from "react-helmet";
 
@@ -204,6 +207,21 @@ export default function Products() {
           link_to_products="/reczniki"
           image_of_product={maxi_makulatura}
           description="Ręczniki"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/kartony-klapowe"
+          image_of_product={karton_klapowy}
+          description="Kartony klapowe/paczkomatowe"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/kartoniki-koperty-owijki"
+          image_of_product={hamburger_gigant}
+          description="Kartoniki, kubełki, koperty na żywność"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/shake-lody"
+          image_of_product={kubek_pet}
+          description="Kubki shake, miski na lody"
         ></SingleProduct>
       </div>
     </div>

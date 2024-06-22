@@ -131,6 +131,15 @@ export default function Navigation() {
                 <NavDropdown.Item as={Link} to="/reczniki">
                   Ręczniki
                 </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/kartony-klapowe">
+                  Kartony klapowe/paczkomatowe
+                </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/kartoniki-koperty-owijki">
+                  Kartoniki, kubełki, koperty na żywność
+                </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/kartoniki-koperty-owijki">
+                  Kubki shake, miseczki na lody
+                </NavDropdown.Item>
               </NavDropdown>
               <Nav.Link as={Link} to="/katalog">
                 Katalogi
