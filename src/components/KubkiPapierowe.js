@@ -51,6 +51,8 @@ export default function KubkiPapierowe() {
                 <b>Kolor:</b> {product.color}
                 <br />
                 <b>Pakowane po:</b> {product.amount} sztuk
+                <br />
+                <b>Plastic free:</b> {product.plastic_free}
               </div>
             )}
             {product.type === "owijka" && (
@@ -135,6 +137,8 @@ export default function KubkiPapierowe() {
       .getElementById("form_max_capacity")
       .value.toUpperCase();
 
+    const plastic_free = document.getElementById("select_plastic_free").value;
+
     var p = products.filter(
       (product) =>
         (min_capacity === "" ||
@@ -144,6 +148,7 @@ export default function KubkiPapierowe() {
         (color_option === "" ||
           (color == product.color && t == product.type)) &&
         (diameter === "" || diameter == product.diameter) &&
+        (plastic_free === "" || plastic_free == product.plastic_free) &&
         (product_type === "" || product_type == product.type)
     );
 
@@ -209,6 +214,21 @@ export default function KubkiPapierowe() {
                       <option value="kubeczek">Kubeczki</option>
                       <option value="przykrywka">Przykrywki</option>
                       <option value="owijka">Owijki</option>
+                    </Form.Select>
+                  </InputGroup>
+                </div>
+
+                <div className="col-md-3">
+                  <InputGroup className="mb-3">
+                    <InputGroup.Text>Plastic free</InputGroup.Text>
+                    <Form.Select
+                      id="select_plastic_free"
+                      aria-label="select_plastic_free"
+                      onChange={(e) => filter(e)}
+                    >
+                      <option value="">Wszystko</option>
+                      <option value="Tak">Tak</option>
+                      <option value="Nie">Nie</option>
                     </Form.Select>
                   </InputGroup>
                 </div>

@@ -10,6 +10,7 @@ import kebab_kucharz from "../images/opakowania_na_zywnosc/kebab_kucharz.jpg";
 import hotdog_certyfikat from "../images/opakowania_na_zywnosc/hotdog_certyfikat.jpg";
 import hotdog_folia from "../images/opakowania_na_zywnosc/hotdog_folia.jpg";
 import koperta_frytka from "../images/opakowania_na_zywnosc/koperta_frytka.jpg";
+import koperta_frytka_gazeta from "../images/opakowania_na_zywnosc/koperta_frytka_gazeta.jpg";
 import kubelek13 from "../images/opakowania_na_zywnosc/kubelek13.jpg";
 import szachownica from "../images/opakowania_na_zywnosc/szachownica.jpg";
 import tortilla from "../images/opakowania_na_zywnosc/tortilla.jpg";
@@ -84,30 +85,36 @@ const products = [
   },
   {
     id: 11,
-    name: "Koperta na frytki 100/200/250gr",
+    name: "Koperta na frytki 250gr",
     type: "koperta",
     image: koperta_frytka,
   },
   {
     id: 12,
+    name: "Koperta na frytki gazeta 130/200gr",
+    type: "koperta",
+    image: koperta_frytka_gazeta,
+  },
+  {
+    id: 13,
     name: "Kubełek na kurczaka 1.3L",
     type: "kubelek",
     image: kubelek13,
   },
   {
-    id: 13,
+    id: 14,
     name: "Papier 'szachownica'",
     type: "papierek",
     image: szachownica,
   },
   {
-    id: 14,
+    id: 15,
     name: "Kartonik tortilla",
     type: "kartonik",
     image: tortilla,
   },
   {
-    id: 15,
+    id: 16,
     name: "Kubełek na kurczaka 2,4L",
     type: "kubelek",
     image: kubelek_na_kurczaka,
