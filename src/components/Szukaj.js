@@ -42,6 +42,7 @@ import { products as products31 } from "../products/reczniki_data.js";
 import { products as products32 } from "../products/kartony_klapowe_data.js";
 import { products as products33 } from "../products/opakowania_na_zywnosc.js";
 import { products as products34 } from "../products/shake_data.js";
+import { products as products35 } from "../products/woreczki_celofanowe_data.js";
 
 export default function Szukaj() {
   const [products, setProducts] = useState([
@@ -79,6 +80,7 @@ export default function Szukaj() {
     ...products32,
     ...products33,
     ...products34,
+    ...products35,
   ]);
   const [show, setShow] = useState(false);
   const [image_to_display, set_image_to_display] = useState();

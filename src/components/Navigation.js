@@ -140,6 +140,9 @@ export default function Navigation() {
                 <NavDropdown.Item as={Link} to="/shake-lody">
                   Kubki shake, miseczki na lody
                 </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/woreczki-celofanowe">
+                  Woreczki celofanowe
+                </NavDropdown.Item>
               </NavDropdown>
               <Nav.Link as={Link} to="/katalog">
                 Katalogi

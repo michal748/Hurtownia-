@@ -15,6 +15,8 @@ import kubelek13 from "../images/opakowania_na_zywnosc/kubelek13.jpg";
 import szachownica from "../images/opakowania_na_zywnosc/szachownica.jpg";
 import tortilla from "../images/opakowania_na_zywnosc/tortilla.jpg";
 import kubelek_na_kurczaka from "../images/opakowania_na_zywnosc/kubelek_na_kurczaka.jpg";
+import zapiekanka_dluga_50 from "../images/opakowania_na_zywnosc/zapiekanka_dluga_50.jpg";
+import zapiekanka_krotka_38 from "../images/opakowania_na_zywnosc/zapiekanka_krotka_38.jpg";
 
 const products = [
   {
@@ -118,6 +120,18 @@ const products = [
     name: "Kubełek na kurczaka 2,4L",
     type: "kubelek",
     image: kubelek_na_kurczaka,
+  },
+  {
+    id: 17,
+    name: "Kartonik na zapiekankę długie 50x11x5cm",
+    type: "kartonik",
+    image: zapiekanka_dluga_50,
+  },
+  {
+    id: 17,
+    name: "Kartonik na zapiekankę krótkie 38x11x5cm",
+    type: "kartonik",
+    image: zapiekanka_krotka_38,
   },
 ];
 

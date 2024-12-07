@@ -47,6 +47,7 @@ import Reczniki from "./components/Reczniki.js";
 import KartonyKlapowe from "./components/KartonyKlapowe.js";
 import OpakowaniaNaZywnosc from "./components/OpakowaniaNaZywnosc.js";
 import Shake from "./components/Shake.js";
+import WoreczkiCelofanowe from "./components/WoreczkiCelofanowe.js";
 
 function App() {
   return (
@@ -123,6 +124,10 @@ function App() {
             <Route
               path="/kartoniki-koperty-owijki"
               element={<OpakowaniaNaZywnosc />}
+            />
+            <Route
+              path="/woreczki-celofanowe"
+              element={<WoreczkiCelofanowe />}
             />
 
             <Route path="/" element={<Contact />} />

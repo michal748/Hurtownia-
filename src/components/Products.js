@@ -37,6 +37,7 @@ import maxi_makulatura from "../images/reczniki/maxi_makulatura.jpg";
 import karton_klapowy from "../images/kartony_klapowe/karton_klapowy.jpg";
 import hamburger_gigant from "../images/opakowania_na_zywnosc/hamburger_gigant.jpg";
 import kubek_pet from "../images/shake/pet.jpg";
+import woreczek_celofanowy from "../images/woreczki_celofonowe/woreczek_celofanowy.jpg";
 
 import { Helmet } from "react-helmet";
 
@@ -222,6 +223,11 @@ export default function Products() {
           link_to_products="/shake-lody"
           image_of_product={kubek_pet}
           description="Kubki shake, miski na lody"
+        ></SingleProduct>
+        <SingleProduct
+          link_to_products="/woreczki-celofanowe"
+          image_of_product={woreczek_celofanowy}
+          description="Woreczki celofanowe"
         ></SingleProduct>
       </div>
     </div>
