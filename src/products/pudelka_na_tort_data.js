@@ -47,7 +47,7 @@ const products = [
   },
   {
     id: 4,
-    name: "Pudełko na tort 165x110x80",
+    name: "Pudełko na tort z oknem 165x110x80",
     width: 165,
     length: 110,
     height: 80,
@@ -59,7 +59,7 @@ const products = [
   },
   {
     id: 5,
-    name: "Pudełko na tort 310x220x180",
+    name: "Pudełko na tort z oknem 310x220x180",
     width: 310,
     length: 220,
     height: 180,
@@ -71,7 +71,7 @@ const products = [
   },
   {
     id: 6,
-    name: "Pudełko na tort 220x220x110",
+    name: "Pudełko na tort z oknem 220x220x110",
     width: 220,
     length: 220,
     height: 110,
@@ -83,7 +83,7 @@ const products = [
   },
   {
     id: 7,
-    name: "Pudełko na tort 320x320x140",
+    name: "Pudełko na tort z oknem 320x320x140",
     width: 320,
     length: 320,
     height: 140,

@@ -2,7 +2,6 @@ import Slides from "./Slides";
 import Container from "react-bootstrap/Container";
 import { Button } from "react-bootstrap";
 import Alert from "react-bootstrap/Alert";
-import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet";
 import Card from "react-bootstrap/Card";
 import ProductHeader from "./ProductHeader";
@@ -71,25 +70,6 @@ export default function Katalog() {
           </Button>
           <Card.Body>
             <Card.Title>Katalog produktów Guillin 2020</Card.Title>
-            {/* <Button variant="primary">Go somewhere</Button> */}
-          </Card.Body>
-        </Card>
-
-        <Card style={{ width: "16rem", margin: 20 }}>
-          <Button
-            variant="image"
-            onClick={(e) => window.open(nomapack_pdf)}
-            style={{ padding: 0 }}
-          >
-            <Card.Img
-              variant="top"
-              style={{ marginTop: 10 }}
-              src={nomapack}
-              alt="Katalog Nomapack"
-            />
-          </Button>
-          <Card.Body>
-            <Card.Title>Katalog produktów Nomapack</Card.Title>
             {/* <Button variant="primary">Go somewhere</Button> */}
           </Card.Body>
         </Card>
