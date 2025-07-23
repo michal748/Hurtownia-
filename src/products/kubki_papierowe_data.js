@@ -12,6 +12,7 @@ import owijka from "../images/kubki_papierowe/owijka.jpg";
 import przykrywka_czarna from "../images/kubki_papierowe/przykrywka_czarna.jpg";
 import przykrywka_biala from "../images/kubki_papierowe/przykrywka_biala.jpg";
 import przykrywka_trzcina from "../images/kubki_papierowe/przykrywka_trzcina.jpg";
+import kubek_papierowy_kraft_180 from "../images/kubki_papierowe/kubek_papierowy_kraft_180.jpg";
 
 const products = [
   {
@@ -19,7 +20,7 @@ const products = [
     name: "Kubek papierowy 100ml kraft plastic free",
     diameter: 60,
     capacity: 100,
-    color: "Biały",
+    color: "Kraft",
     amount: 100,
     plastic_free: "Tak",
     type: "kubeczek",
@@ -39,14 +40,14 @@ const products = [
   },
   {
     id: 3,
-    name: "Kubek papierowy 180ml biały plastic free",
+    name: "Kubek papierowy 180ml kraft plastic free",
     diameter: 70,
     capacity: 180,
-    color: "Biały",
+    color: "Kraft",
     amount: 100,
     type: "kubeczek",
     plastic_free: "Tak",
-    image: kubek_papierowy_bialy,
+    image: kubek_papierowy_kraft_180,
   },
   {
     id: 4,
