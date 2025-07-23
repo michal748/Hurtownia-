@@ -7,6 +7,10 @@ import tort_bez_okienka from "../images/pudelka_na_torty/tort_bez_okienka.jpg";
 import tort_pojemnik from "../images/pudelka_na_torty/tort_pojemnik.jpg";
 import pudelko_125_210_70 from "../images/pudelka_na_torty/pudelko_125_210_70.png";
 import pudelko_150_150_100 from "../images/pudelka_na_torty/pudelko_150_150_100.jpg";
+import tort_165_110_80_bez_okna from "../images/pudelka_na_torty/tort_165_110_80_bez_okna.jpg";
+import tort_220_220_110_okno_braz from "../images/pudelka_na_torty/tort_220_220_110_okno_braz.jpg";
+import tort_310_220_80_okno from "../images/pudelka_na_torty/tort_310_220_80_okno.jpg";
+
 
 const products = [
   {
@@ -47,6 +51,18 @@ const products = [
   },
   {
     id: 4,
+    name: "Pudełko na tort bez okna 165x110x80",
+    width: 165,
+    length: 110,
+    height: 80,
+    color: "Biały",
+    window: "nie",
+    amount: 50,
+    type: "pudelko",
+    image: tort_165_110_80_bez_okna,
+  },
+  {
+    id: 5,
     name: "Pudełko na tort z oknem 165x110x80",
     width: 165,
     length: 110,
@@ -58,7 +74,7 @@ const products = [
     image: tort,
   },
   {
-    id: 5,
+    id: 6,
     name: "Pudełko na tort z oknem 310x220x180",
     width: 310,
     length: 220,
@@ -70,7 +86,19 @@ const products = [
     image: tort_165_110_80,
   },
   {
-    id: 6,
+    id: 7,
+    name: "Pudełko na tort z oknem 220x220x110 brązowe",
+    width: 220,
+    length: 220,
+    height: 110,
+    color: "Brązowy",
+    window: "tak",
+    amount: 50,
+    type: "pudelko",
+    image: tort_220_220_110_okno_braz,
+  },
+  {
+    id: 8,
     name: "Pudełko na tort z oknem 220x220x110",
     width: 220,
     length: 220,
@@ -82,7 +110,7 @@ const products = [
     image: tort_165_110_80,
   },
   {
-    id: 7,
+    id: 9,
     name: "Pudełko na tort z oknem 320x320x140",
     width: 320,
     length: 320,
@@ -94,7 +122,7 @@ const products = [
     image: tort_32_32_14,
   },
   {
-    id: 8,
+    id: 10,
     name: "Pudełko na tort 420x320x150",
     width: 420,
     length: 320,
@@ -106,7 +134,7 @@ const products = [
     image: tort_42_32_15,
   },
   {
-    id: 9,
+    id: 11,
     name: "Pudełko na tort 280x280x100",
     width: 280,
     length: 280,
@@ -118,7 +146,7 @@ const products = [
     image: tort_bez_okienka,
   },
   {
-    id: 10,
+    id: 12,
     name: "Pudełko na tort 220x220x120",
     width: 220,
     length: 220,
@@ -130,7 +158,19 @@ const products = [
     image: tort_bez_okienka,
   },
   {
-    id: 11,
+    id: 13,
+    name: "Pudełko na tort 310x220x80 z oknem",
+    width: 310,
+    length: 220,
+    height: 80,
+    color: "Biały",
+    window: "tak",
+    amount: 15,
+    type: "pudelko",
+    image: tort_310_220_80_okno,
+  },
+  {
+    id: 14,
     name: "Pudełko na tort 310x220x80",
     width: 310,
     length: 220,
@@ -142,7 +182,7 @@ const products = [
     image: tort_bez_okienka,
   },
   {
-    id: 12,
+    id: 15,
     name: "Pojemnik na tort 1025",
     diameter: 185,
     height: 89,
@@ -151,7 +191,7 @@ const products = [
     image: tort_pojemnik,
   },
   {
-    id: 13,
+    id: 16,
     name: "Pojemnik na tort 1845",
     diameter: 250,
     height: 116,
@@ -160,7 +200,7 @@ const products = [
     image: tort_pojemnik,
   },
   {
-    id: 14,
+    id: 17,
     name: "Pojemnik na tort 1045",
     diameter: 296,
     height: 112,
@@ -169,7 +209,7 @@ const products = [
     image: tort_pojemnik,
   },
   {
-    id: 15,
+    id: 18,
     name: "Pojemnik na tort 1056",
     diameter: 360,
     height: 131,
@@ -178,7 +218,7 @@ const products = [
     image: tort_pojemnik,
   },
   {
-    id: 16,
+    id: 19,
     name: "Pudełko na tort/ciasto 125x210x70",
     width: 125,
     length: 210,
@@ -190,7 +230,7 @@ const products = [
     image: pudelko_125_210_70,
   },
   {
-    id: 17,
+    id: 20,
     name: "Pudełko na tort/ciasto 150x150x100",
     width: 150,
     length: 150,
@@ -202,7 +242,7 @@ const products = [
     image: pudelko_150_150_100,
   },
   {
-    id: 18,
+    id: 21,
     name: "Pudełko na tort/ciasto 140x140x60",
     width: 140,
     length: 140,

@@ -1,8 +1,22 @@
 import pizza from "../images/pizza/pizza.jpg";
+import pizza_nadruk from "../images/pizza/pizza_nadruk.jpg";
+
+
 
 const products = [
   {
     id: 1,
+    name: "Karton na pizze 23 cm",
+    length: 23,
+    width: 23,
+    height: 5,
+    color: "Biały",
+    amount: 100,
+    type: "karton",
+    image: pizza,
+  },
+  {
+    id: 2,
     name: "Karton na pizze 26 cm",
     length: 26,
     width: 26,
@@ -13,7 +27,7 @@ const products = [
     image: pizza,
   },
   {
-    id: 2,
+    id: 3,
     name: "Karton na pizze 28 cm",
     length: 28,
     width: 28,
@@ -24,7 +38,7 @@ const products = [
     image: pizza,
   },
   {
-    id: 3,
+    id: 4,
     name: "Karton na pizze 31 cm",
     length: 31,
     width: 31,
@@ -35,7 +49,7 @@ const products = [
     image: pizza,
   },
   {
-    id: 4,
+    id: 5,
     name: "Karton na pizze 32 cm",
     length: 32,
     width: 32,
@@ -46,7 +60,7 @@ const products = [
     image: pizza,
   },
   {
-    id: 5,
+    id: 6,
     name: "Karton na pizze 36 cm",
     length: 36,
     width: 36,
@@ -57,7 +71,7 @@ const products = [
     image: pizza,
   },
   {
-    id: 6,
+    id: 7,
     name: "Karton na pizze 41 cm",
     length: 41,
     width: 41,
@@ -68,7 +82,7 @@ const products = [
     image: pizza,
   },
   {
-    id: 7,
+    id: 8,
     name: "Karton na pizze 45 cm",
     length: 45,
     width: 45,
@@ -79,7 +93,7 @@ const products = [
     image: pizza,
   },
   {
-    id: 8,
+    id: 9,
     name: "Karton na pizze 50 cm",
     length: 50,
     width: 50,
@@ -90,7 +104,7 @@ const products = [
     image: pizza,
   },
   {
-    id: 9,
+    id: 10,
     name: "Karton na pizze 60 cm",
     length: 60,
     width: 60,
@@ -99,6 +113,17 @@ const products = [
     amount: 50,
     type: "karton",
     image: pizza,
+  },
+  {
+    id: 12,
+    name: "Karton na pizze z nadrukiem",
+    length: "Dowolna",
+    width: "Dowolna",
+    height: "Dowolna",
+    color: "Dowolny",
+    amount: 50,
+    type: "karton",
+    image: pizza_nadruk,
   },
 ];
 

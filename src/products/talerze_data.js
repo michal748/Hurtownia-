@@ -135,18 +135,9 @@ const products = [
     amount: 100,
     image: talerz_papierowy,
   },
+
   {
     id: 14,
-    name: "Talerz plastikowy deserowy ∅17",
-    diameter: "∅17",
-    shape: "Okrągły",
-    material: "Plastik",
-    color: "Biały",
-    amount: 100,
-    image: talerz_plastikowy,
-  },
-  {
-    id: 15,
     name: "Talerz plastikowy niedzielony ∅22",
     diameter: "∅22",
     shape: "Okrągły",

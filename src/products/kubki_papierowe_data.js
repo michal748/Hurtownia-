@@ -1,9 +1,10 @@
-import kubek_papierowy_kraft from "../images/kubki_papierowe/kubek_papierowy_kraft.jpg";
-import kubek_papierowy_bialy from "../images/kubki_papierowe/kubek_papierowy_bialy.jpg";
 
+import kubek_papierowy_bialy from "../images/kubki_papierowe/kubek_papierowy_bialy.jpg";
+import kubek_papierowy_kraft_100ml from "../images/kubki_papierowe/kubek_papierowy_kraft_100ml.jpg";
 import kubek_papierowy_bialy_dyrektywa from "../images/kubki_papierowe/kubek_papierowy_bialy_dyrektywa.jpg";
 import kubek_papierowy_kraft_dyrektywa from "../images/kubki_papierowe/kubek_papierowy_kraft_dyrektywa.jpg";
-
+import kubek_papierowy_bialy_180ml from "../images/kubki_papierowe/kubek_papierowy_bialy_180ml.jpg";
+import kubek_papierowy_420ml from "../images/kubki_papierowe/kubek_papierowy_420ml.jpg";
 import kubek_lovenature from "../images/kubki_papierowe/kubek_lovenature.jpg";
 
 import kubek_karbowany from "../images/kubki_papierowe/kubek_karbowany.jpg";
@@ -15,39 +16,29 @@ import przykrywka_trzcina from "../images/kubki_papierowe/przykrywka_trzcina.jpg
 const products = [
   {
     id: 1,
-    name: "Kubek papierowy 100ml biały",
+    name: "Kubek papierowy 100ml kraft plastic free",
     diameter: 60,
     capacity: 100,
     color: "Biały",
     amount: 100,
-    plastic_free: "Nie",
+    plastic_free: "Tak",
     type: "kubeczek",
-    image: kubek_papierowy_bialy_dyrektywa,
+    image: kubek_papierowy_kraft_100ml,
   },
+
   {
     id: 2,
-    name: "Kubek papierowy 150 biały",
-    diameter: 70,
-    capacity: 150,
-    color: "Biały",
-    amount: 100,
-    type: "kubeczek",
-    plastic_free: "Nie",
-    image: kubek_papierowy_bialy_dyrektywa,
-  },
-  {
-    id: 3,
-    name: "Kubek papierowy 180ml biały",
+    name: "Kubek papierowy 180ml biały plastic free",
     diameter: 70,
     capacity: 180,
     color: "Biały",
     amount: 100,
     type: "kubeczek",
-    plastic_free: "Nie",
-    image: kubek_papierowy_bialy_dyrektywa,
+    plastic_free: "Tak",
+    image: kubek_papierowy_bialy_180ml,
   },
   {
-    id: 4,
+    id: 3,
     name: "Kubek papierowy 180ml biały plastic free",
     diameter: 70,
     capacity: 180,
@@ -58,7 +49,7 @@ const products = [
     image: kubek_papierowy_bialy,
   },
   {
-    id: 5,
+    id: 4,
     name: "Kubek papierowy 250ml kraft",
     diameter: 80,
     capacity: 250,
@@ -69,7 +60,7 @@ const products = [
     image: kubek_papierowy_kraft_dyrektywa,
   },
   {
-    id: 6,
+    id: 5,
     name: "Kubek papierowy 250ml biały",
     diameter: 80,
     capacity: 250,
@@ -80,7 +71,7 @@ const products = [
     image: kubek_papierowy_bialy_dyrektywa,
   },
   {
-    id: 7,
+    id: 6,
     name: "Kubek papierowy 250ml plastic free",
     diameter: 80,
     capacity: 250,
@@ -91,7 +82,7 @@ const products = [
     image: kubek_lovenature,
   },
   {
-    id: 8,
+    id: 7,
     name: "Kubek papierowy 300ml kraft",
     diameter: 90,
     capacity: 300,
@@ -102,7 +93,7 @@ const products = [
     image: kubek_papierowy_kraft_dyrektywa,
   },
   {
-    id: 9,
+    id: 8,
     name: "Kubek papierowy 300ml biały",
     diameter: 90,
     capacity: 300,
@@ -113,7 +104,7 @@ const products = [
     image: kubek_papierowy_bialy_dyrektywa,
   },
   {
-    id: 10,
+    id: 9,
     name: "Kubek papierowy 300ml plastic free",
     diameter: 90,
     capacity: 300,
@@ -124,7 +115,7 @@ const products = [
     image: kubek_lovenature,
   },
   {
-    id: 11,
+    id: 10,
     name: "Kubek papierowy 300ml karbowany",
     diameter: 90,
     capacity: 300,
@@ -135,7 +126,7 @@ const products = [
     image: kubek_karbowany,
   },
   {
-    id: 12,
+    id: 11,
     name: "Kubek papierowy 400ml biały",
     diameter: 90,
     capacity: 400,
@@ -146,7 +137,7 @@ const products = [
     image: kubek_papierowy_bialy_dyrektywa,
   },
   {
-    id: 13,
+    id: 12,
     name: "Kubek papierowy 400ml biały plastic free",
     diameter: 90,
     capacity: 400,
@@ -157,18 +148,18 @@ const products = [
     image: kubek_papierowy_bialy,
   },
   {
-    id: 14,
-    name: "Kubek papierowy 500ml biały",
+    id: 13,
+    name: "Kubek papierowy 400ml plastic free",
     diameter: 90,
-    capacity: 500,
-    color: "Biały",
+    capacity: 400,
+    color: "Brązowy",
     amount: 50,
     type: "kubeczek",
-    plastic_free: "Nie",
-    image: kubek_papierowy_bialy_dyrektywa,
+    plastic_free: "Tak",
+    image: kubek_papierowy_420ml,
   },
   {
-    id: 15,
+    id: 14,
     name: "Owijka papierowa do kubka 200-250 ml",
     cup: "200 - 250",
     color: "Brązowy",
@@ -177,7 +168,7 @@ const products = [
     image: owijka,
   },
   {
-    id: 16,
+    id: 15,
     name: "Owijka papierowa do kubka 300-500 ml",
     cup: "300 - 500",
     color: "Brązowy",
@@ -186,7 +177,7 @@ const products = [
     image: owijka,
   },
   {
-    id: 17,
+    id: 16,
     name: "Przykrywka plastikowa biała do kubka ∅70",
     diameter: "70",
     color: "Biały",
@@ -195,7 +186,7 @@ const products = [
     image: przykrywka_biala,
   },
   {
-    id: 18,
+    id: 17,
     name: "Przykrywka plastikowa czarna do kubka ∅80",
     diameter: "80",
     color: "Czarny",
@@ -204,7 +195,7 @@ const products = [
     image: przykrywka_czarna,
   },
   {
-    id: 19,
+    id: 18,
     name: "Przykrywka plastikowa biała do kubka ∅80",
     diameter: "80",
     color: "Biały",
@@ -213,7 +204,7 @@ const products = [
     image: przykrywka_biala,
   },
   {
-    id: 20,
+    id: 19,
     name: "Przykrywka plastikowa czarna do kubka ∅90",
     diameter: "90",
     color: "Czarny",
@@ -222,7 +213,7 @@ const products = [
     image: przykrywka_czarna,
   },
   {
-    id: 21,
+    id: 20,
     name: "Przykrywka plastikowa biała do kubka ∅90",
     diameter: "90",
     color: "Biały",
@@ -231,7 +222,7 @@ const products = [
     image: przykrywka_biala,
   },
   {
-    id: 22,
+    id: 21,
     name: "Przykrywka eko z trzciny cukrowej do kubka ∅90",
     diameter: "90",
     color: "Biały",
