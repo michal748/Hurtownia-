@@ -13,6 +13,10 @@ import msp_0d from "../images/pojemniki_do_zgrzewu/msp_0d.jpg";
 import msp_2d from "../images/pojemniki_do_zgrzewu/msp_2d.jpg";
 import msp_3d from "../images/pojemniki_do_zgrzewu/msp_3d.jpg";
 import msp_pk from "../images/pojemniki_do_zgrzewu/msp_pk.jpg";
+import zgrzew_1kom_mleczny from "../images/pojemniki_do_zgrzewu/zgrzew_1kom_mleczny.jpg";
+import zgrzew_2kom_mleczny from "../images/pojemniki_do_zgrzewu/zgrzew_2kom_mleczny.jpg";
+import zgrzew_3kom_mleczny from "../images/pojemniki_do_zgrzewu/zgrzew_3kom_mleczny.jpg";
+import zgrzew_colt_mleczny from "../images/pojemniki_do_zgrzewu/zgrzew_colt_mleczny.jpg";
 
 const products = [
   {
@@ -73,6 +77,62 @@ const products = [
   },
   {
     id: 5,
+    name: "Pojemnik 227/178/50 pod zgrzew mleczny 1-komorowy",
+    length: 227,
+    width: 178,
+    height: 50,
+    material: "PP",
+    number_of_compartments: 1,
+    color: "Mleczny",
+    amount: 50,
+    capacity: null,
+    type: "pojemnik",
+    image: zgrzew_1kom_mleczny,
+  },
+  {
+    id: 6,
+    name: "Pojemnik 227/178/50 pod zgrzew mleczny 2-komorowy",
+    length: 227,
+    width: 178,
+    height: 50,
+    material: "PP",
+    number_of_compartments: 2,
+    color: "Mleczny",
+    amount: 50,
+    capacity: null,
+    type: "pojemnik",
+    image: zgrzew_2kom_mleczny,
+  },
+  {
+    id: 7,
+    name: "Pojemnik 227/178/50 pod zgrzew mleczny 3-komorowy",
+    length: 227,
+    width: 178,
+    height: 50,
+    material: "PP",
+    number_of_compartments: 3,
+    color: "Mleczny",
+    amount: 50,
+    capacity: null,
+    type: "pojemnik",
+    image: zgrzew_3kom_mleczny,
+  },
+  {
+    id: 8,
+    name: "Pojemnik 227/178/50 pod zgrzew mleczny COLT",
+    length: 227,
+    width: 178,
+    height: 50,
+    material: "PP",
+    number_of_compartments: 2,
+    color: "Mleczny",
+    amount: 50,
+    capacity: null,
+    type: "pojemnik",
+    image: zgrzew_colt_mleczny,
+  },
+  {
+    id: 9,
     name: "Pojemnik 227/178/40 pod zgrzew czarny 1-komorowy",
     length: 227,
     width: 178,
@@ -86,7 +146,7 @@ const products = [
     image: pojemnik_nd,
   },
   {
-    id: 6,
+    id: 10,
     name: "Pojemnik 227/178/40 pod zgrzew czarny 2-komorowy",
     length: 227,
     width: 178,
@@ -100,7 +160,7 @@ const products = [
     image: pojemnik_2d,
   },
   {
-    id: 7,
+    id: 11,
     name: "Pojemnik 227/178/40 pod zgrzew czarny 3-komorowy",
     length: 227,
     width: 178,
@@ -114,7 +174,7 @@ const products = [
     image: pojemnik_3d,
   },
   {
-    id: 8,
+    id: 12,
     name: "Pojemnik 227/178/30 pod zgrzew czarny 1-komorowy",
     length: 227,
     width: 178,
@@ -128,7 +188,7 @@ const products = [
     image: pojemnik_nd,
   },
   {
-    id: 9,
+    id: 13,
     name: "Pojemnik 227/178/30 pod zgrzew czarny 2-komorowy",
     length: 227,
     width: 178,
@@ -142,7 +202,7 @@ const products = [
     image: pojemnik_2d,
   },
   {
-    id: 10,
+    id: 14,
     name: "Pojemnik 227/178/30 pod zgrzew czarny 3-komorowy",
     length: 227,
     width: 178,
@@ -156,7 +216,7 @@ const products = [
     image: pojemnik_3d,
   },
   {
-    id: 11,
+    id: 15,
     name: "Przykrywka do pojemnika pod zgrzew 227x178x20",
     length: 227,
     width: 178,
@@ -168,7 +228,7 @@ const products = [
     image: przykrywka_pod_zgrzew,
   },
   {
-    id: 12,
+    id: 16,
     name: "Pojemnik W1/601D 650ml",
     length: 187,
     width: 137,
@@ -182,7 +242,7 @@ const products = [
     image: W1_601D,
   },
   {
-    id: 13,
+    id: 17,
     name: "Pojemnik W1/602D 850ml",
     length: 187,
     width: 137,
@@ -196,7 +256,7 @@ const products = [
     image: W1_602D,
   },
   {
-    id: 14,
+    id: 18,
     name: "Pojemnik W1/603D 1000ml",
     length: 187,
     width: 137,
@@ -210,7 +270,7 @@ const products = [
     image: W1_603D,
   },
   {
-    id: 15,
+    id: 19,
     name: "Przykrywka W2/601 do pojemnika pod zgrzew",
     length: 187,
     width: 137,
@@ -222,7 +282,7 @@ const products = [
     image: przykrywka_pod_zgrzew,
   },
   {
-    id: 16,
+    id: 20,
     name: "Pojemnik MAP 178/113/40 500ml",
     length: 178,
     width: 113,
@@ -236,7 +296,7 @@ const products = [
     image: map_nd,
   },
   {
-    id: 17,
+    id: 21,
     name: "Pojemnik MAP 178/113/50 600ml",
     length: 178,
     width: 113,
@@ -250,7 +310,7 @@ const products = [
     image: map_nd,
   },
   {
-    id: 18,
+    id: 22,
     name: "Pojemnik MAP 178/113/60 750ml",
     length: 178,
     width: 113,
@@ -264,7 +324,7 @@ const products = [
     image: map_nd,
   },
   {
-    id: 19,
+    id: 23,
     name: "Pojemnik MAP 178/113/70 850ml",
     length: 178,
     width: 113,
@@ -317,7 +377,7 @@ const products = [
   //     "image": pojemnik_colt
   // },
   {
-    id: 23,
+    id: 24,
     name: "Pojemnik W1/623 2300ml",
     length: 227,
     width: 178,
@@ -331,7 +391,7 @@ const products = [
     image: W1_623,
   },
   {
-    id: 24,
+    id: 25,
     name: "Pojemnik W1/622 1750ml",
     length: 227,
     width: 178,
@@ -345,7 +405,7 @@ const products = [
     image: W1_623,
   },
   {
-    id: 25,
+    id: 26,
     name: "Pojemnik W1/624 3000ml",
     length: 227,
     width: 178,
@@ -359,7 +419,7 @@ const products = [
     image: W1_623,
   },
   {
-    id: 26,
+    id: 27,
     name: "Folia PET/PP pod zgrzew lintop 250 mb 185x250",
     length: 250,
     width: 185,
@@ -370,7 +430,7 @@ const products = [
     image: folia_pod_zgrzew,
   },
   {
-    id: 27,
+    id: 28,
     name: "Folia PET/PP pod zgrzew 250 mb 460x250",
     length: 250,
     width: 460,
@@ -381,7 +441,7 @@ const products = [
     image: folia_pod_zgrzew,
   },
   {
-    id: 28,
+    id: 29,
     name: "Folia PP pod zgrzew 190/50my",
     length: 250,
     width: 190,
@@ -392,7 +452,7 @@ const products = [
     image: folia_pod_zgrzew,
   },
   {
-    id: 29,
+    id: 30,
     name: "Pojemnik żebrowany MSP 1-komorowy",
     length: 227,
     width: 178,
@@ -406,7 +466,7 @@ const products = [
     image: msp_0d,
   },
   {
-    id: 30,
+    id: 31,
     name: "Pojemnik żebrowany MSP 2-komorowy",
     length: 227,
     width: 178,
@@ -420,7 +480,7 @@ const products = [
     image: msp_2d,
   },
   {
-    id: 31,
+    id: 32,
     name: "Pojemnik żebrowany MSP 3-komorowy",
     length: 227,
     width: 178,
@@ -434,7 +494,7 @@ const products = [
     image: msp_3d,
   },
   {
-    id: 32,
+    id: 33,
     name: "Przykrywka wypukła do pojemnika MSP",
     length: 227,
     width: 178,

@@ -35,22 +35,6 @@ const products = [
     material: "PP",
     image: flaczarka,
   },
-  {
-    id: 5,
-    name: "Miseczka styropianowa 460ml",
-    capacity: 460,
-    material: "Styropian",
-    amunt: 25,
-    image: zupka_460,
-  },
-  {
-    id: 6,
-    name: "Miseczka styropianowa 570ml",
-    capacity: 570,
-    material: "Styropian",
-    amunt: 25,
-    image: zupka_460,
-  },
 ];
 
 export { products };
