@@ -3,16 +3,10 @@ import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
 import NavDropdown from "react-bootstrap/NavDropdown";
 import { Link } from "react-router-dom";
-import { useNavigate } from "react-router-dom";
-import Form from "react-bootstrap/Form";
 import Button from "react-bootstrap/Button";
-import Szukaj from "./Szukaj";
-
 import { AiOutlineSearch } from "react-icons/ai";
 
 export default function Navigation() {
-  const navigate = useNavigate();
-
   const categories = [
     { name: "Artykuły gospodarcze", to: "/artykuly-gospodarcze" },
     { name: "Chemia gospodarcza", to: "/chemia-gospodarcza" },
@@ -55,15 +49,42 @@ export default function Navigation() {
   );
 
   return (
-    <Navbar bg="primary" variant="dark" expand="sm">
-      <Container fluid className="my-nav-container">
-        <Navbar.Brand as={Link} to="/">Hurtownia Opakowań</Navbar.Brand>
+    <Navbar
+      bg="primary"
+      variant="dark"
+      expand="lg"
+      className="shadow-sm py-2 fade-in-up fade-in-delay-0 navbar-blur"
+      style={{ fontSize: "1.1rem", letterSpacing: "0.5px" }}
+    >
+      <Container fluid>
+        <Navbar.Brand
+          as={Link}
+          to="/"
+          style={{
+            fontWeight: "bold",
+            fontSize: "1.5rem",
+            letterSpacing: "1px",
+            color: "#fff",
+            textShadow: "1px 1px 4px #0275d8",
+          }}
+        >
+          Hurtownia Opakowań
+        </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
-          <Nav className="me-auto">
-            <Nav.Link as={Link} to="/start">Start</Nav.Link>
-            <NavDropdown title="Produkty" id="basic-nav-dropdown">
-              <NavDropdown.Item as={Link} to="/produkty">Wszystkie</NavDropdown.Item>
+          <Nav className="me-auto align-items-center">
+            <Nav.Link as={Link} to="/start">
+              Start
+            </Nav.Link>
+            <NavDropdown
+              title="Produkty"
+              id="basic-nav-dropdown"
+              menuVariant="light"
+              className="rounded"
+            >
+              <NavDropdown.Item as={Link} to="/produkty">
+                Wszystkie
+              </NavDropdown.Item>
               <NavDropdown.Divider />
               {sortedCategories.map(({ name, to }) => (
                 <NavDropdown.Item key={to} as={Link} to={to}>
@@ -71,12 +92,27 @@ export default function Navigation() {
                 </NavDropdown.Item>
               ))}
             </NavDropdown>
-            <Nav.Link as={Link} to="/katalog">Katalogi</Nav.Link>
-            <Nav.Link as={Link} to="/kontakt">Kontakt</Nav.Link>
+            <Nav.Link as={Link} to="/katalog">
+              Katalogi
+            </Nav.Link>
+            <Nav.Link as={Link} to="/kontakt">
+              Kontakt
+            </Nav.Link>
           </Nav>
-          <Nav>
-            <Nav.Link as={Link} to="/szukaj">
-              <Button variant="light">
+          <Nav className="align-items-center">
+            <Nav.Link as={Link} to="/szukaj" className="ms-2">
+              <Button
+                variant="light"
+                style={{
+                  borderRadius: "20px",
+                  fontWeight: "500",
+                  boxShadow: "0 2px 8px rgba(2,117,216,0.12)",
+                  padding: "6px 18px",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "8px",
+                }}
+              >
                 Znajdź produkt <AiOutlineSearch style={{ fontSize: "23px" }} />
               </Button>
             </Nav.Link>

@@ -150,3 +150,158 @@ a.subnav_link:active {
     color: #000000;
   }
 }
+
+/* Ogólne tło i padding */
+.container_column {
+  background: linear-gradient(135deg, #f8f9fa 60%, #e3f0ff 100%);
+  padding: 32px 0;
+}
+
+/* Karty kontaktowe */
+.contact-card,
+.contact-info {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(2, 117, 216, 0.08);
+  border: none;
+  padding: 24px 32px;
+  margin-bottom: 24px;
+}
+
+/* Ikony kontaktowe */
+.contact-info svg {
+  vertical-align: middle;
+  margin-right: 8px;
+  transition: color 0.2s;
+}
+
+.contact-info svg:hover {
+  color: #0056b3;
+}
+
+/* Nagłówki */
+.contact-info h1,
+.contact-info h2,
+.contact-info .fw-bold {
+  color: #0275d8;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Linie */
+.contact-info hr {
+  border: none;
+  border-top: 2px solid #0275d8;
+  width: 60px;
+  margin: 16px auto;
+}
+
+/* Karty reklamowe */
+.square-row .start-square {
+  padding: 16px;
+}
+
+.square-row .card {
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(2, 117, 216, 0.07);
+  transition: transform 0.2s;
+}
+
+.square-row .card:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 6px 24px rgba(2, 117, 216, 0.12);
+}
+
+/* Mapa */
+.google-map-col iframe {
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(2, 117, 216, 0.07);
+  border: none;
+}
+
+/* Sekcja "O nas" */
+.about-us-row .contact-info {
+  background: #f8f9fa;
+  border-radius: 18px;
+  box-shadow: 0 2px 12px rgba(2, 117, 216, 0.07);
+  padding: 32px;
+  margin-top: 24px;
+}
+
+/* Responsywność */
+@media (max-width: 768px) {
+
+  .contact-card,
+  .contact-info {
+    padding: 16px 8px;
+  }
+
+  .about-us-row .contact-info {
+    padding: 16px 8px;
+  }
+
+  .google-map-col iframe {
+    min-height: 180px;
+  }
+}
+
+
+/* Animacja fade-in */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  opacity: 0;
+  animation: fadeInUp 0.8s cubic-bezier(.77, .2, .18, 1) forwards;
+}
+
+/* Dodaj opóźnienia dla kolejnych sekcji */
+.fade-in-delay-1 {
+  animation-delay: 0.2s;
+}
+
+.fade-in-delay-2 {
+  animation-delay: 0.4s;
+}
+
+.fade-in-delay-3 {
+  animation-delay: 0.6s;
+}
+
+.fade-in-delay-4 {
+  animation-delay: 0.8s;
+}
+
+
+/* Efekt rozmycia dla navbar */
+.navbar-blur {
+  backdrop-filter: blur(8px);
+  background: rgba(2, 117, 216, 0.85) !important;
+  transition: backdrop-filter 0.6s, background 0.6s;
+}
+
+/* Fade-in dla navbar */
+.fade-in-delay-0 {
+  animation-delay: 0.1s;
+}
+
+/* Popraw widoczność rozwijanego menu */
+.navbar-blur {
+  position: relative;
+  z-index: 1020;
+  /* wyższy niż domyślny navbar */
+}
+
+.dropdown-menu {
+  z-index: 2000 !important;
+  /* bardzo wysoki, żeby menu było nad navbar */
+}
