@@ -72,3 +72,26 @@
 
     }
 }
+
+.navbar,
+.container-fluid {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+    position: relative;
+    z-index: 1050;
+}
+
+.about-overlap-section {
+    margin-top: -120px;
+    background: #fff;
+    border-radius: 32px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    padding-top: 48px;
+    position: relative;
+    z-index: 2;
+}
+
+.about-hero-section {
+    position: relative;
+    z-index: 1;
+}

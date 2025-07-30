@@ -15,284 +15,275 @@ import kraft_1000 from "../images/pojemniki_kraft/kraft_1000.jpg";
 import torba_2 from "../images/torby_papierowe/tp.png";
 import stretch from "../images/opakowania_przemyslowe/folia_stretch_bezbarwna.jpg";
 import pizza from "../images/pizza/pizza.jpg";
-
+import hurtowniaImg from "../images/hurtownia.jpg";
+import { FaLeaf } from "react-icons/fa";
+import chinet_menubox from "../images/chinet_menubox.jpg";
+import kubek_papierowy_kraft_100ml from "../images/kubki_papierowe/kubek_papierowy_kraft_100ml.jpg";
+import slomki_papierowe from "../images/slomki_papierowe.jpg";
+import { FiMapPin } from "react-icons/fi";
+import { BsFillTelephoneOutboundFill } from "react-icons/bs";
+import { BiTime } from "react-icons/bi";
+import { AiOutlineMail } from "react-icons/ai";
+import "../css/contact_style.css"; // Upewnij się, że masz nowoczesne style!
 import "../index.css";
+import Row from "react-bootstrap/Row";
+import Col from "react-bootstrap/Col";
+import AOS from 'aos';
+import 'aos/dist/aos.css';
+import { useEffect } from "react";
+
+
 
 export default function Start() {
+
+  useEffect(() => {
+    AOS.init({
+      duration: 900, // czas trwania animacji w ms
+      once: true,    // animacja tylko raz
+    });
+  }, []);
   return (
-    <Container>
-      <Helmet>
-        <title>Strona główna - Hurtownia Opakowań Henryk Klimowicz</title>
-        <meta
-          name="description"
-          content="Hurtownia Opakowań zajmująca się sprzedażą opakowań jednorazowych takich jak torby papierowe i pojemniki. Zaopatrujemy punkty gastronomiczne oraz lokale usługowe."
-        />
-        <link rel="canonical" href="/start" />
-      </Helmet>
+    <>
+      <div
+        className="about-hero-section fade-in-up"
+        style={{
+          backgroundImage: `url(${hurtowniaImg})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          height: "60vh",
+          minHeight: "900px",
+          borderRadius: "0",
+          position: "relative",
+          zIndex: 1
 
-      <div className="row mt-3">
-        <Slides />
-      </div>
-
-      <div class="product">
-        <img src={stretch} alt="Folia stretch" class="product-image" />
-        <div class="product-description">
-          <h3>Folia stretch</h3>
-          <hr style={{ border: "1px solid #0275d8" }} />
-          <p>
-            Niech Twoje produkty podróżują w pełnym bezpieczeństwie i zachowują
-            swoją doskonałą kondycję dzięki naszej wysokiej jakości folii
-            stretch. Nasza folia stretch to niezawodne narzędzie, które sprawia,
-            że pakowanie staje się prostsze i bardziej efektywne.
-          </p>
-          <p>
-            Dzięki swojej elastyczności, folia stretch idealnie przylega do
-            różnych kształtów i rozmiarów towarów, zapewniając im solidną
-            ochronę podczas transportu i przechowywania. Chroni przed
-            zarysowaniami, kurzem, wilgocią i innymi czynnikami zewnętrznymi,
-            które mogą wpływać na jakość produktów.
-          </p>
+        }}
+      >
+        <div className="about-hero-overlay d-flex flex-column justify-content-center align-items-center fade-in-up" style={{ height: "100%" }}>
+          <h1 className="about-hero-title">HURTOWNIA OPAKOWAŃ</h1>
+          <h3 className="about-hero-subtitle">Henryk Klimowicz</h3>
+          <div className="about-hero-location mt-2">BIAŁYSTOK</div>
         </div>
       </div>
 
-      <div class="product">
-        <div class="product-description">
-          <h3>Pojemniki pod zgrzew</h3>
-          <hr style={{ border: "1px solid #0275d8" }} />
-          <p>
-            Zapewnij swoim klientom najlepszą jakość i świeżość swoich produktów
-            dzięki naszym pojemnikom do zgrzewu na żywność. Nasze pojemniki
-            zostały zaprojektowane, aby zachować świeżość i aromat Twoich dań,
-            zapewniając jednocześnie optymalne bezpieczeństwo.
-          </p>
-          <p>
-            Wykonane z wysokiej jakości materiałów, nasze pojemniki do zgrzewu
-            są wytrzymałe i trwałe, zapewniając solidną ochronę przed
-            uszkodzeniami mechanicznymi i utratą świeżości. Ich solidna
-            konstrukcja sprawia, że są idealne do przechowywania i transportu
-            różnych produktów spożywczych, takich jak dania gotowe, przekąski,
-            owoce, warzywa i wiele innych.
-          </p>
-        </div>
-        <img
-          src={pojemnik_nd}
-          alt="Pojemnik pod zgrzew"
-          class="product-image"
-        />
-      </div>
-
-      <div class="product">
-        <img src={pizza} alt="Karton na pizze" class="product-image" />
-        <div class="product-description">
-          <h3>Kartony na pizze</h3>
-          <hr style={{ border: "1px solid #0275d8" }} />
-          <p>
-            Zapewnij swoim klientom niezapomniane doświadczenie i podkreśl swoją
-            markę dzięki naszym kartonom na pizzę z możliwością wykonania
-            nadruku. Nasze kartony nie tylko doskonale chronią Twoje pyszne
-            pizze, ale również stanowią efektywny nośnik reklamowy.
-          </p>
-          <p>
-            Nasze kartony na pizzę są wykonane z wysokiej jakości tektury,
-            zapewniając wytrzymałość i ochronę dla Twoich produktów. Bez względu
-            na to, czy dostarczasz pizzę na wynos, czy prowadzisz dostawy, nasze
-            kartony są idealnym rozwiązaniem do bezpiecznego transportu i
-            przechowywania.
-          </p>
+      <div className="about-overlap-section" data-aos="fade-up">
+        <div className="row align-items-center g-5">
+          {/* Tekst po lewej */}
+          <div className="col-12 col-lg-7">
+            <div className="p-4 rounded-4 shadow about-desc-bg text-lg-start">
+              <div className="text-uppercase mb-2" style={{ color: "#f7b500", fontWeight: 600, letterSpacing: "1px", fontSize: "1rem" }}>
+                CO CZYNI NAS WYJĄTKOWYMI
+              </div>
+              <h1 className="mb-3 text-dark fw-bold" style={{ letterSpacing: "1px", fontSize: "2.5rem" }}>Kilka słów o nas</h1>
+              <p>
+                Jesteśmy hurtownią opakowań z ponad 25-letnim doświadczeniem. Specjalizujemy się w sprzedaży artykułów gastronomicznych i opakowaniowych dla pizzerii, restauracji, piekarni, sklepów mięsnych oraz większych przedsiębiorstw handlowo-usługowych.
+              </p>
+              <p>
+                <span className="text-primary fw-semibold">Dlaczego my?</span> Stawiamy na jakość, szeroki wybór i indywidualne podejście do każdego klienta. Nasz zespół z pasją doradzi i pomoże znaleźć najlepsze rozwiązania dla Twojego biznesu.
+              </p>
+              <ul className="text-start mb-3 d-inline-block">
+                <li>✔️ Darmowa dostawa na terenie Białegostoku i okolic</li>
+                <li>✔️ Produkty ekologiczne i nowoczesne rozwiązania</li>
+                <li>✔️ Szybka realizacja zamówień</li>
+              </ul>
+              <p>
+                Zapraszamy do kontaktu i współpracy – razem zadbamy o Twój sukces!
+              </p>
+            </div>
+          </div>
+          {/* Zdjęcia po prawej */}
+          <div className="col-12 col-lg-5 d-flex justify-content-center">
+            <div className="about-photos-grid">
+              {/* Zdjęcia w siatce */}
+              <img src={pizza} alt="Pizza" />
+              <img src={stretch} alt="Folia stretch" />
+              <img src={torba_2} alt="Torba papierowa" />
+            </div>
+          </div>
         </div>
       </div>
 
-      <div className="row square-row">
-        <div className="col start-square">
-          <AdvertismentCard
-            title="Darmowa dostawa"
-            description="Zamówione towary dowozimy za darmo"
-            user_icon={
-              <FaTruck style={{ color: "#0275d8", fontSize: "25px" }} />
-            }
-          ></AdvertismentCard>
-        </div>
-        <div className="col start-square">
-          <AdvertismentCard
-            title="Ekologiczne opakowania"
-            description="W ofercie posiadamy produkty ekologiczne"
-            user_icon={
-              <GiEcology style={{ color: "#0275d8", fontSize: "25px" }} />
-            }
-          ></AdvertismentCard>
-        </div>
-        <div className="col start-square">
-          <AdvertismentCard
-            title="Wysoka jakość"
-            description="Sprzedajemy asortyment najwyższej jakości."
-            user_icon={
-              <FaMedal style={{ color: "#0275d8", fontSize: "25px" }} />
-            }
-          ></AdvertismentCard>
+      <div className="we love nature" data-aos="fade-up">
+        <div className="row align-items-center g-5">
+          {/* Zdjęcia po lewej */}
+          <div className="col-12 col-lg-5 d-flex justify-content-center">
+            <div className="about-photos-grid fade-in-up">
+              <img src={chinet_menubox} alt="Chinet Menu Box" />
+              <img src={kubek_papierowy_kraft_100ml} alt="Folia stretch" />
+              <img src={slomki_papierowe} alt="Torba papierowa" />
+
+            </div>
+          </div>
+          {/* Tekst po prawej */}
+          <div className="col-12 col-lg-7">
+            <div className="p-4 rounded-4 shadow about-desc-bg text-lg-start">
+              <div className="d-flex align-items-center mb-3">
+                <FaLeaf style={{ color: "#3cb371", fontSize: "2.2rem", marginRight: "0.7rem" }} />
+                <span style={{ color: "#3cb371", fontWeight: 700, letterSpacing: "1px", fontSize: "2.2rem", textTransform: "uppercase" }}>
+                  Dbamy o naturę
+                </span>
+              </div>
+              <p>
+                🌱 <span className="text-primary fw-semibold">Ekologia to nasza codzienność!</span> W naszej hurtowni znajdziesz szeroki wybór opakowań z pulpy roślinnej, które są w pełni biodegradowalne i bezpieczne dla środowiska.
+              </p>
+              <p>
+                🥤 Oferujemy papierowe słomki, ekologiczne kubki, torby papierowe oraz wiele innych produktów, które pomagają ograniczyć ilość plastiku w codziennym użytkowaniu.
+              </p>
+              <p>
+                ♻️ <span className="fw-semibold">Wybierając nasze rozwiązania, wspierasz ochronę planety i nowoczesne, przyjazne środowisku technologie.</span> Razem możemy zadbać o czystsze jutro!
+              </p>
+            </div>
+          </div>
         </div>
       </div>
 
-      <div className="row about-us-row ">
-        <Alert variant="" className="text-center contact-info">
-          <h1>Kilka słów o nas</h1>
-          <hr style={{ border: "1px solid #0275d8" }} />
-          {/* <p>
-            Jesteśmy hurtownią opakowań będącą na rynku już od ponad 25 lat.
-            Zajmujemy się sprzedażą artykułów gastronomicznych oraz
-            opakowaniowych. Zaopatrujemy lokale takie jak pizzerie, restauracje,
-            piekarnie, slepy mięsne oraz większe przedsiębiorstwa
-            handlowo-usługowe. Zachęcamy do zapoznania się z naszą ofertą a
-            także do bezpośredniego kontatku z naszą siedzibą. Jesteśmy pewni,
-            że sprostamy oczekiwaniom każdego klienta.
-          </p> */}
-          <p>
-            Dostarczamy rozwiązania opakowaniowe i artykuły gastronomiczne od
-            ponad ćwierćwiecza. Nasze doświadczenie na rynku sprawia, że
-            jesteśmy pewni, iż sprostamy oczekiwaniom nawet najbardziej
-            wymagających klientów. Jako zaufana hurtownia opakowań i artykułów
-            gastronomicznych, zaopatrujemy różnorodne lokale, takie jak urokliwe
-            pizzerie, wykwintne restauracje, zapachem pieczywa nęcące piekarnie,
-            zaprzyjaźnione sklepy mięsne oraz dynamiczne przedsiębiorstwa
-            handlowo-usługowe.
-          </p>
+      <Container className="py-4">
+        {/* Sekcja kontaktowa z kartą */}
+        <Row className="justify-content-center mb-4" data-aos="fade-up">
+          <Col md={8}>
+            <Card className="shadow-lg border-0 rounded-4 contact-card">
+              <Card.Body>
+                <Row>
+                  <Col md={7} className="d-flex flex-column justify-content-center">
+                    <h2 className="mb-3 fw-bold text-primary">Dane firmy</h2>
+                    <div className="mb-2">
+                      <FiMapPin className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
+                      <span className="fw-semibold">Hurtownia Opakowań Henryk Klimowicz</span>
+                    </div>
+                    <div className="mb-2 ms-4 text-muted">
+                      15-546 Białystok, ul. Wielkopolska 2
+                    </div>
+                    <div className="mb-2 ms-4 text-muted">NIP: 542-010-69-66</div>
+                    <div className="mb-2">
+                      <BiTime className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
+                      <span className="fw-semibold">Godziny otwarcia:</span>
+                    </div>
+                    <div className="ms-4 text-muted">
+                      poniedziałek - piątek: 7:00 - 17:00 <br />
+                      sobota: 8:00 - 14:00 <br />
+                      niedziela: nieczynne
+                    </div>
+                    <div className="mb-2 mt-2">
+                      <BsFillTelephoneOutboundFill className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
+                      <span className="fw-semibold">Telefon:</span>
+                    </div>
+                    <div className="ms-4 text-muted">
+                      85-743-19-32 <br />
+                      85-743-10-55
+                    </div>
+                    <div className="mb-2 mt-2">
+                      <AiOutlineMail className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
+                      <span className="fw-semibold">Email:</span>
+                    </div>
+                    <div className="ms-4 text-muted">
+                      opakowania1@wp.pl <br />
+                      opakowania11@wp.pl
+                    </div>
+                  </Col>
+                  <Col md={5} className="d-flex align-items-center justify-content-center">
+                    <div className="rounded-4 overflow-hidden border border-primary shadow-sm" style={{ width: "100%", minHeight: "320px" }}>
+                      <iframe
+                        title="Mapa"
+                        width="100%"
+                        height="420"
+                        style={{ border: 0 }}
+                        src="https://maps.google.com/maps?q=Bia%C5%82ystok,%20Hurtownia%20Opakowa%C5%84%20Henryk%20Klimowicz&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        allowFullScreen=""
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                      ></iframe>
+                    </div>
+                  </Col>
+                </Row>
+              </Card.Body>
+            </Card>
+          </Col>
+        </Row>
 
-          <p>
-            Nieustannie poszerzamy naszą ofertę, aby zapewnić Ci szeroki wybór i
-            możliwości dostosowania się do Twoich indywidualnych potrzeb. Nasz
-            zespół z pasją pomaga klientom w znalezieniu idealnych rozwiązań
-            opakowaniowych, które podkreślają charakter Twojej marki i
-            zapewniają niezapomniane wrażenia dla Twoich klientów.
-          </p>
-
-          <p>
-            Zapraszamy Cię do zapoznania się z naszą różnorodną ofertą, w której
-            znajdziesz najwyższej jakości opakowania, artykuły spożywcze oraz
-            wszelkie niezbędne akcesoria gastronomiczne. Oferujemy szeroki wybór
-            produktów, których cechuje nie tylko solidność i funkcjonalność, ale
-            także estetyka, która wyróżni Twoje usługi na tle konkurencji.
-          </p>
-
-          <p>
-            Jeśli masz jakiekolwiek pytania lub potrzebujesz doradztwa, nasz
-            zespół z przyjemnością udzieli Ci wsparcia. Zachęcamy do
-            bezpośredniego kontaktu z naszą siedzibą, gdzie nasi specjaliści są
-            gotowi odpowiedzieć na Twoje pytania i znaleźć najlepsze rozwiązanie
-            dla Twojego biznesu.
-          </p>
-
-          {/* <p>
-            Razem tworzymy niesamowite doświadczenia dla Twoich klientów. Dołącz
-            do naszej rodziny klientów zadowolonych z naszych produktów i usług.
-            Jesteśmy przekonani, że nasza pasja, profesjonalizm i nieustanne
-            dążenie do doskonałości sprawią, że staniesz się jednym z naszych
-            wiernych partnerów biznesowych.
-          </p> */}
-
-          <p>
-            Witamy w naszym świecie opakowań i artykułów gastronomicznych.
-            Przygotuj się na niezapomnianą podróż do doskonałości!
-          </p>
-        </Alert>
-      </div>
-
-      <div className="row justify-content-center text-center recommended-row">
-        <h2>Polecane produkty</h2>
-        <Card style={{ width: "18rem", margin: "2%" }}>
-          <Button variant="image" style={{ padding: 0 }}>
-            <Card.Img
-              className="c_image"
-              variant="top"
-              src={pojemnik_nd}
-              alt="Pojemnik pod zgrzew"
+        {/* Karty reklamowe */}
+        <Row className="square-row justify-content-center mb-4 fade-in-up fade-in-delay-2">
+          <Col md={4} className="mb-3">
+            <AdvertismentCard
+              title="Darmowa dostawa"
+              description="Zamówione towary dowozimy za darmo"
+              user_icon={<FaTruck style={{ color: "#0275d8", fontSize: "32px" }} />}
             />
-          </Button>
-          <Card.Body>
-            <Card.Title>Pojemnik do zgrzewu</Card.Title>
-            <hr style={{ border: "1px solid #0275d8" }} />
-            <Card.Text>
-              <b>Długość:</b> 227 mm
-              <br />
-              <b>Szerokość:</b> 178 mm
-              <br />
-              <b>Wysokość:</b> 50 mm
-              <br />
-              <b>Materiał:</b> PP
-              <br />
-              <b>Liczba komór:</b> 1
-            </Card.Text>
-            {/* <Button variant="primary">Zobacz podobne</Button> */}
-          </Card.Body>
-        </Card>
-
-        <Card style={{ width: "18rem", margin: "2%" }}>
-          <Button variant="image">
-            <Card.Img
-              className="c_image"
-              variant="top"
-              src={kraft_1000}
-              alt="Kraft"
+          </Col>
+          <Col md={4} className="mb-3">
+            <AdvertismentCard
+              title="Ekologiczne opakowania"
+              description="W ofercie posiadamy produkty ekologiczne"
+              user_icon={<GiEcology style={{ color: "#0275d8", fontSize: "32px" }} />}
             />
-          </Button>
-          <Card.Body>
-            <Card.Title>Miseczka sałatkowa kraft</Card.Title>
-            <hr style={{ border: "1px solid #0275d8" }} />
-            <Card.Text>
-              <b>Pojemność:</b> 1000 ml
-              <br />
-              <b>Średnica górna:</b> ∅149
-              <br />
-              <b>Wysokość:</b> 78 mm
-              <br />
-              <b>Materiał:</b> papier + PE
-              <br />
-              <b>Kolor:</b> Brązowy
-            </Card.Text>
-            {/* <Button variant="primary">Zobacz podobne</Button> */}
-          </Card.Body>
-        </Card>
-
-        <Card style={{ width: "18rem", margin: "2%" }}>
-          <Button variant="image">
-            <Card.Img
-              className="c_image"
-              variant="top"
-              src={torba_2}
-              alt="Torba papierowa"
+          </Col>
+          <Col md={4} className="mb-3">
+            <AdvertismentCard
+              title="Wysoka jakość"
+              description="Sprzedajemy asortyment najwyższej jakości."
+              user_icon={<FaMedal style={{ color: "#0275d8", fontSize: "32px" }} />}
             />
-          </Button>
-          <Card.Body>
-            <Card.Title>Torba papierowa</Card.Title>
-            <hr style={{ border: "1px solid #0275d8" }} />
-            <Card.Text>
-              <b>Długość:</b> 180 mm
-              <br />
-              <b>Szerokość:</b> 80 mm
-              <br />
-              <b>Wysokość:</b> 225 mm
-              <br />
-              <b>Kolor:</b> Biały
-              <br />
-              <b>Pakowane po:</b> 25 sztuk
-            </Card.Text>
-            {/* <Button variant="primary">Zobacz podobne</Button> */}
-          </Card.Body>
-        </Card>
-      </div>
+          </Col>
+        </Row>
 
-      {/* <div className="row p-4">
-                <div className="col">
-                    <Alert variant="warning" className="text-center contact-info">
-                        <Alert.Heading>Nasza oferta</Alert.Heading>
-                        <hr />
-                        <p>
-                            Nasz asortyment składa się głównie z opakowań jednorazowych takich jak sztućce plastikowe, serwetki, kubeczki papierowe, czy opakowania obiadowe.
-                            Ponadto w ofercie posiadamy torby papierowe, pojemniki na sos, kartony do pizzy, opakowania na torty a także folie bąbelkową, tekturę falistą oraz wiele innych.
-                            Sprawdź naszą pełną ofertę klikając w przycisk poniżej.
-                        </p>
-                    </Alert>
-                </div>
 
-            </div> */}
-    </Container>
+        {/* O nas 
+        <Row className="about-us-row justify-content-center fade-in-up fade-in-delay-3">
+          <Col md={10}>
+            <Alert variant="light" className="text-center contact-info shadow-sm rounded-4 p-4">
+              <h1 className="fw-bold text-primary mb-3">Kilka słów o nas</h1>
+              <hr style={{ border: "1px solid #0275d8" }} />
+              <p>
+                Dostarczamy rozwiązania opakowaniowe i artykuły gastronomiczne od
+                ponad ćwierćwiecza. Nasze doświadczenie na rynku sprawia, że
+                jesteśmy pewni, iż sprostamy oczekiwaniom nawet najbardziej
+                wymagających klientów. Jako zaufana hurtownia opakowań i artykułów
+                gastronomicznych, zaopatrujemy różnorodne lokale, takie jak urokliwe
+                pizzerie, wykwintne restauracje, zapachem pieczywa nęcące piekarnie,
+                zaprzyjaźnione sklepy mięsne oraz dynamiczne przedsiębiorstwa
+                handlowo-usługowe.
+              </p>
+              <p>
+                Nieustannie poszerzamy naszą ofertę, aby zapewnić Ci szeroki wybór i
+                możliwości dostosowania się do Twoich indywidualnych potrzeb. Nasz
+                zespół z pasją pomaga klientom w znalezieniu idealnych rozwiązań
+                opakowaniowych, które podkreślają charakter Twojej marki i
+                zapewniają niezapomniane wrażenia dla Twoich klientów.
+              </p>
+              <p>
+                Zapraszamy Cię do zapoznania się z naszą różnorodną ofertą, w której
+                znajdziesz najwyższej jakości opakowania, artykuły spożywcze oraz
+                wszelkie niezbędne akcesoria gastronomiczne. Oferujemy szeroki wybór
+                produktów, których cechuje nie tylko solidność i funkcjonalność, ale
+                także estetyka, która wyróżni Twoje usługi na tle konkurencji.
+              </p>
+              <p>
+                Jeśli masz jakiekolwiek pytania lub potrzebujesz doradztwa, nasz
+                zespół z przyjemnością udzieli Ci wsparcia. Zachęcamy do
+                bezpośredniego kontaktu z naszą siedzibą, gdzie nasi specjaliści są
+                gotowi odpowiedzieć na Twoje pytania i znaleźć najlepsze rozwiązanie
+                dla Twojego biznesu.
+              </p>
+              <p>
+                Witamy w naszym świecie opakowań i artykułów gastronomicznych.
+                Przygotuj się na niezapomnianą podróż do doskonałości!
+              </p>
+            </Alert>
+          </Col>
+        </Row>
+          */}
+
+
+        {/* Nowoczesny slider na dole 
+
+        <Row className="mt-4 fade-in-up fade-in-delay-4">
+          <Col>
+            <Slides />
+          </Col>
+        </Row>
+          */}
+
+      </Container>
+
+    </>
+
   );
 }

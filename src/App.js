@@ -130,7 +130,7 @@ function App() {
               element={<WoreczkiCelofanowe />}
             />
 
-            <Route path="/" element={<Contact />} />
+            <Route path="/" element={<Start />} />
             {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}
             <Route
               path="*"

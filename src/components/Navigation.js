@@ -54,9 +54,19 @@ export default function Navigation() {
       variant="dark"
       expand="lg"
       className="shadow-sm py-2 fade-in-up fade-in-delay-0 navbar-blur"
-      style={{ fontSize: "1.1rem", letterSpacing: "0.5px" }}
+      style={{
+        fontSize: "1.1rem",
+        letterSpacing: "0.5px",
+        margin: 0,
+        padding: 0,
+        width: "100vw",
+        left: 0,
+        right: 0,
+        borderRadius: 0,
+        boxSizing: "border-box"
+      }}
     >
-      <Container fluid>
+      <Container fluid className="px-0" style={{ margin: 0, padding: 0 }}>
         <Navbar.Brand
           as={Link}
           to="/"
@@ -66,6 +76,7 @@ export default function Navigation() {
             letterSpacing: "1px",
             color: "#fff",
             textShadow: "1px 1px 4px #0275d8",
+            marginLeft: "25px" // <-- dodaj ten styl
           }}
         >
           Hurtownia Opakowań
@@ -111,6 +122,7 @@ export default function Navigation() {
                   display: "flex",
                   alignItems: "center",
                   gap: "8px",
+                  marginLeft: "-200px" // <-- dodaj ten styl
                 }}
               >
                 Znajdź produkt <AiOutlineSearch style={{ fontSize: "23px" }} />
