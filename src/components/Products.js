@@ -225,7 +225,7 @@ const sortedProducts = productsList.sort((a, b) =>
 
 export default function Products() {
   return (
-    <div className="col container_column">
+    <div className="col container_column fade-in-up fade-in-delay-1">
       <Helmet>
         <title>Produkty - Hurtownia Opakowań Henryk Klimowicz</title>
         <meta

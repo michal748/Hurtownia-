@@ -25,7 +25,7 @@ export default function TorebkiPapierowe() {
 
   const map_products = (products_to_map) => {
     return products_to_map.map((product) => (
-      <Card key={product.id} style={{ width: "18rem", margin: 20 }}>
+      <Card key={product.id} className="fade-in-up fade-in-delay-1" style={{ width: "18rem", margin: 20 }}>
         <Button
           variant="image"
           onClick={(e) => handleShow(product.image)}

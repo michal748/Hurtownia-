@@ -14,7 +14,7 @@ import nomapack_pdf from "../catalogs/nomapack.pdf";
 
 export default function Katalog() {
   return (
-    <div className="col container_column">
+    <div className="col container_column fade-in-up fade-in-delay-1">
       <Helmet>
         <title>Katalogi produktów - Hurtownia Opakowań Henryk Klimowicz</title>
         <meta

@@ -51,7 +51,7 @@
 }
 
 a.subnav_link:link {
-  color: #0275d8;
+  color: #00050a;
   text-decoration: none;
 }
 
@@ -447,4 +447,41 @@ a.subnav_link:active {
 .navbar .dropdown-menu,
 .navbar .show>.dropdown-menu {
   z-index: 3000 !important;
+}
+
+.container_column,
+.row,
+.container-fluid {
+  overflow: visible !important;
+  position: static !important;
+}
+
+
+
+.dropdown-menu {
+  z-index: 9999 !important;
+}
+
+
+.container_column,
+.row,
+.container-fluid {
+  overflow: visible !important;
+  position: static !important;
+}
+
+body,
+html {
+  overflow: visible !important;
+}
+
+iframe:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+
+.map-iframe:focus {
+  outline: none !important;
+  box-shadow: none !important;
 }
