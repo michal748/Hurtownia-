@@ -43,11 +43,11 @@ export default function TorbyPapieroweUcho() {
           <Card.Title>{product.name}</Card.Title>
           <hr />
           <Card.Text>
-            <b>Długość:</b> {product.length} mm
+            <b>Długość:</b> {product.length}
             <br />
-            <b>Szerokość:</b> {product.width} mm
+            <b>Szerokość:</b> {product.width}
             <br />
-            <b>Wysokość:</b> {product.height} mm
+            <b>Wysokość:</b> {product.height}
             <br />
             <b>Kolor:</b> {product.color}
             <br />

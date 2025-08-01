@@ -439,3 +439,12 @@ a.subnav_link:active {
   display: flex;
   align-items: center;
 }
+
+
+.navbar-blur,
+.navbar,
+.dropdown,
+.navbar .dropdown-menu,
+.navbar .show>.dropdown-menu {
+  z-index: 3000 !important;
+}

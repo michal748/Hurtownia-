@@ -84,9 +84,6 @@ export default function Navigation() {
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="me-auto align-items-center">
-            <Nav.Link as={Link} to="/start">
-              Start
-            </Nav.Link>
             <NavDropdown
               title="Produkty"
               id="basic-nav-dropdown"
@@ -106,7 +103,7 @@ export default function Navigation() {
             <Nav.Link as={Link} to="/katalog">
               Katalogi
             </Nav.Link>
-            <Nav.Link as={Link} to="/kontakt">
+            <Nav.Link as={Link} to="/start#kontakt">
               Kontakt
             </Nav.Link>
           </Nav>

@@ -128,7 +128,7 @@ export default function Szukaj() {
   };
 
   return (
-    <div className="col container_column">
+    <div className="container_column">
       <Helmet>
         <title>Miseczki na zupę - Hurtownia Opakowań Henryk Klimowicz</title>
         <meta name="description" content="Miseczki i pojemniki na zupę." />
@@ -137,7 +137,7 @@ export default function Szukaj() {
 
       {/* <div className="row mt-3 product-header-col"> */}
 
-      <div className="row justify-content-center">
+      <div className="row justify-content-center fade-in-up fade-in-delay-1">
         <Form.Control
           className="xxx"
           type="search"

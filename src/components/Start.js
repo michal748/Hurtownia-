@@ -1,17 +1,6 @@
-import Slides from "./Slides";
-import Container from "react-bootstrap/Container";
-import { Button } from "react-bootstrap";
-import Alert from "react-bootstrap/Alert";
-import { Link, Navigate, Redirect } from "react-router-dom";
 import { FaTruck, FaMedal } from "react-icons/fa";
 import { GiEcology } from "react-icons/gi";
-import { Helmet } from "react-helmet";
 import AdvertismentCard from "./AdvertismentCard.js";
-import pojemnik_nd from "../images/pojemniki_do_zgrzewu/pn.jpg";
-import SingleProduct from "./SingleProduct.js";
-import Nav from "react-bootstrap/Nav";
-import Card from "react-bootstrap/Card";
-import kraft_1000 from "../images/pojemniki_kraft/kraft_1000.jpg";
 import torba_2 from "../images/torby_papierowe/tp.png";
 import stretch from "../images/opakowania_przemyslowe/folia_stretch_bezbarwna.jpg";
 import pizza from "../images/pizza/pizza.jpg";
@@ -24,27 +13,41 @@ import { FiMapPin } from "react-icons/fi";
 import { BsFillTelephoneOutboundFill } from "react-icons/bs";
 import { BiTime } from "react-icons/bi";
 import { AiOutlineMail } from "react-icons/ai";
-import "../css/contact_style.css"; // Upewnij się, że masz nowoczesne style!
+import "../css/contact_style.css";
 import "../index.css";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
 
 
 export default function Start() {
 
+  const location = useLocation();
+
+  // do animacji!!!
   useEffect(() => {
     AOS.init({
       duration: 900, // czas trwania animacji w ms
       once: true,    // animacja tylko raz
     });
   }, []);
+
+  // do przewijania do sekcji kontakt
+  useEffect(() => {
+    if (location.hash === "#kontakt") {
+      const kontaktSection = document.getElementById("kontakt");
+      if (kontaktSection) {
+        kontaktSection.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  }, [location]);
   return (
     <>
-      <div
+      <div //zdjęcie w tle hurtowni
         className="about-hero-section fade-in-up"
         style={{
           backgroundImage: `url(${hurtowniaImg})`,
@@ -64,7 +67,7 @@ export default function Start() {
           <div className="about-hero-location mt-2">BIAŁYSTOK</div>
         </div>
       </div>
-
+      {/* sekcja Kilka słów o nas */}
       <div className="about-overlap-section" data-aos="fade-up">
         <div className="row align-items-center g-5">
           {/* Tekst po lewej */}
@@ -101,7 +104,7 @@ export default function Start() {
           </div>
         </div>
       </div>
-
+      {/* Dbamy o naturę */}
       <div className="we love nature" data-aos="fade-up">
         <div className="row align-items-center g-5">
           {/* Zdjęcia po lewej */}
@@ -135,67 +138,68 @@ export default function Start() {
           </div>
         </div>
       </div>
-
-      <Container className="py-4">
-        {/* Sekcja kontaktowa z kartą */}
+      {/* Sekcja kontaktowa*/}
+      <div id="kontakt" className="py-4">
         <Row className="justify-content-center mb-4" data-aos="fade-up">
           <Col md={8}>
-            <Card className="shadow-lg border-0 rounded-4 contact-card">
-              <Card.Body>
-                <Row>
-                  <Col md={7} className="d-flex flex-column justify-content-center">
-                    <h2 className="mb-3 fw-bold text-primary">Dane firmy</h2>
-                    <div className="mb-2">
-                      <FiMapPin className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
-                      <span className="fw-semibold">Hurtownia Opakowań Henryk Klimowicz</span>
-                    </div>
-                    <div className="mb-2 ms-4 text-muted">
-                      15-546 Białystok, ul. Wielkopolska 2
-                    </div>
-                    <div className="mb-2 ms-4 text-muted">NIP: 542-010-69-66</div>
-                    <div className="mb-2">
-                      <BiTime className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
-                      <span className="fw-semibold">Godziny otwarcia:</span>
-                    </div>
-                    <div className="ms-4 text-muted">
-                      poniedziałek - piątek: 7:00 - 17:00 <br />
-                      sobota: 8:00 - 14:00 <br />
-                      niedziela: nieczynne
-                    </div>
-                    <div className="mb-2 mt-2">
-                      <BsFillTelephoneOutboundFill className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
-                      <span className="fw-semibold">Telefon:</span>
-                    </div>
-                    <div className="ms-4 text-muted">
-                      85-743-19-32 <br />
-                      85-743-10-55
-                    </div>
-                    <div className="mb-2 mt-2">
-                      <AiOutlineMail className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
-                      <span className="fw-semibold">Email:</span>
-                    </div>
-                    <div className="ms-4 text-muted">
-                      opakowania1@wp.pl <br />
-                      opakowania11@wp.pl
-                    </div>
-                  </Col>
-                  <Col md={5} className="d-flex align-items-center justify-content-center">
-                    <div className="rounded-4 overflow-hidden border border-primary shadow-sm" style={{ width: "100%", minHeight: "320px" }}>
-                      <iframe
-                        title="Mapa"
-                        width="100%"
-                        height="420"
-                        style={{ border: 0 }}
-                        src="https://maps.google.com/maps?q=Bia%C5%82ystok,%20Hurtownia%20Opakowa%C5%84%20Henryk%20Klimowicz&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                        allowFullScreen=""
-                        loading="lazy"
-                        referrerPolicy="no-referrer-when-downgrade"
-                      ></iframe>
-                    </div>
-                  </Col>
-                </Row>
-              </Card.Body>
-            </Card>
+            <div className="shadow-lg border-0 rounded-4 contact-card">
+              <div className="card-body"></div>
+              <Row>
+                <Col md={7} className="d-flex flex-column justify-content-center">
+                  <h2 className="mb-3 fw-bold text-primary">Dane firmy</h2>
+                  <div className="mb-2">
+                    <FiMapPin className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
+                    <span className="fw-semibold">Hurtownia Opakowań Henryk Klimowicz</span>
+                  </div>
+                  <div className="mb-2 ms-4 text-muted">
+                    15-546 Białystok, ul. Wielkopolska 2
+                  </div>
+                  <div className="mb-2 ms-4 text-muted">NIP: 542-010-69-66</div>
+                  <div className="mb-2">
+                    <BiTime className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
+                    <span className="fw-semibold">Godziny otwarcia:</span>
+                  </div>
+                  <div className="ms-4 text-muted">
+                    poniedziałek - piątek: 7:00 - 17:00 <br />
+                    sobota: 8:00 - 14:00 <br />
+                    niedziela: nieczynne
+                  </div>
+                  <div className="mb-2 mt-2">
+                    <BsFillTelephoneOutboundFill className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
+                    <span className="fw-semibold">Telefon:</span>
+                  </div>
+                  <div className="ms-4 text-muted">
+                    <a href="tel:857431932" className="text-muted text-decoration-underline">85-743-19-32</a> <br />
+                    <a href="tel:857431055" className="text-muted text-decoration-underline">85-743-10-55</a> <br />
+                    <a href="tel:668501013" className="text-muted text-decoration-underline">668-501-013</a>
+
+                  </div>
+                  <div className="mb-2 mt-2">
+                    <AiOutlineMail className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
+                    <span className="fw-semibold">Email:</span>
+                  </div>
+                  <div className="ms-4 text-muted">
+                    <a href="mailto:opakowania1@wp.pl" className="text-muted text-decoration-underline">opakowania1@wp.pl</a> <br />
+                    <a href="mailto:opakowania11@wp.pl" className="text-muted text-decoration-underline">opakowania11@wp.pl</a>
+
+                  </div>
+                </Col>
+                <Col md={5} className="d-flex align-items-center justify-content-center">
+                  <div className="rounded-4 overflow-hidden border border-primary shadow-sm" style={{ width: "100%", minHeight: "320px" }}>
+                    <iframe
+                      title="Mapa"
+                      width="100%"
+                      height="420"
+                      style={{ border: 0 }}
+                      src="https://maps.google.com/maps?q=Bia%C5%82ystok,%20Hurtownia%20Opakowa%C5%84%20Henryk%20Klimowicz&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                      allowFullScreen=""
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                    ></iframe>
+                  </div>
+                </Col>
+              </Row>
+            </div>
           </Col>
         </Row>
 
@@ -281,8 +285,7 @@ export default function Start() {
         </Row>
           */}
 
-      </Container>
-
+      </div>
     </>
 
   );

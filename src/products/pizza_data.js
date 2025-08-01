@@ -1,5 +1,8 @@
 import pizza from "../images/pizza/pizza.jpg";
 import pizza_nadruk from "../images/pizza/pizza_nadruk.jpg";
+import karton_nadruk_z_neta from "../images/pizza/karton_nadruk_z_neta.jpg";
+import karton_nadruk_z_neta2 from "../images/pizza/karton_nadruk_z_neta2.jpg";
+import karton_nadruk_z_neta3 from "../images/pizza/karton_nadruk_z_neta3.jpg";
 
 
 
@@ -124,6 +127,39 @@ const products = [
     amount: 50,
     type: "karton",
     image: pizza_nadruk,
+  },
+  {
+    id: 13,
+    name: "Przykładowy nadruk",
+    length: "Dowolna",
+    width: "Dowolna",
+    height: "Dowolna",
+    color: "Dowolny",
+    amount: 50,
+    type: "karton",
+    image: karton_nadruk_z_neta,
+  },
+  {
+    id: 14,
+    name: "Przykładowy nadruk",
+    length: "Dowolna",
+    width: "Dowolna",
+    height: "Dowolna",
+    color: "Dowolny",
+    amount: 50,
+    type: "karton",
+    image: karton_nadruk_z_neta2,
+  },
+  {
+    id: 15,
+    name: "Przykładowy nadruk",
+    length: "Dowolna",
+    width: "Dowolna",
+    height: "Dowolna",
+    color: "Dowolny",
+    amount: 50,
+    type: "karton",
+    image: karton_nadruk_z_neta3,
   },
 ];
 
