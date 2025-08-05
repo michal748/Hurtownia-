@@ -48,6 +48,7 @@ import KartonyKlapowe from "./components/KartonyKlapowe.js";
 import OpakowaniaNaZywnosc from "./components/OpakowaniaNaZywnosc.js";
 import Shake from "./components/Shake.js";
 import WoreczkiCelofanowe from "./components/WoreczkiCelofanowe.js";
+import EkologiczneProdukty from './components/EkologiczneProdukty.js';
 
 function App() {
   return (
@@ -129,6 +130,7 @@ function App() {
               path="/woreczki-celofanowe"
               element={<WoreczkiCelofanowe />}
             />
+            <Route path="/ekologiczne-produkty" element={<EkologiczneProdukty />} />
 
             <Route path="/" element={<Start />} />
             {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}

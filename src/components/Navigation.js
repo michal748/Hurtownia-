@@ -94,6 +94,10 @@ export default function Navigation() {
                 Wszystkie
               </NavDropdown.Item>
               <NavDropdown.Divider />
+              <NavDropdown.Item as={Link} to="/ekologiczne-produkty">
+                Ekologiczne produkty
+              </NavDropdown.Item>
+              <NavDropdown.Divider />
               {sortedCategories.map(({ name, to }) => (
                 <NavDropdown.Item key={to} as={Link} to={to}>
                   {name}
@@ -105,6 +109,9 @@ export default function Navigation() {
             </Nav.Link>
             <Nav.Link as={Link} to="/start#kontakt">
               Kontakt
+            </Nav.Link>
+            <Nav.Link as={Link} to="/ekologiczne-produkty">
+              Ekologiczne produkty
             </Nav.Link>
           </Nav>
           <Nav className="align-items-center">

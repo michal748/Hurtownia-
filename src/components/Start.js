@@ -58,7 +58,6 @@ export default function Start() {
           borderRadius: "0",
           position: "relative",
           zIndex: 1
-
         }}
       >
         <div className="about-hero-overlay d-flex flex-column justify-content-center align-items-center fade-in-up" style={{ height: "100%" }}>
@@ -99,47 +98,78 @@ export default function Start() {
             </div>
           </div>
           {/* Zdjęcia po prawej */}
-          <div className="col-12 col-lg-5 d-flex justify-content-center">
+          <div className="col-12 col-lg-5 d-flex flex-column justify-content-center align-items-center">
             <div className="about-photos-grid">
               {/* Zdjęcia w siatce */}
               <img src={pizza} alt="Pizza" />
               <img src={stretch} alt="Folia stretch" />
               <img src={torba_2} alt="Torba papierowa" />
             </div>
+
+            {/* Przycisk pod zdjęciami */}
+            <button
+              className="btn btn-primary btn-lg mt-4"
+              style={{
+                backgroundColor: "#f7b500",
+                borderColor: "#f7b500",
+                fontWeight: "600",
+                letterSpacing: "1px",
+                borderRadius: "25px",
+                boxShadow: "0 4px 15px rgba(247, 181, 0, 0.3)",
+                padding: "12px 30px"
+              }}
+              onClick={() => window.location.href = '/produkty'}
+            >
+              📦 Przejdź do produktów
+            </button>
           </div>
         </div>
       </div>
       {/* Dbamy o naturę */}
-      <div className="we love nature" data-aos="fade-up">
-        <div className="row align-items-center g-5">
-          {/* Zdjęcia po lewej */}
-          <div className="col-12 col-lg-5 d-flex justify-content-center">
-            <div className="about-photos-grid fade-in-up">
-              <img src={chinet_menubox} alt="Chinet Menu Box" />
-              <img src={kubek_papierowy_kraft_100ml} alt="Folia stretch" />
-              <img src={slomki_papierowe} alt="Torba papierowa" />
-
-            </div>
+      {/* Zdjęcia po lewej */}
+      <div className="col-12 col-lg-5 d-flex justify-content-center">
+        <div className="about-photos-grid fade-in-up">
+          <img src={chinet_menubox} alt="Chinet Menu Box" />
+          <img src={kubek_papierowy_kraft_100ml} alt="Folia stretch" />
+          <img src={slomki_papierowe} alt="Torba papierowa" />
+        </div>
+      </div>
+      {/* Tekst po prawej */}
+      <div className="col-12 col-lg-7">
+        <div className="p-4 rounded-4 shadow about-desc-bg text-lg-start">
+          <div className="d-flex align-items-center mb-3">
+            <FaLeaf style={{ color: "#3cb371", fontSize: "2.2rem", marginRight: "0.7rem" }} />
+            <span style={{ color: "#3cb371", fontWeight: 700, letterSpacing: "1px", fontSize: "2.2rem", textTransform: "uppercase" }}>
+              Dbamy o naturę
+            </span>
           </div>
-          {/* Tekst po prawej */}
-          <div className="col-12 col-lg-7">
-            <div className="p-4 rounded-4 shadow about-desc-bg text-lg-start">
-              <div className="d-flex align-items-center mb-3">
-                <FaLeaf style={{ color: "#3cb371", fontSize: "2.2rem", marginRight: "0.7rem" }} />
-                <span style={{ color: "#3cb371", fontWeight: 700, letterSpacing: "1px", fontSize: "2.2rem", textTransform: "uppercase" }}>
-                  Dbamy o naturę
-                </span>
-              </div>
-              <p>
-                🌱 <span className="text-primary fw-semibold">Ekologia to nasza codzienność!</span> W naszej hurtowni znajdziesz szeroki wybór opakowań z pulpy roślinnej, które są w pełni biodegradowalne i bezpieczne dla środowiska.
-              </p>
-              <p>
-                🥤 Oferujemy papierowe słomki, ekologiczne kubki, torby papierowe oraz wiele innych produktów, które pomagają ograniczyć ilość plastiku w codziennym użytkowaniu.
-              </p>
-              <p>
-                ♻️ <span className="fw-semibold">Wybierając nasze rozwiązania, wspierasz ochronę planety i nowoczesne, przyjazne środowisku technologie.</span> Razem możemy zadbać o czystsze jutro!
-              </p>
-            </div>
+          <p>
+            🌱 <span className="text-primary fw-semibold">Ekologia to nasza codzienność!</span> W naszej hurtowni znajdziesz szeroki wybór opakowań z pulpy roślinnej, które są w pełni biodegradowalne i bezpieczne dla środowiska.
+          </p>
+          <p>
+            🥤 Oferujemy papierowe słomki, ekologiczne kubki, torby papierowe oraz wiele innych produktów, które pomagają ograniczyć ilość plastiku w codziennym użytkowaniu.
+          </p>
+          <p>
+            ♻️ <span className="fw-semibold">Wybierając nasze rozwiązania, wspierasz ochronę planety i nowoczesne, przyjazne środowisku technologie.</span> Razem możemy zadbać o czystsze jutro!
+          </p>
+
+          {/* Przycisk pod tekstem */}
+          <div className="mt-4">
+            <button
+              className="btn btn-primary btn-lg"
+              style={{
+                backgroundColor: "#3cb371",
+                borderColor: "#3cb371",
+                fontWeight: "600",
+                letterSpacing: "1px",
+                borderRadius: "25px",
+                boxShadow: "0 4px 15px rgba(60, 179, 113, 0.3)",
+                padding: "12px 30px"
+              }}
+              onClick={() => window.location.href = '/ekologiczne-produkty'}
+            >
+              🌿 Poznaj ekologiczne produkty
+            </button>
           </div>
         </div>
       </div>

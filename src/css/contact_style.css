@@ -476,7 +476,15 @@ html {
   overflow: visible !important;
 }
 
-body,
-html {
+/* Zamień na: */
+body {
   overflow-x: hidden !important;
+  /* Ukrywa poziomy scroll */
+  overflow-y: auto;
+  /* Pozwala na pionowy scroll */
+}
+
+html {
+  overflow-x: hidden;
+  overflow-y: auto;
 }
