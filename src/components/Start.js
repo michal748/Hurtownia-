@@ -1,4 +1,4 @@
-import { FaTruck, FaMedal } from "react-icons/fa";
+import { FaTruck, FaMedal, FaBuilding } from "react-icons/fa";
 import { GiEcology } from "react-icons/gi";
 import AdvertismentCard from "./AdvertismentCard.js";
 import torba_2 from "../images/torby_papierowe/tp.png";
@@ -76,7 +76,12 @@ export default function Start() {
               <div className="text-uppercase mb-2" style={{ color: "#f7b500", fontWeight: 600, letterSpacing: "1px", fontSize: "1rem" }}>
                 CO CZYNI NAS WYJĄTKOWYMI
               </div>
-              <h1 className="mb-3 text-dark fw-bold" style={{ letterSpacing: "1px", fontSize: "2.5rem" }}>Kilka słów o nas</h1>
+              <div className="d-flex align-items-center mb-3">
+                <FaBuilding style={{ color: "#111111ff", fontSize: "2.2rem", marginRight: "0.7rem" }} />
+                <span style={{ color: "#161615ff", fontWeight: 700, letterSpacing: "1px", fontSize: "2.2rem", textTransform: "uppercase" }}>
+                  Kilka słów o nas
+                </span>
+              </div>
               <p>
                 Jesteśmy hurtownią opakowań z ponad 25-letnim doświadczeniem. Specjalizujemy się w sprzedaży artykułów gastronomicznych i opakowaniowych dla pizzerii, restauracji, piekarni, sklepów mięsnych oraz większych przedsiębiorstw handlowo-usługowych.
               </p>

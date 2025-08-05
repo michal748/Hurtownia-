@@ -317,7 +317,8 @@ a.subnav_link:active {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.55);
+  filter: brightness(0.3);
+  /* Przyciemnia zdjęcie do 70% jasności */
   position: absolute;
   top: 0;
   left: 0;
@@ -328,7 +329,7 @@ a.subnav_link:active {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.6);
   z-index: 2;
 }
 
@@ -475,13 +476,7 @@ html {
   overflow: visible !important;
 }
 
-iframe:focus {
-  outline: none !important;
-  box-shadow: none !important;
-}
-
-
-.map-iframe:focus {
-  outline: none !important;
-  box-shadow: none !important;
+body,
+html {
+  overflow-x: hidden !important;
 }
