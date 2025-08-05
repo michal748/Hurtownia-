@@ -20,13 +20,15 @@ import Col from "react-bootstrap/Col";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 
 
 
 export default function Start() {
 
   const location = useLocation();
+  const navigate = useNavigate();
+
 
   // do animacji!!!
   useEffect(() => {
@@ -118,7 +120,7 @@ export default function Start() {
                 boxShadow: "0 4px 15px rgba(247, 181, 0, 0.3)",
                 padding: "12px 30px"
               }}
-              onClick={() => window.location.href = '/produkty'}
+              onClick={() => navigate('/produkty')}
             >
               📦 Przejdź do produktów
             </button>
@@ -166,7 +168,7 @@ export default function Start() {
                 boxShadow: "0 4px 15px rgba(60, 179, 113, 0.3)",
                 padding: "12px 30px"
               }}
-              onClick={() => window.location.href = "/ekologiczne-produkty"}
+              onClick={() => navigate("/ekologiczne-produkty")}
             >
               🌿 Poznaj ekologiczne produkty
             </button>
