@@ -110,9 +110,6 @@ export default function Navigation() {
             <Nav.Link as={Link} to="/start#kontakt">
               Kontakt
             </Nav.Link>
-            <Nav.Link as={Link} to="/ekologiczne-produkty">
-              Ekologiczne produkty
-            </Nav.Link>
           </Nav>
           <Nav className="align-items-center">
             <Nav.Link as={Link} to="/szukaj" className="ms-2">
