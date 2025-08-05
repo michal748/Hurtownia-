@@ -166,7 +166,7 @@ export default function Start() {
                 boxShadow: "0 4px 15px rgba(60, 179, 113, 0.3)",
                 padding: "12px 30px"
               }}
-              onClick={() => window.location.href = '/ekologiczne-produkty'}
+              onClick={() => window.location.href = "/ekologiczne-produkty"}
             >
               🌿 Poznaj ekologiczne produkty
             </button>
