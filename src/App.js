@@ -7,6 +7,8 @@ import TorbyPapieroweUcho from "./components/TorbyPapieroweUcho.js";
 import TorebkiPapierowe from "./components/TorebkiPapierowe";
 import TorebkiKrzyzowe from "./components/TorebkiKrzyzowe";
 import Products from "./components/Products.js";
+import EkologiczneProduktyMiseczkiNaZupe from './components/EkologiczneProduktyMiseczkiNaZupe.js';
+
 import {
   BrowserRouter as Router,
   Routes,
@@ -49,7 +51,7 @@ import OpakowaniaNaZywnosc from "./components/OpakowaniaNaZywnosc.js";
 import Shake from "./components/Shake.js";
 import WoreczkiCelofanowe from "./components/WoreczkiCelofanowe.js";
 import EkologiczneProdukty from './components/EkologiczneProdukty.js';
-
+import EkologiczneProduktyPojemnikiKraft from './components/EkologiczneProduktyPojemnikiKraft.js';
 function App() {
   return (
     <Router>
@@ -131,6 +133,11 @@ function App() {
               element={<WoreczkiCelofanowe />}
             />
             <Route path="/ekologiczne-produkty" element={<EkologiczneProdukty />} />
+
+            <Route path="/ekologiczne-produkty-pojemniki-kraft" element={<EkologiczneProduktyPojemnikiKraft />} />
+
+            <Route path="/ekologiczne-produkty-miseczki-na-zupe" element={<EkologiczneProduktyMiseczkiNaZupe />} />
+
 
             <Route path="/" element={<Start />} />
             {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}

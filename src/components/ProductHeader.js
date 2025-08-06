@@ -6,11 +6,11 @@ import Nav from "react-bootstrap/Nav";
 
 import contact_style from "../css/contact_style.css";
 
-export default function ProductHeader({ product_name }) {
+export default function ProductHeader({ product_name, back_path = "/produkty" }) {
   return (
     <div className="row mt-3 product-header-col ">
       <div className="col-auto my-array-col ">
-        <Link to={"/produkty"}>
+        <Link to={back_path}>
           <BsFillArrowLeftCircleFill
             style={{ color: "#0275d8", fontSize: "1.9rem" }}
           />

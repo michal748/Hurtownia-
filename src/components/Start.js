@@ -120,7 +120,10 @@ export default function Start() {
                 boxShadow: "0 4px 15px rgba(247, 181, 0, 0.3)",
                 padding: "12px 30px"
               }}
-              onClick={() => navigate('/produkty')}
+              onClick={() => {
+                navigate('/produkty');
+                window.scrollTo(0, 0);
+              }}
             >
               📦 Przejdź do produktów
             </button>
