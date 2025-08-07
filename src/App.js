@@ -8,6 +8,9 @@ import TorebkiPapierowe from "./components/TorebkiPapierowe";
 import TorebkiKrzyzowe from "./components/TorebkiKrzyzowe";
 import Products from "./components/Products.js";
 import EkologiczneProduktyMiseczkiNaZupe from './components/EkologiczneProduktyMiseczkiNaZupe.js';
+import EkologiczneProduktyKubki from "./components/EkologiczneProduktyKubki.js";
+import EkologiczneProduktyTorbaPapierowa from "./components/EkologiczneProduktyTorbaPapierowa.js";
+import EkologiczneProduktySztućce from "./components/EkologiczneProduktySztućce.js";
 
 import {
   BrowserRouter as Router,
@@ -138,7 +141,12 @@ function App() {
 
             <Route path="/ekologiczne-produkty-miseczki-na-zupe" element={<EkologiczneProduktyMiseczkiNaZupe />} />
 
+            <Route path="/ekologiczne-produkty-kubki" element={<EkologiczneProduktyKubki />} />
 
+            <Route path="/ekologiczne-produkty-torba-papierowa" element={<EkologiczneProduktyTorbaPapierowa />} />
+
+            <Route path="/ekologiczne-produkty-sztucce" element={<EkologiczneProduktySztućce />} />
+            {/* <Route path="/ekologiczne-produkty-kubki" element={<EkologiczneProduktyKubki />} /> */}
             <Route path="/" element={<Start />} />
             {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}
             <Route

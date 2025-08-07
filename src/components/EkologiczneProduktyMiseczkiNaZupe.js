@@ -10,9 +10,9 @@ import Accordion from "react-bootstrap/Accordion";
 import ProductHeader from "./ProductHeader.js";
 import { Helmet } from "react-helmet";
 
-import { products } from "../products/miseczki_na_zupe_data.js";
+import { products } from "../products/ekologiczne_produkty_misieczki_na_zupe_data.js";
 
-export default function MiseczkiNaZupe() {
+export default function EkologiczneProduktyMiseczkiNaZupe() {
     const [show, setShow] = useState(false);
     const [image_to_display, set_image_to_display] = useState();
     const handleShow = (image_to_set) => {
