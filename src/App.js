@@ -55,6 +55,7 @@ import Shake from "./components/Shake.js";
 import WoreczkiCelofanowe from "./components/WoreczkiCelofanowe.js";
 import EkologiczneProdukty from './components/EkologiczneProdukty.js';
 import EkologiczneProduktyPojemnikiKraft from './components/EkologiczneProduktyPojemnikiKraft.js';
+import Sztucce from "./components/Sztucce.js";
 function App() {
   return (
     <Router>
@@ -146,6 +147,8 @@ function App() {
             <Route path="/ekologiczne-produkty-torba-papierowa" element={<EkologiczneProduktyTorbaPapierowa />} />
 
             <Route path="/ekologiczne-produkty-sztucce" element={<EkologiczneProduktySztućce />} />
+
+            <Route path="/sztucce" element={<Sztucce />} />
             {/* <Route path="/ekologiczne-produkty-kubki" element={<EkologiczneProduktyKubki />} /> */}
             <Route path="/" element={<Start />} />
             {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}

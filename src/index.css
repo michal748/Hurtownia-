@@ -27,8 +27,3 @@ body,
   right: 0 !important;
   box-sizing: border-box;
 }
-
-html,
-body {
-  overflow-x: hidden;
-}

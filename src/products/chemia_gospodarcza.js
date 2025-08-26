@@ -26,6 +26,7 @@ import forlux_odkamieniacz from "../images/chemia_gospodarcza/forlux_odkamieniac
 import forlux_naczynia from "../images/chemia_gospodarcza/forlux_naczynia.jpg";
 import forlux_nablyszczacz from "../images/chemia_gospodarcza/forlux_nablyszczacz.jpg";
 import tabletki_solne from "../images/chemia_gospodarcza/tabletki_solne.jpg";
+import domestos_1l from "../images/chemia_gospodarcza/domestos_1l.jpg";
 
 const products = [
   {
@@ -128,72 +129,78 @@ const products = [
   },
   {
     id: 16,
+    name: "Płyn do WC Domestos 1L",
+    image: domestos_1l,
+    type: "toaleta",
+  },
+  {
+    id: 17,
     name: "Płyn do WC Tytan",
     image: tytanwc,
     type: "toaleta",
   },
   {
-    id: 17,
+    id: 18,
     name: "Płyn do WC Palemka",
     image: palemka,
     type: "toaleta",
   },
   {
-    id: 18,
+    id: 19,
     name: "Płyn do WC Pikasat 1L",
     image: pikasat,
     type: "toaleta",
   },
   {
-    id: 19,
+    id: 20,
     name: "Płyn do przypaleń Grillpol 1L",
     image: grillpol,
     type: "przypalenia",
   },
   {
-    id: 20,
+    id: 21,
     name: "Płyn do przypaleń Dix spray",
     image: dix_przypalenia,
     type: "przypalenia",
   },
   {
-    id: 21,
+    id: 22,
     name: "Płyn do przypaleń Tytan spray",
     image: tytan_przypalenia,
     type: "przypalenia",
   },
   {
-    id: 22,
+    id: 23,
     name: "Odtłuszczacz Meglio 5L",
     image: meglio5l,
     type: "tluszcz",
   },
   {
-    id: 23,
+    id: 24,
     name: "Odtłuszczacz Sin-lux spray",
     image: sinlux,
     type: "tluszcz",
   },
   {
-    id: 24,
+    id: 25,
     name: "Forlux usuwanie osadów mineralnych",
     image: forlux_odkamieniacz,
     type: "profesjonalna",
   },
   {
-    id: 25,
+    id: 26,
     name: "Forlux maszynowe mycie naczyń",
     image: forlux_naczynia,
     type: "profesjonalna",
   },
   {
-    id: 26,
+    id: 27,
     name: "Forlux nabłyszczanie naczyń w zmywarkach",
     image: forlux_nablyszczacz,
     type: "profesjonalna",
   },
   {
-    id: 27,
+    id: 28,
     name: "Tabletki solne 25kg - do uzdatniania wody",
     image: tabletki_solne,
     type: "profesjonalna",

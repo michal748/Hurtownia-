@@ -42,6 +42,7 @@ export default function Navigation() {
     { name: "Torebki papierowe", to: "/torebki-papierowe" },
     { name: "Wiaderka", to: "/wiaderka" },
     { name: "Woreczki celofanowe", to: "/woreczki-celofanowe" },
+    { name: "Sztućce", to: "/sztucce" },
   ];
 
   const sortedCategories = categories.sort((a, b) =>

@@ -1,3 +1,19 @@
+/* BLOKADA POZIOMEGO SCROLLA */
+* {
+  box-sizing: border-box;
+}
+
+/* BLOKADA POZIOMEGO SCROLLA NA CAŁEJ STRONIE */
+html,
+body {
+  width: 100vw;
+  max-width: 100vw;
+  overflow-x: hidden;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+}
+
 .img {
   border-radius: 10px;
   background: #fff;
@@ -24,17 +40,6 @@
 
 .contact-info {
   font-size: 20px;
-}
-
-@media screen and (max-width:500px) {
-  .contact-info {
-    font-size: calc(.5rem + .5rem);
-  }
-
-  .google-map-col {
-    padding-top: 5%;
-    padding-bottom: 5%;
-  }
 }
 
 .contact-padding-top {
@@ -127,18 +132,6 @@ a.subnav_link:active {
   color: #000000;
 }
 
-@media screen and (max-width:500px) {
-  .product-image {
-    width: 200px;
-    height: auto;
-  }
-
-  .product-description p {
-    font-size: 13px;
-    color: #000000;
-  }
-}
-
 /* Ogólne tło i padding */
 .container_column {
   background: linear-gradient(135deg, #f8f9fa 60%, #e3f0ff 100%);
@@ -216,23 +209,6 @@ a.subnav_link:active {
   margin-top: 24px;
 }
 
-/* Responsywność */
-@media (max-width: 768px) {
-
-  .contact-card,
-  .contact-info {
-    padding: 16px 8px;
-  }
-
-  .about-us-row .contact-info {
-    padding: 16px 8px;
-  }
-
-  .google-map-col iframe {
-    min-height: 180px;
-  }
-}
-
 /* Animacja fade-in */
 @keyframes fadeInUp {
   0% {
@@ -268,7 +244,6 @@ a.subnav_link:active {
   animation-delay: 0.8s;
 }
 
-
 .fade-in-delay-0 {
   animation-delay: 0.1s;
 }
@@ -296,19 +271,13 @@ a.subnav_link:active {
   border-top-right-radius: 1rem;
 }
 
-@media (max-width: 768px) {
-  .product-image-top {
-    height: 140px;
-  }
-}
-
 /* --- HERO IMAGE --- */
 .about-hero-section {
   height: 70vh;
-  min-height: 420px;
+  min-height: 0;
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
+  /*background-attachment: fixed; */
   position: relative;
   z-index: 1;
 }
@@ -318,7 +287,6 @@ a.subnav_link:active {
   height: 100%;
   object-fit: cover;
   filter: brightness(0.3);
-  /* Przyciemnia zdjęcie do 70% jasności */
   position: absolute;
   top: 0;
   left: 0;
@@ -355,18 +323,9 @@ a.subnav_link:active {
   position: relative;
   z-index: 2;
   margin-top: -100px;
-  /* KLUCZ: ujemny margines */
   padding: 120px 24px 48px;
-  /* padding-top rekompensuje margin-top */
   border-radius: 24px;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
-}
-
-@media (max-width: 991px) {
-  .about-overlap-section {
-    margin-top: 0;
-    padding: 32px 8px 8px 8px;
-  }
 }
 
 /* --- DODATKOWE STYLE --- */
@@ -408,7 +367,7 @@ a.subnav_link:active {
 }
 
 .about-hero-title {
-  font-size: 3.2rem;
+  font-size: 2.8rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-shadow: 0 2px 16px #000a;
@@ -416,7 +375,7 @@ a.subnav_link:active {
 }
 
 .about-hero-subtitle {
-  font-size: 1.7rem;
+  font-size: 1.5rem;
   font-weight: 400;
   letter-spacing: 0.12em;
   margin-top: 0.5rem;
@@ -424,7 +383,7 @@ a.subnav_link:active {
 }
 
 .about-hero-location {
-  font-size: 1.1rem;
+  font-size: 1rem;
   letter-spacing: 0.25em;
   margin-top: 1.2rem;
   border-top: 2px solid #fff;
@@ -441,7 +400,6 @@ a.subnav_link:active {
   align-items: center;
 }
 
-
 .navbar-blur,
 .navbar,
 .dropdown,
@@ -450,41 +408,179 @@ a.subnav_link:active {
   z-index: 3000 !important;
 }
 
+/* BLOKADA POZIOMEGO SCROLLA DLA KONTENERÓW BOOTSTRAPA */
+.container-fluid,
+.row {
+  max-width: 100vw !important;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  position: static !important;
+}
+
 .container_column,
 .row,
 .container-fluid {
   overflow: visible !important;
   position: static !important;
 }
-
-
 
 .dropdown-menu {
   z-index: 9999 !important;
 }
 
+/* RESPONSYWNOŚĆ - ZMNIEJSZONE ZDJĘCIA NA TELEFONACH */
+@media screen and (max-width: 768px) {
+  .img {
+    padding: 8px 20px 10px 15px !important;
+    margin: 5px !important;
+  }
 
-.container_column,
-.row,
-.container-fluid {
-  overflow: visible !important;
-  position: static !important;
+  .single_product {
+    width: 10rem !important;
+  }
+
+  .zzz {
+    min-height: 150px !important;
+  }
+
+  .contact-card,
+  .contact-info {
+    padding: 16px 8px;
+  }
+
+  .about-us-row .contact-info {
+    padding: 16px 8px;
+  }
+
+  .google-map-col iframe {
+    min-height: 180px;
+  }
+
+  .product-image-top {
+    height: 140px;
+  }
+
+  .about-photos-grid {
+    grid-template-columns: 200px 200px !important;
+    grid-template-rows: 200px 200px !important;
+    gap: 20px !important;
+    width: 440px !important;
+  }
+
+  .about-photos-grid img {
+    width: 200px !important;
+    height: 200px !important;
+  }
+
+  .about-img {
+    max-width: 280px !important;
+    height: auto;
+  }
+
+  .about-hero-title {
+    font-size: 2.2rem !important;
+  }
+
+  .about-hero-subtitle {
+    font-size: 1.1rem !important;
+  }
+
+  .about-hero-location {
+    font-size: 0.85rem !important;
+  }
+
+  .about-overlap-section {
+    margin-top: 0;
+    padding: 32px 8px 8px 8px;
+  }
+
+  html,
+  body {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+  }
+
+  .about-hero-section {
+    height: 70vh;
+    min-height: 0;
+    background-size: cover;
+    background-position: center;
+    /*background-attachment: fixed;*/
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    /* <-- DODAJ TO TU */
+  }
 }
 
-body,
-html {
-  overflow: visible !important;
-}
+@media screen and (max-width: 500px) {
+  .contact-info {
+    font-size: calc(.5rem + .5rem);
+  }
 
-/* Zamień na: */
-body {
-  overflow-x: hidden !important;
-  /* Ukrywa poziomy scroll */
-  overflow-y: auto;
-  /* Pozwala na pionowy scroll */
-}
+  .google-map-col {
+    padding-top: 5%;
+    padding-bottom: 5%;
+  }
 
-html {
-  overflow-x: hidden;
-  overflow-y: auto;
+  .product-image {
+    width: 200px;
+    height: auto;
+  }
+
+  .product-description p {
+    font-size: 13px;
+    color: #000000;
+  }
+
+  .img {
+    padding: 6px 12px 8px 10px !important;
+    margin: 3px !important;
+  }
+
+  .single_product {
+    width: 8rem !important;
+  }
+
+  .zzz {
+    min-height: 120px !important;
+  }
+
+  .about-photos-grid {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  .about-photos-grid img {
+    width: 100% !important;
+    height: 180px !important;
+    margin-bottom: 12px;
+  }
+
+  .about-img {
+    max-width: 220px !important;
+  }
+
+  .about-hero-title {
+    font-size: 1.6rem !important;
+  }
+
+  .about-hero-subtitle {
+    font-size: 0.9rem !important;
+  }
+
+  .about-hero-location {
+    font-size: 0.75rem !important;
+  }
+
+  html,
+  body {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+  }
+
 }

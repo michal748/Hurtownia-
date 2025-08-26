@@ -216,6 +216,11 @@ const productsList = [
     image: woreczek_celofanowy,
     description: "Woreczki celofanowe",
   },
+  {
+    link: "/sztucce",
+    image: woreczek_celofanowy,
+    description: "Sztućce",
+  },
 ];
 
 // Sortowanie alfabetyczne po opisie
