@@ -71,79 +71,67 @@ export default function Start() {
 
   return (
     <>
-      {/* HERO SECTION - STICKY z gradientem */}
+      {/* HERO SECTION – PROSTO, BEZ PARALLAX, BEZ STICKY */}
       <div
         className="about-hero-section"
         style={{
-          backgroundImage: `linear-gradient(135deg, rgba(247, 181, 0, 0.1) 0%, rgba(60, 179, 113, 0.1) 100%), url(${hurtowniaImg})`,
+          backgroundImage: `url(${hurtowniaImg})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
-          backgroundAttachment: "fixed", // PARALLAX EFFECT
-          height: "100vh",
-          minHeight: "900px",
-          position: "sticky",
-          top: 0,
-          zIndex: 1
+          width: "100%",
+          height: "400px",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          position: "relative"
         }}
       >
-        <div className="about-hero-overlay d-flex flex-column justify-content-center align-items-center" style={{
+        <div style={{
+          background: "rgba(0,0,0,0.4)",
+          color: "white",
+          width: "100%",
           height: "100%",
-          background: "rgba(0, 0, 0, 0.3)" // DODATKOWE ZACIEMNIENIE
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          textAlign: "center"
         }}>
-          <div style={{ textAlign: "center", maxWidth: "800px", padding: "0 20px" }}>
-            <h1 className="about-hero-title fade-in-up fade-in-delay-0" style={{
-              textShadow: "3px 3px 6px rgba(0, 0, 0, 0.5)",
-              marginBottom: "1rem"
-            }}>
-              HURTOWNIA OPAKOWAŃ
-            </h1>
-            <h3 className="about-hero-subtitle fade-in-up fade-in-delay-1" style={{
-              textShadow: "2px 2px 4px rgba(0, 0, 0, 0.5)",
-              marginBottom: "0.5rem"
-            }}>
-              Henryk Klimowicz
-            </h3>
-            <div className="about-hero-location mt-2 fade-in-up fade-in-delay-2" style={{
-              textShadow: "2px 2px 4px rgba(0, 0, 0, 0.5)",
-              marginBottom: "2rem"
-            }}>
-              BIAŁYSTOK
-            </div>
-            {/* DODAJ STATYSTYKI */}
-            <div className="fade-in-up fade-in-delay-3" style={{
-              display: "flex",
-              justifyContent: "center",
-              gap: "3rem",
-              flexWrap: "wrap",
-              marginTop: "2rem"
-            }}>
-              <div style={{ textAlign: "center", color: "white" }}>
-                <div style={{ fontSize: "2.5rem", fontWeight: "bold", textShadow: "2px 2px 4px rgba(0, 0, 0, 0.5)" }}>25+</div>
-                <div style={{ fontSize: "1rem", textShadow: "1px 1px 2px rgba(0, 0, 0, 0.5)" }}>LAT DOŚWIADCZENIA</div>
-              </div>
-              <div style={{ textAlign: "center", color: "white" }}>
-                <div style={{ fontSize: "2.5rem", fontWeight: "bold", textShadow: "2px 2px 4px rgba(0, 0, 0, 0.5)" }}>1000+</div>
-                <div style={{ fontSize: "1rem", textShadow: "1px 1px 2px rgba(0, 0, 0, 0.5)" }}>ZADOWOLONYCH KLIENTÓW</div>
-              </div>
-              <div style={{ textAlign: "center", color: "white" }}>
-                <div style={{ fontSize: "2.5rem", fontWeight: "bold", textShadow: "2px 2px 4px rgba(0, 0, 0, 0.5)" }}>24h</div>
-                <div style={{ fontSize: "1rem", textShadow: "1px 1px 2px rgba(0, 0, 0, 0.5)" }}>SZYBKA I DARMOWA DOSTAWA</div>
-              </div>
-            </div>
+          <h1 style={{
+            fontWeight: "bold",
+            fontSize: "2.5rem",
+            textShadow: "2px 2px 8px #000"
+          }}>
+            HURTOWNIA OPAKOWAŃ
+          </h1>
+          <h3 style={{
+            fontWeight: "normal",
+            fontSize: "1.5rem",
+            textShadow: "1px 1px 4px #000"
+          }}>
+            Henryk Klimowicz
+          </h3>
+          <div style={{
+            marginTop: "0.5rem",
+            fontSize: "1.2rem",
+            letterSpacing: "2px",
+            textShadow: "1px 1px 4px #000"
+          }}>
+            BIAŁYSTOK
           </div>
         </div>
       </div>
 
-      {/* SEKCJA 1 - KILKA SŁÓW O NAS z lepszymi kolorami */}
+      {/* SEKCJA 1 - KILKA SŁÓW O NAS */}
       <div
         ref={section1Ref}
         style={{
           position: "relative",
           minHeight: "90vh",
-          background: "linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)", // GRADIENT TŁA
+          background: "linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)",
           zIndex: 10,
           borderRadius: "24px 24px 0 0",
-          boxShadow: "0 -20px 40px rgba(0, 0, 0, 0.15)", // WIĘKSZY CIEŃ
+          boxShadow: "0 -20px 40px rgba(0, 0, 0, 0.15)",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -173,7 +161,6 @@ export default function Start() {
                   </span>
                 </div>
 
-                {/* DODAJ HIGHLIGHT BOX */}
                 <div style={{
                   background: "linear-gradient(135deg, #f7b500 0%, #ffcc33 100%)",
                   color: "white",
@@ -192,7 +179,6 @@ export default function Start() {
                   <span className="text-primary fw-semibold">Dlaczego my?</span> Stawiamy na jakość, szeroki wybór i indywidualne podejście do każdego klienta. Nasz zespół z pasją doradzi i pomoże znaleźć najlepsze rozwiązania dla Twojego biznesu.
                 </p>
 
-                {/* ULEPSZENIA LISTA */}
                 <div style={{
                   background: "#f8f9fa",
                   padding: "1.5rem",
@@ -225,14 +211,12 @@ export default function Start() {
             <div className="col-12 col-lg-5 d-flex flex-column justify-content-center align-items-center fade-in-element" style={{ opacity: 0, transform: "translateY(40px)", transition: "all 0.8s cubic-bezier(.77, .2, .18, 1)" }}>
               <div style={{
                 marginBottom: "3rem",
-                pointerEvents: "none"
               }}>
-                <div className="about-photos-grid" style={{ pointerEvents: "none" }}>
+                <div className="about-photos-grid">
                   <img
                     src={pizza}
                     alt="Pizza"
                     style={{
-                      pointerEvents: "auto",
                       transition: "all 0.3s ease",
                       cursor: "pointer"
                     }}
@@ -249,7 +233,6 @@ export default function Start() {
                     src={stretch}
                     alt="Folia stretch"
                     style={{
-                      pointerEvents: "auto",
                       transition: "all 0.3s ease",
                       cursor: "pointer"
                     }}
@@ -266,7 +249,6 @@ export default function Start() {
                     src={torba_2}
                     alt="Torba papierowa"
                     style={{
-                      pointerEvents: "auto",
                       transition: "all 0.3s ease",
                       cursor: "pointer"
                     }}
@@ -281,8 +263,6 @@ export default function Start() {
                   />
                 </div>
               </div>
-
-              {/* ULEPSZONY PRZYCISK */}
               <div style={{
                 width: "100%",
                 textAlign: "center",
@@ -298,7 +278,7 @@ export default function Start() {
                     border: "none",
                     fontWeight: "600",
                     letterSpacing: "1px",
-                    borderRadius: "50px", // BARDZIEJ OKRĄGŁY
+                    borderRadius: "50px",
                     boxShadow: "0 8px 25px rgba(247, 181, 0, 0.4)",
                     padding: "15px 40px",
                     fontSize: "1.1rem",
@@ -307,7 +287,6 @@ export default function Start() {
                     overflow: "hidden"
                   }}
                   onClick={() => {
-                    console.log("Przycisk kliknięty!");
                     navigate('/produkty');
                     window.scrollTo(0, 0);
                   }}
@@ -328,15 +307,13 @@ export default function Start() {
         </div>
       </div>
 
-
-
-      {/* SEKCJA 2 - DBAMY O NATURĘ z białym tłem */}
+      {/* SEKCJA 2 - DBAMY O NATURĘ */}
       <div
         ref={section2Ref}
         style={{
           position: "relative",
           minHeight: "auto",
-          background: "linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)", // BIAŁE TŁO jak w innych sekcjach
+          background: "linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)",
           zIndex: 20,
           display: "flex",
           alignItems: "center",
@@ -406,7 +383,7 @@ export default function Start() {
             {/* Tekst po prawej z ulepszeniami */}
             <div className="col-12 col-lg-7 fade-in-element" style={{ opacity: 0, transform: "translateY(40px)", transition: "all 0.8s cubic-bezier(.77, .2, .18, 1)" }}>
               <div className="p-5 rounded-4 shadow-lg" style={{
-                background: "linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)", // BIAŁE TŁO
+                background: "linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%)",
                 border: "2px solid rgba(60, 179, 113, 0.1)"
               }}>
                 <div className="d-flex align-items-center mb-4">
@@ -416,7 +393,6 @@ export default function Start() {
                   </span>
                 </div>
 
-                {/* ECO HIGHLIGHT */}
                 <div style={{
                   background: "linear-gradient(135deg, #3cb371 0%, #2e7d32 100%)",
                   color: "white",
@@ -471,9 +447,7 @@ export default function Start() {
         </div>
       </div>
 
-
-
-      {/* SEKCJA 3 - KONTAKT z ulepszeniami */}
+      {/* SEKCJA 3 - KONTAKT */}
       <div
         id="kontakt"
         ref={section3Ref}
@@ -506,7 +480,6 @@ export default function Start() {
                       Dane firmy
                     </h2>
 
-                    {/* FIRMA */}
                     <div className="mb-3 p-3 rounded-3" style={{ background: "#f8f9fa" }}>
                       <div className="d-flex align-items-center mb-2">
                         <FaBuilding className="me-2" style={{ color: "#0275d8", fontSize: "20px" }} />
@@ -518,7 +491,6 @@ export default function Start() {
                       </div>
                     </div>
 
-                    {/* GODZINY */}
                     <div className="mb-3 p-3 rounded-3" style={{ background: "#f8f9fa" }}>
                       <div className="d-flex align-items-center mb-2">
                         <BiTime className="me-2" style={{ color: "#0275d8", fontSize: "22px" }} />
@@ -531,7 +503,6 @@ export default function Start() {
                       </div>
                     </div>
 
-                    {/* KONTAKT */}
                     <div className="mb-3 p-3 rounded-3" style={{ background: "#f8f9fa" }}>
                       <div className="d-flex align-items-center mb-2">
                         <FaPhone className="me-2" style={{ color: "#0275d8", fontSize: "20px" }} />
@@ -573,7 +544,6 @@ export default function Start() {
             </Col>
           </Row>
 
-          {/* ULEPSZONE Karty reklamowe */}
           <Row className="square-row justify-content-center">
             <Col md={4} className="mb-3 fade-in-element" style={{ opacity: 0, transform: "translateY(40px)", transition: "all 0.8s cubic-bezier(.77, .2, .18, 1)" }}>
               <div style={{
