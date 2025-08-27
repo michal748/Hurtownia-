@@ -49,6 +49,7 @@ export default function Start() {
   }, [location]);
   return (
     <>
+
       <div //zdjęcie w tle hurtowni
         className="about-hero-section fade-in-up"
         style={{
@@ -220,7 +221,7 @@ export default function Start() {
       </div>
       {/* Tekst po prawej */}
       {/* Tekst po prawej */}
-      <div className="col-12 col-lg-7 d-flex flex-column justify-content-center align-items-stretch" data-aos="fade-up">
+      <div className="col-12 col-lg-7 d-flex flex-column justify-content-center align-items-stretch nature-section" data-aos="fade-up">
         <div className="p-4 rounded-4 shadow about-desc-bg text-lg-start" style={{
           background: "#fff",
           boxShadow: "0 8px 32px #3cb37122",
@@ -385,6 +386,7 @@ export default function Start() {
 
       </div>
     </>
+
 
   );
 }

@@ -583,4 +583,36 @@ a.subnav_link:active {
     overflow-y: auto !important;
   }
 
+
+  @media screen and (max-width: 768px) {
+
+    .about-hero-section,
+    .about-hero-section>*,
+    .about-photos-grid,
+    .about-photos-grid img,
+    .product-image,
+    .contact-info,
+    .single_product,
+    .about-img {
+      margin-left: 22px !important;
+      /* lub jeśli chcesz mocniej przesunąć: */
+      /* padding-left: 20px !important; */
+    }
+
+    .about-overlap-section {
+      margin-left: 70px !important;
+    }
+
+    .about-photos-grid {
+      margin-right: 60px !important;
+    }
+
+    .py-4 {
+      margin-left: 40px !important;
+    }
+
+
+
+  }
+
 }
