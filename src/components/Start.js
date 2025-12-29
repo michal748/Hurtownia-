@@ -53,7 +53,7 @@ export default function Start() {
       <div //zdjęcie w tle hurtowni
         className="about-hero-section fade-in-up"
         style={{
-          backgroundImage: `url(${hurtowniaImg})`,
+          backgroundImage: `linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url(${hurtowniaImg})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
           height: "60vh",
@@ -65,7 +65,7 @@ export default function Start() {
       >
         <div className="about-hero-overlay d-flex flex-column justify-content-center align-items-center" style={{
           height: "100%",
-          background: "rgba(0, 0, 0, 0.3)" // DODATKOWE ZACIEMNIENIE
+          //background: "rgba(0, 0, 0, 0.3)" // DODATKOWE ZACIEMNIENIE
         }}>
           <div style={{ textAlign: "center", maxWidth: "800px", padding: "0 20px", paddingTop: "70px" }}>
             <h1 className="about-hero-title fade-in-up fade-in-delay-0" style={{
@@ -113,21 +113,21 @@ export default function Start() {
 
       {/* sekcja Kilka słów o nas */}
       <div className="about-overlap-section" data-aos="fade-up" style={{ background: "#fff" }}>
-        <div className="row align-items-center g-5">
+        <div className="row align-items-center g-5 justify-content-center">
           {/* Tekst po lewej */}
-          <div className="col-12 col-lg-7">
-            <div className="p-4 rounded-4 shadow about-desc-bg text-lg-start" style={{ background: "#fff" }}>
+          <div className="col-12 col-lg-7 d-flex justify-content-center">
+            <div className="p-4 rounded-4 shadow about-desc-bg text-center text-lg-start" style={{ background: "#fff", maxWidth: "100%" }}>
               <div className="text-uppercase mb-2" style={{ color: "#f7b500", fontWeight: 700, letterSpacing: "1px", fontSize: "1.1rem" }}>
                 <span style={{ marginRight: "0.5rem" }}>✨</span> CO CZYNI NAS WYJĄTKOWYMI
               </div>
-              <div className="d-flex align-items-center mb-3">
+              <div className="d-flex align-items-center mb-3 justify-content-center justify-content-lg-start">
                 <FaBuilding style={{ color: "#111", fontSize: "2.2rem", marginRight: "0.7rem" }} />
                 <span style={{ color: "#161615", fontWeight: 800, letterSpacing: "1px", fontSize: "2.6rem", textTransform: "uppercase" }}>
                   KILKA SŁÓW O NAS
                 </span>
               </div>
               {/* Pasek z informacją */}
-              <div style={{
+              <div className="d-flex justify-content-center justify-content-lg-start" style={{
                 background: "#ffd233",
                 color: "#fff",
                 fontWeight: 700,
@@ -136,10 +136,10 @@ export default function Start() {
                 padding: "18px 24px",
                 marginBottom: "28px",
                 boxShadow: "0 6px 24px #ffe06655",
-                display: "flex",
                 alignItems: "center",
                 gap: "0.7rem",
-                width: "100%"
+                width: "auto",
+                maxWidth: "100%"
               }}>
                 <span role="img" aria-label="medal" style={{ fontSize: "1.5rem" }}>🏆</span>
                 25 lat doświadczenia w branży opakowaniowej

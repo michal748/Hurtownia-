@@ -124,7 +124,7 @@ export default function Navigation() {
                   display: "flex",
                   alignItems: "center",
                   gap: "8px",
-                  marginLeft: "-200px" // <-- dodaj ten styl
+
                 }}
               >
                 Znajdź produkt <AiOutlineSearch style={{ fontSize: "23px" }} />

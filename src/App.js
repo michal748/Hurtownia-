@@ -56,6 +56,8 @@ import WoreczkiCelofanowe from "./components/WoreczkiCelofanowe.js";
 import EkologiczneProdukty from './components/EkologiczneProdukty.js';
 import EkologiczneProduktyPojemnikiKraft from './components/EkologiczneProduktyPojemnikiKraft.js';
 import Sztucce from "./components/Sztucce.js";
+import Tasmy from "./components/Tasmy.js";
+import Wypelniacze from "./components/Wypelniacze.js";
 function App() {
   return (
     <Router>
@@ -78,6 +80,7 @@ function App() {
               element={<KartonyTransportowe />}
             />
             <Route path="/tace-kateringowe" element={<TaceKateringowe />} />
+            <Route path="/tasmy" element={<Tasmy />} />
             <Route
               path="/pojemniki-pod-zgrzew"
               element={<PojemnikiPodZgrzew />}
@@ -149,6 +152,7 @@ function App() {
             <Route path="/ekologiczne-produkty-sztucce" element={<EkologiczneProduktySztućce />} />
 
             <Route path="/sztucce" element={<Sztucce />} />
+            <Route path="/wypelniacze" element={<Wypelniacze />} />
             {/* <Route path="/ekologiczne-produkty-kubki" element={<EkologiczneProduktyKubki />} /> */}
             <Route path="/" element={<Start />} />
             {/* <Route path="/" element={<Navigate to="/kontakt" />} /> */}
