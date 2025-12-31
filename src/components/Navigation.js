@@ -36,12 +36,14 @@ export default function Navigation() {
     { name: "Sprzątanie", to: "/sprzatanie" },
     { name: "Tace kateringowe", to: "/tace-kateringowe" },
     { name: "Talerze", to: "/talerze" },
+    { name: "Taśmy", to: "/tasmy" },
     { name: "Torby papierowe z uchem", to: "/torby-papierowe-z-uchem" },
     { name: "Torebki do pakowania próżniowego", to: "/torebki-prozniowe" },
     { name: "Torebki krzyżowe", to: "/torebki-krzyzowe" },
     { name: "Torebki papierowe", to: "/torebki-papierowe" },
     { name: "Wiaderka", to: "/wiaderka" },
     { name: "Woreczki celofanowe", to: "/woreczki-celofanowe" },
+    { name: "Wypełniacze", to: "/wypelniacze" },
     { name: "Sztućce", to: "/sztucce" },
   ];
 

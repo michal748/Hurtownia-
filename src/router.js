@@ -6,6 +6,8 @@ import Contact from './components/Contact.js';
 import WorkInProgress from './components/WorkInProgress';
 import TorbyPapieroweUcho from './components/TorbyPapieroweUcho.js';
 import TorebkiPapierowe from './components/TorebkiPapierowe';
+//import Tasmy from './components/Tasmy.js';
+//import Wypelniacze from './components/Wypelniacze.js';
 
 export default (
     <Routes>
@@ -14,6 +16,8 @@ export default (
         <Route path="/produkty" element={<WorkInProgress />} />
         <Route path="/torby_papierowe_z_uchem" element={<TorbyPapieroweUcho />} />
         <Route path="/torebki_papierowe" element={<TorebkiPapierowe />} />
+        {/*<Route path="/tasmy" element={<Tasmy />} />*/}
+        {/*<Route path="/wypelniacze" element={<Wypelniacze />} />*/}
         <Route path="" element={<Contact />} />
         <Route
             path="*"
