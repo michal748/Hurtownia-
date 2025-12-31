@@ -38,6 +38,8 @@ import karton_klapowy from "../images/kartony_klapowe/karton_klapowy.jpg";
 import hamburger_gigant from "../images/opakowania_na_zywnosc/hamburger_gigant.jpg";
 import kubek_pet from "../images/shake/pet.jpg";
 import woreczek_celofanowy from "../images/woreczki_celofonowe/woreczek_celofanowy.jpg";
+import tasma_smart from "../images/tasmy/tasmasmart_brazowa.jpg";
+import wypelniacz_kartonowy from "../images/wypełniacze/wypelniacz_kartonowy.jpg";
 import { Helmet } from "react-helmet";
 
 const productsList = [
@@ -220,6 +222,16 @@ const productsList = [
     link: "/sztucce",
     image: woreczek_celofanowy,
     description: "Sztućce",
+  },
+  {
+    link: "/tasmy",
+    image: tasma_smart,
+    description: "Taśmy",
+  },
+  {
+    link: "/wypelniacze",
+    image: wypelniacz_kartonowy,
+    description: "Wypełniacze",
   },
 ];
 
