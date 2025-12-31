@@ -13,12 +13,13 @@ const products = [
         id: 2,
         name: "Wypełniacz powietrzny",
         amount: "10 kg",
+        size: "15x20",
         image: wypelniacz_powietrzny,
     },
     {
         id: 3,
         name: "Wypełniacz prezentowy",
-        amount: "10 kg",
+        amount: "100 gramów",
         image: wypelniacz_prezentowy,
     },
 ];

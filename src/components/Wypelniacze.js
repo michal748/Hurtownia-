@@ -22,7 +22,7 @@ export default function Wypelniacze() {
             <Card key={product.id} className="fade-in-up fade-in-delay-1" style={{ width: "18rem", margin: 20 }}>
                 <Button
                     variant="image"
-                    onClick={(e) => handleShow(product.image)}
+                    onClick={() => handleShow(product.image)}
                     style={{ padding: 0 }}
                 >
                     <Card.Img
@@ -36,7 +36,12 @@ export default function Wypelniacze() {
                     <Card.Title>{product.name}</Card.Title>
                     <hr />
                     <Card.Text>
-                        <b>Dostępność:</b> {product.amount}
+                        <b>Pakowane po:</b> {product.amount}
+                        {product.size && (
+                            <div style={{ marginTop: 8 }}>
+                                <b>Rozmiar poduszeczki:</b> {product.size}
+                            </div>
+                        )}
                     </Card.Text>
                 </Card.Body>
             </Card>
