@@ -28,6 +28,7 @@ export default function Navigation() {
     { name: "Pojemniki styropianowe", to: "/pojemniki-styropianowe" },
     { name: "Przykrycia do pojemników pod zgrzew", to: "/przykrycia-do-pojemnikow-pod-zgrzew" },
     { name: "Pudełka na sushi", to: "/pudelka-na-sushi" },
+    { name: "Buteleczki do sushi", to: "/buteleczki-do-sushi" },
     { name: "Pudełka na torty", to: "/pudelka-na-torty" },
     { name: "Reczniki", to: "/reczniki" },
     { name: "Reklamówki foliowe", to: "/reklamowki-foliowe" },

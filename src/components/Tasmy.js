@@ -36,6 +36,11 @@ export default function Tasmy() {
                     <Card.Title>{product.name}</Card.Title>
                     <hr />
                     <Card.Text>
+                        {product.color && (
+                            <div>
+                                <b>Kolor:</b> {product.color}
+                            </div>
+                        )}
                         {product.packaging ? (
                             <div><b>{product.packaging}</b></div>
                         ) : (

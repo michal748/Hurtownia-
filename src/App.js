@@ -47,6 +47,7 @@ import ArtGospodarcze from "./components/ArtGospodarcze";
 import Odziez from "./components/Odziez.js";
 import ChemiaGospodarcza from "./components/ChemiaGospodarcza.js";
 import PudelkaSushi from "./components/PudelkaSushi.js";
+import ButeleczkiSushi from "./components/ButeleczkiSushi.js";
 import Sprzatanie from "./components/Sprzatanie.js";
 import Reczniki from "./components/Reczniki.js";
 import KartonyKlapowe from "./components/KartonyKlapowe.js";
@@ -127,6 +128,7 @@ function App() {
             <Route path="/szukaj" element={<Szukaj />} />
             <Route path="/chemia-gospodarcza" element={<ChemiaGospodarcza />} />
             <Route path="/pudelka-na-sushi" element={<PudelkaSushi />} />
+            <Route path="/buteleczki-do-sushi" element={<ButeleczkiSushi />} />
             <Route path="/sprzatanie" element={<Sprzatanie />} />
             <Route path="/reczniki" element={<Reczniki />} />
             <Route path="/kartony-klapowe" element={<KartonyKlapowe />} />

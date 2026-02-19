@@ -12,7 +12,7 @@ const products = [
     {
         id: 2,
         name: "Wypełniacz powietrzny",
-        amount: "10 kg",
+        amount: "300 sztuk",
         size: "15x20",
         image: wypelniacz_powietrzny,
     },
